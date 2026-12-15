@@ -4,7 +4,7 @@ import pandas as pd
 import swisseph as swe
 
 # --- CONFIGURATION ---
-COW_CSV = Path("Inter-StateWarData_v4.0.csv")
+COW_CSV = Path("../data-sets/Inter-StateWarData_v4.0.csv")
 OUTPUT_CSV = Path("barbault_cow_annual.csv")
 START_YEAR = 1816
 END_YEAR = 2007

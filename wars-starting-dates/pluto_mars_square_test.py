@@ -4,7 +4,7 @@ import pandas as pd
 import swisseph as swe
 
 # --- CONFIGURATION ---
-COW_CSV = Path("Inter-StateWarData_v4.0.csv")
+COW_CSV = Path("../data-sets/Inter-StateWarData_v4.0.csv")
 OUT_WARS_CSV = Path("mars_pluto_wars.csv")
 START_DATE = "1816-01-01"
 END_DATE = "2007-12-31"
