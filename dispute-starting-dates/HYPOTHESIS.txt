@@ -1,0 +1,48 @@
+LOCKED HYPOTHESIS: MARS-PLUTO vs COW MILITARIZED DISPUTE START DATES
+====================================================================
+Written 2026-12-15, BEFORE any test was run on this data. Do not edit after the
+first run; record any changes of plan in observations.txt instead.
+
+Background
+----------
+The COW war-start test (wars-starting-dates/) found 14 of 95 war starts within
++/-3 deg of a Mars-Pluto hard aspect vs 6.3 expected (p ~ 0.006). Neither GPR newspaper
+coverage (geopolitical-risk-flareups/) nor UCDP GED daily violence
+(conflict-violence-surges/) showed the effect, but both measure ongoing conflict, not
+outbreaks. COW MID records outbreaks: the date a militarized dispute between states
+began. It comes from the same project and era as the war data, with about 25x as many
+events.
+
+Data
+----
+COW Militarized Interstate Disputes v5.0, dispute level (MIDA 5.0.csv), 1816-2014,
+2,436 disputes.
+Primary sample: disputes BELOW war level (hostlev 2, 3 or 4: threat, display or use of
+force) with a known start day (stday != -9). That is 2,073 disputes.
+War-level disputes (hostlev = 5) are EXCLUDED, so this sample does not overlap with the
+95 wars that produced the original spike.
+The 271 disputes with an unknown start day are dropped, not imputed.
+
+PRIMARY TEST (the one that counts)
+----------------------------------
+Measure:   number of dispute starts per day.
+Condition: days when Mars is within +/-3 deg of conjunction, square or opposition with
+           Pluto (0, 90, 180 or 270 deg geocentric, Moshier ephemeris, 12:00 UT).
+Statistic: number of dispute starts on those days vs the expectation.
+Test:      two-sided circular-shift permutation test over 1816-01-01 to 2014-12-31,
+           shifts of 30 days or less excluded.
+Supported if: p < 0.05 AND MORE disputes start on aspect days than expected.
+Anything else, including a significant result in the opposite direction, counts as
+not supported.
+
+SECONDARY TEST (reported alongside, same settings)
+--------------------------------------------------
+Uses of force only (hostlev = 4, 1,450 disputes), the subset closest to real fighting.
+
+EXPLORATORY ONLY (no conclusions drawn from these alone)
+--------------------------------------------------------
+- Each aspect type separately (conjunction, opposition, squares) at +/-1, 3, 5 deg
+- Each hostility level separately (2 threat / 3 display / 4 use of force / 5 war)
+- Disputes with at least one fatality (fatality >= 1)
+- Before 1946 vs 1946 and after
+About 30+ comparisons, so 1-2 p < 0.05 results are expected by chance alone.

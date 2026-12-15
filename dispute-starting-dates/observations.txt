@@ -1,0 +1,70 @@
+DISPUTE STARTING DATES (COW MID v5.0): OBSERVATIONS
+===================================================
+Script:  mid_mars_pluto_test.py
+Locked:  HYPOTHESIS.txt (written before the first run)
+Data:    COW Militarized Interstate Disputes v5.0 (MIDA 5.0.csv), 1816-2014, 72,684 days
+         2,165 of 2,436 disputes have a known start day (271 dropped).
+         Primary sample: 2,073 disputes below war level (hostlev 2-4).
+Tests:   Circular-shift permutation tests, min shift 30 days
+
+
+SUMMARY
+-------
+The locked hypothesis is NOT SUPPORTED, and this is the cleanest null of the project.
+With about 22x as many events as the original war test, dispute starts near Mars-Pluto
+hard aspects are exactly at chance (1.01x). Not one of the ~25 comparisons reaches
+p < 0.05. The 14-vs-6.3 spike in the COW war-start data looks like small-sample luck.
+
+
+PRIMARY TEST (locked: hostlev 2-4 starts, all hard aspects +/-3 deg)
+-------------------------------------------------------------------
+  138 dispute starts on aspect days vs 136.2 expected (1.01x, p = 0.89)
+  -> NOT SUPPORTED
+
+SECONDARY (locked: uses of force only, hostlev 4, n = 1,450)
+-----------------------------------------------------------
+  103 vs 95.3 expected (1.08x, p = 0.45). No effect.
+
+
+EXPLORATORY (no conclusions from these alone)
+---------------------------------------------
+1. Aspect types & orbs: all 12 combinations between 0.70x and 1.25x, p = 0.13-0.98.
+   Conjunction +/-5 deg is the highest (69 vs 55.1, 1.25x, p = 0.13), the same
+   direction as the weak GED event-count lead, but nowhere near significant. Only
+   2 of 12 are above 1.2x.
+
+2. By hostility level: no gradient. If Mars-Pluto drove escalation, the effect should
+   grow with severity. It doesn't:
+     threat 0.23x (1 vs 4.4) | display 0.93x | use of force 1.08x | war 0.83x
+   Disputes with fatalities (below war level): 26 vs 21.3 (1.22x, p = 0.30).
+
+3. MID's own war-level disputes (hostlev 5, n = 92): 5 vs 6.0 expected (0.83x). These
+   overlap heavily with the wars in the original COW test (14 vs 6.3), but MID dates a
+   dispute from its first militarized incident, which can come before the war's
+   official start date. With slightly different dates for much the same conflicts,
+   the spike disappears. That suggests it was tied to the exact COW war-start dates
+   rather than to the conflicts themselves. (Not checked war by war.)
+
+4. By era: before 1946 1.25x (40 vs 31.9, p = 0.20), 1946 and after 0.96x (p = 0.73).
+   Same pattern as the Barbault/GPR result: a slight lean in the early period, gone
+   in the later one. Neither is significant here.
+
+
+WHERE THIS LEAVES MARS-PLUTO (across all three tests)
+-----------------------------------------------------
+  COW war starts (n = 95)      14 vs 6.3   -> the original lead
+  GPR daily coverage           55 vs 53.2 explosion days (p = 0.86)
+  UCDP GED daily violence      47 vs 48.2 explosion days (p = 0.88)
+  COW MID dispute starts       138 vs 136.2 (p = 0.89)
+Three independent tests, each locked at +/-3 deg hard aspects and each with far more
+data, all come in at about 1.0x. The original result does not replicate.
+
+
+CAVEATS
+-------
+- 271 disputes (11%) with an unknown start day are dropped. They are spread across
+  all hostility levels, so they're unlikely to hide an effect.
+- MID start dates mark the first militarized incident, not the moment a decision
+  to fight was made.
+- Some dates share a single day (103 disputes start on the same date as another).
+  Those are counted as separate events.
