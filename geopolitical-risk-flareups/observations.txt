@@ -1,0 +1,87 @@
+GEOPOLITICAL RISK FLARE-UPS: OBSERVATIONS
+==========================================
+Script:  gpr_flareup_test.py
+Data:    Caldara-Iacoviello GPR Index (data-sets/gpr/)
+         - Historical monthly index (GPRH, 3 newspapers), 1900-02 to 2026-11, 1,522 months
+         - Recent daily index (GPRD, 10 newspapers), 1985-01-01 to 2026-12-14, 15,323 days
+Tests:   Circular-shift permutation tests (min shift 60 months / 30 days)
+
+
+SUMMARY
+-------
+Neither conjecture holds up. Barbault looks strong over the full century, but the
+whole effect comes from before 1960, the period his theory was built to fit. After
+1960 it disappears. Mars-Pluto shows nothing beyond what chance would produce.
+
+
+PART A: BARBAULT CYCLIC INDEX vs MONTHLY GPR (1900-2026)
+--------------------------------------------------------
+1. Full-period LEVEL correlations go the way Barbault predicts (lower index = more
+   geopolitical risk):
+     all coverage   r = -0.33  (p = 0.07)
+     threats        r = -0.42  (p = 0.0007)   <- the headline "hit"
+     acts           r = -0.18  (p = 0.34)
+   Trough months (index in its bottom 25%) average GPRH 122 vs 70 for peak months.
+
+2. The effect is entirely in-sample. Split at 1960:
+     1900-1959  all r = -0.67   threats r = -0.64   acts r = -0.58   (all p = 0.002)
+     1960-2026  all r = +0.08   threats r = -0.11   acts r = +0.21   (p = 0.61 / 0.65 / 0.01)
+   Before 1960 both World Wars fell at low points of the index, and Barbault built the
+   index knowing that history. After 1960, the only genuine out-of-sample test, the
+   correlation vanishes. War "acts" coverage even goes the OPPOSITE way (r = +0.21).
+   Notably, the index's deepest trough in the whole period (1983-10) did not bring
+   the predicted surge.
+
+3. The pre-1960 p = 0.002 is roughly the smallest value this test can produce with
+   that many months, so it is weaker than it looks. The index moves in cycles decades
+   long, so 60 years holds only a few independent cycles: effectively a small sample.
+
+4. FLARE-UPS (sudden spikes above the 13-month baseline) show no relation to the index
+   or to its rate of change (dI/dt): every r is within +/-0.05 and no
+   p-value is under 0.11. So even where the level lines up, the timing of sudden
+   explosions does not.
+
+5. The split year (1960) is approximate. The conclusion does not depend on it: the
+   same pattern shows up splitting around WWII (1900-1938 r = -0.66 vs 1946-2026
+   r = +0.07).
+
+
+PART B: MARS-PLUTO ASPECTS vs DAILY GPR (1985-2026)
+---------------------------------------------------
+1. About 30 tests (4 aspect types x 3 orbs x all/acts coverage, each scored as mean
+   flare-up and as explosion-day count). The handful of p < 0.05 results is about
+   what chance predicts.
+
+2. The "hits" contradict each other:
+     - Conjunction +/-1 deg: more flare-ups / explosions in overall coverage
+       (9 vs 3.4 expected, p = 0.015). That is only 0.4% of days, and it does not
+       appear in acts coverage.
+     - Squares +/-5 deg and all hard aspects +/-5 deg: FEWER flare-ups than expected
+       (p = 0.01-0.05), the opposite of the hypothesis.
+   No aspect type gives a consistent effect across orbs or across all/acts coverage.
+
+3. All hard aspects at the locked +/-3 deg orb (the hypothesis carried over from the
+   COW war-start test): 55 explosion days vs 53.2 expected (p = 0.86). No effect.
+   The 14-vs-6.3 spike seen in the COW war-start data does not replicate here.
+
+
+CAVEATS
+-------
+- GPR measures newspaper attention to geopolitical risk, not violence. Coverage
+  fatigue during long wars and changes in newspaper mix can move it independently of
+  real events.
+- The historical index uses 3 US/UK newspapers, so it reflects an Anglo-American view
+  of the world, especially before 1985.
+- Flare-ups use a centered rolling median, which looks ahead in time as well as back.
+  That is fine for detecting spikes after the fact, but it is not a forecasting
+  setup.
+
+
+POSSIBLE NEXT STEPS
+-------------------
+- Replicate Mars-Pluto on UCDP GED (actual violence, 1989-2025) to rule out
+  media-coverage effects.
+- Replicate on COW MID v5.0 (thousands of dispute starts, 1816-2014) for a
+  higher-power version of the original war-start test.
+- For Barbault, the only route to more power is a longer record (e.g. the Brecke
+  Conflict Catalog, 1400-present), since 126 years holds only a few cycles.

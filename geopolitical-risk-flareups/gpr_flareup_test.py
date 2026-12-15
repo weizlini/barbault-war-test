@@ -25,6 +25,7 @@ DAILY_BASELINE = 61         # days, centered rolling median
 MIN_SHIFT_MONTHS = 60       # exclude trivial shifts within +/- 5 years
 MIN_SHIFT_DAYS = 30         # exclude trivial shifts within +/- 30 days
 EXPLOSION_QUANTILE = 0.95   # top 5% of flare-up residuals = "explosion"
+SPLIT_YEAR = 1960           # approx. when Barbault's index was developed: before = in-sample, after = out-of-sample
 ORBS = [1.0, 3.0, 5.0]
 
 OUTER_PLANETS = [swe.JUPITER, swe.SATURN, swe.URANUS, swe.NEPTUNE, swe.PLUTO]
@@ -118,6 +119,22 @@ def run_part_a(df: pd.DataFrame) -> None:
     print(f"  Peak months   (index >= {q75:.0f}°): mean GPRH = {peak['GPRH'].mean():6.1f}")
     print(f"  (Lowest index: {df.loc[df['cyclic_index'].idxmin(), 'month']:%Y-%m}; "
           f"highest GPRH: {df.loc[df['GPRH'].idxmax(), 'month']:%Y-%m})\n")
+
+    # Barbault built his theory knowing the history before ~1960, so only the later
+    # period is a genuine out-of-sample test.
+    print(f"--- IN-SAMPLE (< {SPLIT_YEAR}) vs OUT-OF-SAMPLE (>= {SPLIT_YEAR}): level vs index ---")
+    periods = [
+        (f"{df['month'].dt.year.min()}-{SPLIT_YEAR - 1}", df["month"].dt.year < SPLIT_YEAR),
+        (f"{SPLIT_YEAR}-{df['month'].dt.year.max()}", df["month"].dt.year >= SPLIT_YEAR),
+    ]
+    for label, sel in periods:
+        sub = df[sel]
+        parts = []
+        for col, short in (("log_GPRH", "all"), ("log_GPRHT", "threats"), ("log_GPRHA", "acts")):
+            r, p = circular_shift_corr(sub["cyclic_index"].to_numpy(), sub[col].to_numpy(), MIN_SHIFT_MONTHS)
+            parts.append(f"{short} r = {r:+.3f} (p = {p:.3f})")
+        print(f"  {label} ({len(sub)} months): " + " | ".join(parts))
+    print()
 
 
 # ---------- Part B: Mars-Pluto vs daily GPR ----------
