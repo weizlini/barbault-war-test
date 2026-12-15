@@ -1,0 +1,95 @@
+CONFLICT VIOLENCE SURGES (UCDP GED): OBSERVATIONS
+=================================================
+Script:  ged_mars_pluto_test.py
+Locked:  HYPOTHESIS.txt (written before the first run)
+Data:    UCDP GED Global v26.1, 1989-01-01 to 2025-12-31, 13,514 days
+         358,130 of 417,968 events have an exact date (date_prec = 1). They account
+         for 1.90M of 4.26M best-estimate deaths: the biggest death tolls tend to be
+         recorded only by month or year, so they are excluded.
+Tests:   Circular-shift permutation tests, min shift 30 days
+
+
+SUMMARY
+-------
+The locked hypothesis is NOT SUPPORTED. Daily death flare-ups are not higher around
+Mars-Pluto hard aspects, and explosion days are exactly at chance. One exploratory
+pattern turned up (more "explosion" days in the NUMBER of events near conjunctions),
+but it does not hold up well enough to count. At most it is a lead for a new, locked
+test on separate data.
+
+
+PRIMARY TEST (locked: deaths flare-up, all hard aspects +/-3 deg)
+-----------------------------------------------------------------
+  963 aspect days (7.1% of days)
+  Mean flare-up +0.042 on aspect days vs +0.008 expected, p = 0.19   -> NOT SUPPORTED
+  The direction is positive but well within chance.
+
+SECONDARY (locked: explosion days, top 5%)
+------------------------------------------
+  47 explosion days on aspect days vs 48.2 expected (0.98x, p = 0.88). No effect at all.
+
+So the COW war-start spike (14 vs 6.3 at +/-3 deg) does not carry over to actual
+violence. Neither did it carry over to GPR newspaper coverage
+(see geopolitical-risk-flareups/observations.txt).
+
+
+EXPLORATORY (no conclusions from these alone)
+---------------------------------------------
+1. DEATHS: nothing significant anywhere. Across all 12 aspect/orb combinations,
+   deaths flare-up p-values range from 0.11 to 0.88, and explosion counts sit near
+   expectation (0.77x-1.03x).
+
+2. EVENT COUNTS: there are several hits, and their direction is consistent:
+     conjunction +/-5 deg      33 explosion days vs 17.0 expected (1.9x, p = 0.006)
+     conjunction +/-3 deg      19 vs 9.9  (p = 0.020)
+     all hard aspects +/-3 deg 67 vs 48.6 (1.4x, p = 0.028)
+     all hard aspects +/-5 deg 105 vs 81.8 (p = 0.039)
+     mean events flare-up at opposition/hard +/-5 deg: p = 0.025-0.032
+   Squares show nothing (p 0.35-0.84). The signal is in conjunction, and somewhat in
+   opposition.
+
+3. That pattern is weaker than it looks:
+   - About 50 comparisons were run, so 2-3 p < 0.05 results are expected by chance.
+     The hits are also not independent: conjunction +/-3 deg is nested inside +/-5
+     deg, and both are inside "all hard aspects".
+   - It shows up in event counts but NOT in deaths. If violence really surged, deaths
+     should rise too. More recorded events with no extra deaths looks more like a
+     feature of how events get reported and coded than like real escalation.
+   - Split in half, it is not stable (event explosions):
+                        1989-2007            2008-2025
+       hard +/-3 deg    24 vs 24.4 (0.98x)   33 vs 25.0 (1.32x, p = 0.15)
+       hard +/-5 deg    48 vs 40.1 (1.20x)   49 vs 43.0 (1.14x, p = 0.46)
+       conj +/-5 deg    17 vs 10.5 (1.62x)   15 vs  6.8 (2.21x, p = 0.021)
+       opp  +/-5 deg    12 vs  9.3 (1.29x)   13 vs 13.3 (0.98x)
+     The locked +/-3 deg hard-aspect window is flat in the first half. Only
+     conjunction +/-5 deg points the same way in both halves, and it reaches
+     significance in only one of them.
+
+4. By violence type (state / non-state / one-sided) at the locked window: nothing
+   (p = 0.18-0.89).
+
+5. Side note: explosion days in event counts are more common on Sundays and Mondays
+   (6.3% / 5.7% vs about 4.1-4.9% on other days), a reporting rhythm in the source
+   data. It can't explain an astrological effect (Mars-Pluto timing has nothing to do
+   with weekdays), but it does show that event counts carry reporting artefacts.
+
+
+CAVEATS
+-------
+- Excluding events without an exact date drops 55% of deaths, including the biggest
+  massacres and battles, which are often dated only by week
+  or month. The test is about exactly dated violence, not total violence.
+- Daily deaths are dominated by a few active conflicts at any given time (Iraq,
+  Syria, Afghanistan, Ukraine...), so the series reflects those wars' own rhythms.
+- Mars-Pluto completes about 19 synodic cycles in this period, enough to test the
+  idea but not a huge sample.
+
+
+POSSIBLE NEXT STEPS
+-------------------
+- If the conjunction / event-count lead is worth pursuing, lock it as a NEW
+  hypothesis (conjunction +/-5 deg, event-count explosions) and test it on separate
+  data: ACLED (independent event coding, global from 2018, Africa from 1997) or the
+  GED candidate releases once they cover enough new months.
+- COW MID v5.0: the high-power replication of the original war-start test
+  (about 2,400 disputes, 1816-2014), with war-level disputes removed.

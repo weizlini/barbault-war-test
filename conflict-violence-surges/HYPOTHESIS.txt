@@ -1,0 +1,45 @@
+LOCKED HYPOTHESIS: MARS-PLUTO vs UCDP GED VIOLENCE SURGES
+=========================================================
+Written 2026-12-15, BEFORE any test was run on this data. Do not edit after the
+first run; record any changes of plan in observations.txt instead.
+
+Background
+----------
+The COW war-start test (wars-starting-dates/) found 14 war starts within +/-3 deg of a
+Mars-Pluto hard aspect vs 6.3 expected (p ~ 0.006). The GPR newspaper-coverage test
+(geopolitical-risk-flareups/) did not replicate it, but GPR measures media attention,
+not violence. UCDP GED records actual organized violence, event by event, with exact
+dates, so it is a direct test of whether violence surges around these aspects.
+
+Data
+----
+UCDP GED Global v26.1, 1989-01-01 to 2025-12-31.
+Only events with an exact date (date_prec = 1, about 358k of 418k events). Events
+dated only to a week, month or year are excluded, because they can't be placed on a
+specific day.
+Daily global series: sum of `best` death estimates over all violence types
+(state-based, non-state, one-sided).
+
+PRIMARY TEST (the one that counts)
+----------------------------------
+Measure:   daily flare-up = log(1 + deaths) minus its 61-day centered rolling median.
+Condition: days when Mars is within +/-3 deg of conjunction, square or opposition with
+           Pluto (0, 90, 180 or 270 deg geocentric, Moshier ephemeris, 12:00 UT).
+Statistic: mean flare-up on those days vs the expectation.
+Test:      two-sided circular-shift permutation test, shifts of 30 days or less
+           excluded.
+Supported if: p < 0.05 AND flare-ups are HIGHER on aspect days.
+Anything else, including a significant result in the opposite direction, counts as
+not supported.
+
+SECONDARY TEST (reported alongside, same settings)
+--------------------------------------------------
+"Explosion" days = top 5% of daily flare-ups. Count of explosion days inside the
++/-3 deg hard-aspect window vs expected.
+
+EXPLORATORY ONLY (no conclusions drawn from these alone)
+--------------------------------------------------------
+- Each aspect type separately (conjunction, opposition, squares) at +/-1, 3, 5 deg
+- Event counts instead of deaths
+- Each violence type separately (state-based / non-state / one-sided)
+About 40+ comparisons, so 2 or more p < 0.05 results are expected by chance alone.
