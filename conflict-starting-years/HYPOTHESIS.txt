@@ -1,0 +1,54 @@
+LOCKED HYPOTHESIS: BARBAULT CYCLIC INDEX vs BRECKE CONFLICT CATALOG (1400-1899)
+===============================================================================
+Written 2026-12-15, BEFORE any test was run on this data. Do not edit after the
+first run; record any changes of plan in observations.txt instead.
+
+Background
+----------
+Against the GPR Index (geopolitical-risk-flareups/), Barbault's index correlated
+strongly with geopolitical risk from 1900-1959 (r = -0.67) but not from 1960 on
+(r = +0.08). Barbault built his theory around 20th-century history, so the pre-1960
+result is in-sample. The post-1960 period is too short to settle it, since the index
+moves in cycles that last decades. The Brecke Conflict Catalog covers 1400-2000,
+which adds five centuries that the 20th-century fit did not use.
+
+Data
+----
+Brecke Conflict Catalog (Conflict-Catalog-18-vars.xlsx), 3,708 violent conflicts with
+32 or more deaths, 1400-2000. Only StartYear and EndYear are used (only 42% of
+conflicts have a start month and 33% have deaths).
+Barbault Cyclic Index: annual mean of 12 monthly samples (15th of each month,
+12:00 UT), the sum of the angular separations of all 10 pairs among Jupiter,
+Saturn, Uranus, Neptune and Pluto. Same definition as wars-starting-dates/test.py.
+
+PRIMARY TEST (the one that counts)
+----------------------------------
+Period:    1400-1899 (500 years). This is the main test because it lies outside the
+           20th century that Barbault's theory was built around.
+Measure:   conflict starts per year, detrended: log(1 + starts) minus its 51-year
+           centered rolling mean.
+           Why detrend: the catalog records more conflicts in later centuries as
+           sources improve. That slow rise could line up by chance with the index's
+           slowest component (Neptune-Pluto, about a 492-year cycle). Detrending
+           removes the rise and leaves the decade-scale swings Barbault's theory is
+           about.
+Statistic: Pearson r between the index (not detrended) and detrended starts.
+Test:      two-sided circular-shift permutation test, shifts of 10 years or less
+           excluded.
+Supported if: p < 0.05 AND r < 0 (lower index = more conflict starts, the direction
+              Barbault predicts).
+Anything else, including a significant positive r, counts as not supported.
+
+SECONDARY TEST (reported alongside, same settings)
+--------------------------------------------------
+Active conflicts per year (StartYear <= year <= EndYear), detrended the same way,
+1400-1899.
+
+EXPLORATORY ONLY (no conclusions drawn from these alone)
+--------------------------------------------------------
+- Raw (not detrended) counts, to show how much the recording trend matters
+- 1900-2000 (the in-sample period), to compare with the GPR result
+- Interstate conflicts only (hyphen in name) vs internal ones (parentheses in name)
+- Europe only (regions 3 and 4), 900-1899, adding the pre-1400 European file
+- Rate of change of the index (dI/dt) instead of its level
+About 15-20 comparisons, so 1 p < 0.05 result is expected by chance alone.

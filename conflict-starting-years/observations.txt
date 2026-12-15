@@ -1,0 +1,98 @@
+CONFLICT STARTING YEARS (BRECKE, 1400-2000): OBSERVATIONS
+=========================================================
+Script:  brecke_barbault_test.py
+Locked:  HYPOTHESIS.txt (written before the first run)
+Data:    Brecke Conflict Catalog, 3,708 conflicts 1400-2000 (2,274 interstate,
+         1,028 internal, 406 unclassified by name), plus 1,147 European conflicts
+         from 900-1399
+Tests:   Circular-shift permutation tests, min shift 10 years. Conflict counts are
+         detrended (log(1+n) minus their 51-year centered mean); the index is not.
+
+
+SUMMARY
+-------
+The locked hypothesis is NOT SUPPORTED. Over 500 years that Barbault's 20th-century
+fit never used, the Cyclic Index has no relationship to conflict outbreaks
+(r = -0.03, p = 0.54). Not one of the ~20 comparisons reaches p < 0.05. That includes
+interstate vs internal conflicts, Europe back to 900, and big wars only. The
+pre-1960 GPR correlation therefore looks specific to the World Wars and does not
+reflect a general law.
+
+
+PRIMARY TEST (locked: detrended conflict starts, 1400-1899)
+-----------------------------------------------------------
+  2,905 conflicts over 500 years
+  r = -0.025 (p = 0.54)  -> NOT SUPPORTED
+  The sign is negative, as Barbault predicts, but the effect is essentially zero:
+  r^2 = 0.0006, so the index accounts for less than 0.1% of the variation.
+
+SECONDARY (locked: detrended active conflicts, 1400-1899)
+---------------------------------------------------------
+  r = -0.062 (p = 0.35). No effect.
+
+
+EXPLORATORY (no conclusions from these alone)
+---------------------------------------------
+1. Raw counts (not detrended), 1400-1899: starts r = -0.11 (p = 0.26), active
+   r = -0.16 (p = 0.11). These are somewhat more negative than the detrended versions,
+   which fits the concern in HYPOTHESIS.txt: part of the raw correlation is the
+   catalog's recording trend lining up with the index's slow Neptune-Pluto component.
+   Either way, nothing is significant.
+
+2. Interstate vs internal conflicts (1400-1899): r = -0.01 and -0.03. Nothing in
+   either.
+
+3. Europe only (the region with the best historical record):
+     900-1899  r = +0.01 (p = 0.67, 1,000 years)
+     900-1399  r = +0.02 (p = 0.47)
+     1400-1899 r = -0.00 (p = 0.99)
+   A thousand years of European conflict show no trace of the index.
+
+4. 1900-2000 (the in-sample period): starts r = +0.06, active r = -0.05, interstate
+   r = -0.03. All not significant. Even in the period Barbault's theory was built
+   around, the NUMBER of conflicts doesn't follow the index. What GPR picked up
+   before 1960 was the size of the World Wars, not a general rise in conflict.
+
+5. Trough vs peak years (1400-1899): 6.4 vs 5.3 starts per year in raw counts, but
+   after detrending +0.04 vs -0.02. The raw gap is mostly the recording trend: the
+   1800s have the most recorded conflicts AND one of the lowest century-average index
+   values (821 deg vs 934-957 deg in the 1500s-1700s). The 1400s also average low
+   (804 deg) but have few recorded conflicts.
+
+6. Post-hoc check, not in the script: BIG wars only. This addresses the objection
+   that Barbault predicts major crises, not every skirmish. Only about a third of
+   conflicts have death counts, so these subsets are small and skewed toward
+   well-documented wars.
+                              1400-1899                     1900-2000
+     >= 10,000 deaths      starts r = -0.02, active -0.07   starts -0.17, active -0.41 (p = 0.21)
+     >= 100,000 deaths     starts r = +0.05, active +0.13   starts -0.06, active -0.34 (p = 0.30)
+   Before 1900, even the biggest wars show nothing; at >= 100k deaths the sign is
+   POSITIVE. Only in the 20th century do active big wars lean negative (r = -0.34
+   to -0.41), the same in-sample World War pattern seen in GPR, and with only 101
+   years even that is not significant.
+
+
+WHERE THIS LEAVES BARBAULT (across all tests)
+---------------------------------------------
+  COW wars, 1816-2007 (wars-starting-dates/)     no correlation
+  GPR, 1900-1959 (in-sample)                     r = -0.67   <- World Wars era
+  GPR, 1960-2026 (out-of-sample)                 r = +0.08
+  Brecke starts, 1400-1899 (locked)              r = -0.03, p = 0.54
+  Brecke Europe, 900-1899                        r = +0.01
+  Brecke big wars (>= 100k), 1400-1899           r = +0.05 / +0.13
+The only support for Barbault comes from the World War era, which his theory was
+built to fit. Every test outside that window, before or after, comes up empty.
+
+
+CAVEATS
+-------
+- Brecke calls the catalog unfinished (he estimates 20%+ more conflicts exist), with
+  more errors further back in time and in some regions. Random gaps weaken a test
+  but would not create or hide a strong effect over 500 years.
+- Coverage before about 1800 is weighted toward Europe, China, Japan and India.
+- The 51-year detrending removes the index's slowest component (Neptune-Pluto)
+  from the comparison. That is deliberate, since that component can't be told
+  apart from improvements in record-keeping. The raw-count results above show it
+  doesn't change the conclusion.
+- The interstate/internal split is based on Brecke's naming convention (hyphen vs
+  parentheses). 406 conflicts follow neither and are left unclassified.
