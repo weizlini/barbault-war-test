@@ -1,0 +1,85 @@
+LOCKED HYPOTHESIS: ENEMY IN THE 7TH OR 12TH HOUSE OF A NATIONAL CHART
+=====================================================================
+Written 2026-12-16 and committed ON ITS OWN (together with the national charts it
+uses), BEFORE any script was written or any test was run. The git history is the
+timestamp. Do not edit after that commit; record any changes of plan in
+observations.txt instead.
+
+Source of the claim
+-------------------
+In horary, natal and mundane astrology the 7th house rules "open enemies" and the
+12th house "secret enemies" (Lilly, Christian Astrology, 1647; carried into mundane
+astrology, e.g. Baigent, Campion & Harvey, Mundane Astrology, 1984). Applied to
+nations through synastry: a country whose chart's Ascendant (its "self") falls in
+another country's 7th or 12th house is that country's natural enemy, so the two
+should fight more often than other pairs of countries that could have fought.
+
+Charts
+------
+national-charts/charts.csv, compiled by national-charts/CHART_RULE.txt (both
+committed with this file). Only USABLE rows (explicit, start_of_day, and the USA
+Sibly chart). A chart applies from effective_from to valid_to.
+Chart computation: Swiss Ephemeris (Moshier), tropical zodiac, Placidus houses, at
+the row's local time converted to UT with utc_offset ("LMT" = longitude / 15 h),
+at the row's lat/lon. Ascendant and Sun are geocentric ecliptic longitudes.
+
+Data
+----
+- COW MID v5.0, participant file (MIDB), 1816-2014. Two charts are a FOUGHT pair if
+  their countries were on opposite sides of at least one dispute whose start date
+  (the later of the two participants' start dates; unknown day = 15th) falls when
+  both charts are in force.
+- COW Direct Contiguity v3.2 (all types: land, and water up to 400 miles) and COW
+  major powers list (State System Membership v2016). These define the pairs that
+  COULD have fought.
+
+Unit of analysis: pairs of charts, not disputes
+-----------------------------------------------
+Repeated disputes between the same two countries (e.g. Israel-Syria) would
+otherwise be counted again and again. The unit is a directed pair (HOST chart H,
+GUEST chart G): does G's Ascendant fall in H's 7th or 12th house? Every undirected
+pair gives two directed pairs, one for each country as host.
+
+PLAUSIBLE pairs: the two countries were directly contiguous, or either was a major
+power, in at least one year when both charts were in force; plus every FOUGHT pair
+(so no fought pair is left out).
+
+PRIMARY TEST (the one that counts)
+----------------------------------
+Hit:       G's Ascendant lies in H's 7th or 12th Placidus house.
+Statistic: number of hits among FOUGHT directed pairs.
+Null:      for each host H separately, the fought label is shuffled among H's
+           plausible guests, keeping the number of fought guests per host. This
+           keeps each host's house sizes and neighbourhood, so it compares each
+           country's actual opponents with the countries it could have fought.
+           100,000 shuffles.
+Test:      two-sided permutation p.
+Supported if: MORE hits than the null mean AND p < 0.00625.
+           This is the project's 8th locked primary test; 0.05 / 8 = 0.00625
+           (Bonferroni, equal to Holm because all earlier primary p > 0.1).
+Also reported: the uncorrected p < 0.05 verdict, hit rates for fought and
+           not-fought pairs, and the number of pairs.
+
+SECONDARY TEST (same null, direction rule and threshold)
+--------------------------------------------------------
+Same as the primary, but the guest's Sun instead of its Ascendant.
+
+ROBUSTNESS (fixed by CHART_RULE.txt; reported for the primary statistic)
+-----------------------------------------------------------------------
+(a) explicit-time charts only (plus the USA); (b) all flagged rows dropped
+(CONFLICT, APPROX, SESSION_START, TZ_UNCERTAIN).
+
+EXPLORATORY ONLY (no conclusions drawn from these alone)
+--------------------------------------------------------
+- 7th house only; 12th house only
+- Whole-sign houses instead of Placidus
+- Disputes at war level only (hostlev 5)
+- Dispute originators only (orig = 1)
+- Guest's Mars instead of Ascendant
+- Disputes counted (not pairs), same per-host null
+About 10 comparisons, so a p < 0.05 result or two is expected by chance alone.
+
+Planned next (separate locked test, not part of this one)
+--------------------------------------------------------
+Transits of Mars, Saturn and Pluto over a country's Descendant or through its 7th
+house at dispute onset.

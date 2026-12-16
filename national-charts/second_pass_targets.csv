@@ -1,0 +1,134 @@
+ccode,country,regime,participations
+365,Russia,USSR,175
+645,Iraq,Republic of Iraq (14 July Revolution),101
+325,Italy,Kingdom of Italy,94
+350,Greece,Kingdom/Republic of Greece,89
+365,Russia,Russian Federation,84
+740,Japan,Meiji Empire (Restoration of Imperial Rule),79
+220,France,Third Republic,72
+160,Argentina,"Argentina (Declaration of Independence, Tucuman)",68
+651,Egypt,"United Arab Republic (Egypt + Syria; Egypt alone 1961-71, then renamed Arab Republic of Egypt)",65
+640,TUR,(no row covering date),59
+365,Russia,Russian Empire,55
+652,Syria,Syrian Arab Republic (secession from UAR),55
+731,North Korea,Democratic People's Republic of Korea,54
+530,ETH,(no row covering date),52
+100,Colombia,Republic of New Granada / Colombia (Ley Fundamental of 17 Nov 1831),48
+355,Bulgaria,Tsardom of Bulgaria (independent) and successors,47
+101,Venezuela,State of Venezuela (separation from Gran Colombia 1830),46
+130,Ecuador,State of Ecuador (Quito act separating from Gran Colombia),45
+93,Nicaragua,State/Republic of Nicaragua (separation from Federation),44
+620,Libya,United Kingdom of Libya (Libyan Arab Republic from 1969 coup),38
+630,IRN,(no row covering date),37
+360,Romania,Romania (independent 1877/78; kingdom 1881; people's republic 1947; post-1989),35
+70,Mexico,"Mexican state (independence, Act of Independence of the Mexican Empire)",35
+310,Hungary,Independent Hungary (Hungarian People's Republic 1918) and successors,34
+663,Jordan,Hashemite Kingdom of (Trans)Jordan,33
+91,Honduras,State/Republic of Honduras (separation from Central American Federation),32
+816,Vietnam,Socialist Republic of Vietnam,31
+710,China,Qing Empire,29
+145,Bolivia,Republic of Bolivia (Act of Independence),28
+150,Paraguay,Republic of Paraguay (Act of Independence 1842),28
+690,Kuwait,State of Kuwait,26
+380,SWD,(no row covering date),26
+90,Guatemala,Republic of Guatemala (decree of 21 March 1847),25
+339,Albania,Post-war Albania (People's Republic 1946; Republic 1991),23
+390,DEN,(no row covering date),23
+811,Cambodia,Kingdom of Cambodia (independence),23
+600,Morocco,Kingdom of Morocco (independent),23
+41,Haiti,Republic/Empire of Haiti (Act of Independence),22
+300,Austria-Hungary,Austro-Hungarian Monarchy (Compromise of 1867),21
+652,Syria,Syrian Republic (independent),21
+531,Eritrea,State of Eritrea,21
+140,Brazil,Republic of Brazil (proclamation of the Republic),19
+345,Yugoslavia/Serbia,Federal Republic of Yugoslavia / Serbia and Montenegro,19
+300,Austria-Hungary,Austrian Empire,18
+230,Spain,Bourbon Kingdom (restored 1814),18
+95,Panama,Republic of Panama (separation from Colombia),17
+817,South Vietnam,Republic of Vietnam,17
+92,El Salvador,Republic of El Salvador (separation from Federation),17
+373,Azerbaijan,Republic of Azerbaijan,17
+704,Uzbekistan,Republic of Uzbekistan (independence from USSR),17
+42,Dominican Republic,Dominican Republic (independence from Haiti 1844; restored 1863-65),16
+94,Costa Rica,Republic of Costa Rica (decree of 31 Aug 1848),16
+660,Lebanon,Lebanese Republic (independent),16
+345,Yugoslavia/Serbia,Federal People's Republic of Yugoslavia / SFRY,16
+700,Afghanistan,Afghan Interim Authority / Islamic Republic of Afghanistan,16
+345,Yugoslavia/Serbia,"Kingdom of Serbs, Croats and Slovenes / Yugoslavia",15
+230,Spain,Francoist State,15
+450,Liberia,Republic of Liberia,15
+372,Georgia,Republic of Georgia,15
+651,Egypt,Kingdom of Egypt,14
+220,France,July Monarchy,13
+344,Croatia,Republic of Croatia,13
+230,Spain,Bourbon Restoration,12
+375,Finland,Republic of Finland,12
+438,Guinea,Republic of Guinea,12
+433,Senegal,Republic of Senegal,12
+702,Tajikistan,Republic of Tajikistan (independence from USSR),12
+616,Tunisia,"Tunisia (Kingdom, Republic from 25 Jul 1957)",11
+698,OMA,(no row covering date),11
+700,Afghanistan,Emirate/Kingdom of Afghanistan (independence),11
+484,Congo,Republic of the Congo (Brazzaville),11
+371,Armenia,Republic of Armenia,11
+345,Yugoslavia/Serbia,Principality/Kingdom of Serbia,10
+678,Yemen Arab Republic,Yemen Arab Republic,10
+694,Qatar,State of Qatar,10
+703,Kyrgyzstan,Republic of Kyrgyzstan (independence from USSR),10
+325,Italy,Kingdom of Sardinia,9
+712,Mongolia,Mongolian People's Republic,8
+615,Algeria,People's Democratic Republic of Algeria,8
+812,Laos,Kingdom of Laos,8
+692,Bahrain,State of Bahrain,8
+679,Yemen,Republic of Yemen (unified),8
+366,Estonia,Republic of Estonia (1918),7
+600,MOR,(no row covering date),7
+790,Nepal,Kingdom of Nepal (Shah dynasty),7
+165,Uruguay,Oriental Republic of Uruguay (oath of 1830 Constitution),7
+432,Mali,Republic of Mali,7
+812,Laos,Lao People's Democratic Republic,7
+700,Afghanistan,Islamic Emirate of Afghanistan (Taliban),7
+235,POR,(no row covering date),6
+220,France,Second Republic,6
+645,Iraq,Kingdom of Iraq (independent),6
+700,Afghanistan,Democratic Republic of Afghanistan,6
+305,Austria,Second Republic,6
+811,Cambodia,Kingdom of Cambodia (restored),6
+343,North Macedonia,Republic of Macedonia,6
+220,France,Bourbon Restoration (Kingdom of France),5
+329,Two Sicilies,Kingdom of the Two Sicilies,5
+269,Saxony,Kingdom of Saxony,5
+651,Egypt,Republic of Egypt,5
+678,Yemen Arab Republic,Mutawakkilite Kingdom of Yemen,5
+811,Cambodia,Democratic Kampuchea,5
+482,Central African Republic,Central African Republic,5
+346,Bosnia and Herzegovina,Republic of Bosnia and Herzegovina,5
+212,LUX,(no row covering date),5
+327,Papal States,Papal States,4
+436,Niger,Republic of Niger,4
+359,Moldova,Republic of Moldova,4
+349,Slovenia,Republic of Slovenia,4
+740,Japan,Tokugawa Shogunate,3
+481,Gabon,Gabonese Republic,3
+652,SYR,(no row covering date),3
+404,Guinea-Bissau,Republic of Guinea-Bissau,3
+705,Kazakhstan,Republic of Kazakhstan (independence from USSR),3
+700,Afghanistan,Islamic State of Afghanistan,3
+367,Latvia,Republic of Latvia (restored),3
+337,Tuscany,Grand Duchy of Tuscany,2
+220,France,Provisional Government of the French Republic,2
+670,Saudi Arabia,Kingdom of Hejaz and Nejd (and Dependencies),2
+701,Turkmenistan,Republic of Turkmenistan (independence from USSR),2
+345,Yugoslavia/Serbia,Republic of Serbia (independent),2
+332,Modena,Duchy of Modena,1
+339,ALB,(no row covering date),1
+280,Mecklenburg-Schwerin,Grand Duchy of Mecklenburg-Schwerin,1
+615,ALG,(no row covering date),1
+235,Portugal,Revolutionary transition (Junta de Salvacao Nacional),1
+730,Korea,Joseon Kingdom,1
+350,GRC,(no row covering date),1
+651,EGY,(no row covering date),1
+581,Comoros,Comoros (unilateral declaration),1
+370,Belarus,Republic of Belarus,1
+760,Bhutan,Kingdom of Bhutan (Wangchuck monarchy),1
+341,Montenegro,Republic of Montenegro,1

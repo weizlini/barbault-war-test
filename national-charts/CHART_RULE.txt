@@ -1,0 +1,56 @@
+NATIONAL CHART SELECTION RULE
+=============================
+Written 2026-12-16. This rule decides which chart each country gets, BEFORE any test
+pairs a chart with conflict data. Once locked, charts.csv is compiled by this rule
+and committed together with the test hypothesis, before any test is run.
+
+Scope
+-----
+States that appear in COW MID v5.0 (MIDB: 195 states, 1816-2014).
+
+One chart per state per regime
+------------------------------
+1. The chart is the legal moment the current state came into being: independence,
+   unification, or the founding act of the regime COW codes under that country code.
+   Where COW's country code spans several regimes (for example Germany 1871 / 1949 /
+   1990, France 1792 / 1870 / 1958), each regime gets its own chart, and a dispute
+   uses the chart in force on its start date.
+2. Time: the documented legal effective time of that act (for example independence
+   at midnight local time, a proclamation timed by official record).
+3. Place: the capital at the time of the act (or where the act was signed, if the
+   record names it). Time zone: the official civil time then in force there.
+4. Exception: if no legal time is documented but one chart is clearly the
+   standard one in mundane astrology, use it and mark it tier 2. Only the USA is
+   named in advance: the Sibly chart, 1776-07-04 17:10 LMT, Philadelphia.
+5. Anything else with no documented time is LEFT OUT. No guessed times, no noon
+   charts, no rectified charts.
+6. Disputes that start before a state's first chart are excluded for that state.
+
+charts.csv columns
+------------------
+ccode, country, regime, valid_from, valid_to, date_local, time_local, utc_offset,
+place, lat, lon, tier (1 = documented legal time, 2 = standard astrological chart),
+source (URL or citation for the time), notes
+
+How charts.csv was compiled
+---------------------------
+- First pass: seven research agents, one per region (regions/*_charts.csv).
+- Second pass: the excluded regimes with the most dispute participations were
+  researched again (second_pass/*.csv; targets in second_pass_targets.csv).
+- build_charts.py merges them: a second-pass row replaces the first-pass row with
+  the same ccode and regime. It adds effective_from = the later of valid_from and
+  the chart date (rule 6).
+- Only history sources were used for times; no astrology sources (except the
+  USA Sibly chart, named in advance).
+
+Decisions fixed before any test (2026-12-16)
+--------------------------------------------
+- A chart is USABLE if time_basis is explicit, start_of_day or
+  astrological_standard. start_of_day charts (legal instrument effective from a
+  date, no hour; 00:00 local) are included in primary tests.
+- Every usable row is used exactly as recorded, including rows flagged CONFLICT,
+  APPROX, SESSION_START or TZ_UNCERTAIN, and the regime splits the research agents
+  made. No row is changed after this file is committed.
+- Robustness checks in every test using these charts: (a) explicit times only
+  (plus the USA), (b) all flagged rows dropped.
+- "LMT" offsets = capital longitude / 15 hours.
