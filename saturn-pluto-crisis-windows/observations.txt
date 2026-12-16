@@ -1,0 +1,75 @@
+SATURN-PLUTO CRISIS WINDOWS: OBSERVATIONS
+=========================================
+Script:  saturn_pluto_test.py
+Locked:  HYPOTHESIS.txt, committed on its own (7cb0914, 2026-12-16 10:06) BEFORE the
+         script existed. This is the project's first test whose order of events is
+         provable from git history.
+Orb:     ±10 deg of conjunction, square or opposition (22.1% of days, 1400-2026)
+Threshold: p < 0.0083 (0.05 / 6 locked primary tests)
+
+
+SUMMARY
+-------
+The locked hypothesis is NOT SUPPORTED. Over 500 years of Brecke conflicts that
+Tarnas's examples don't come from, years spent in a Saturn-Pluto hard-aspect window
+have no more conflict outbreaks than other years (r = -0.02, p = 0.60). The MID
+secondary is also flat (0.98x). The two World Wars starting near Saturn-Pluto
+alignments look like coincidence, not a general pattern.
+
+
+PRIMARY (locked: Brecke 1400-1899, detrended starts vs annual in-orb share)
+--------------------------------------------------------------------------
+  r = -0.023 (p = 0.60)  -> NOT SUPPORTED
+  The sign is even slightly the wrong way.
+  Years mostly in orb (n = 111): 5.78 starts/yr (detrended -0.021)
+  Years never in orb  (n = 299): 5.88 starts/yr (detrended +0.009)
+
+SECONDARY (locked: MID dispute starts below war level, 1816-2014, n = 2,073)
+---------------------------------------------------------------------------
+  455 starts on in-orb days vs 463.7 expected (0.98x, p = 0.80)  -> NOT SUPPORTED
+
+
+EXPLORATORY (no conclusions from these alone)
+---------------------------------------------
+1. Brecke 1400-1899: nothing at any orb or aspect.
+     orb ±5 r = -0.01 | ±15 r = -0.02 | conj -0.02 | square -0.02 | opp +0.01
+     interstate only r = -0.04 | wars with >= 10,000 deaths r = -0.00
+   Every p > 0.29. Tarnas's wide orbs (±15) do no better than tight ones.
+
+2. Brecke 1900-2000 (the period Tarnas's examples come from):
+     all starts r = +0.10 (p = 0.46) | big wars (>= 10k deaths) r = +0.15 (p = 0.13)
+   Leaning positive in-sample, as you'd expect when the examples were chosen from
+   this century, but not significant even here.
+
+3. MID at other orbs: ±5 0.93x, ±15 0.97x. Nothing.
+
+4. COW interstate war starts (n = 95): 28 vs 21.0 expected (1.33x, p = 0.04).
+   This is the one nominal "hit" (about 1 expected by chance across ~15
+   comparisons). It is the same small COW war list that produced the dead Mars-Pluto
+   lead, and it includes WWI (1914) and WWII (1939), the very wars Tarnas built the
+   claim around, so it is partly in-sample. The 2,073 MID disputes over the same
+   period show 0.98x.
+
+5. GPR historical index 1900-2026: r = +0.03 (p = 0.68). Geopolitical-risk coverage
+   is no higher during Saturn-Pluto windows, even in Tarnas's own century.
+
+
+INTERPRETATION
+--------------
+- Saturn-Pluto, the most-cited modern Western war pair, fails its locked test: about
+  57 aspect phases over 500 years, and no rise in conflict outbreaks.
+- The pattern matches every other test in this project: a slight lean in the small
+  set of famous wars the claim was built from (COW 1.33x, Brecke 1900-2000 r = +0.10
+  to +0.15), and nothing in the large out-of-sample sets (Brecke 1400-1899, MID).
+- Tarnas's examples work because wide orbs cover about a third of all time (±15 deg =
+  33.6% of days), so any major war has roughly a 1-in-3 chance of "matching".
+
+
+CAVEATS
+-------
+- Brecke counts all conflicts equally. Tarnas speaks of collective "crisis", which
+  might show in severity rather than frequency. The >= 10,000-death subset (which
+  has death counts for only about a third of conflicts) shows nothing before 1900
+  either.
+- Annual resolution: a window covering part of a year counts as a fractional share.
+- Same detrending and data caveats as conflict-starting-years/observations.txt.
