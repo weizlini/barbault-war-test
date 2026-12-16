@@ -1,0 +1,85 @@
+LOCKED HYPOTHESIS: MARS ANGULAR LINES OF THE ARIES INGRESS vs UCDP GED EVENT LOCATIONS
+=====================================================================================
+Written 2026-12-16 and committed ON ITS OWN, BEFORE any script was written or any
+test was run on conflict data. The git history is the timestamp: the commit adding
+this file comes before the commit adding the script and results. Do not edit after
+that commit; record any changes of plan in observations.txt instead.
+
+Source of the claim
+-------------------
+In mundane astrology the Aries ingress chart (the moment the Sun enters 0 deg Aries)
+is the standard chart for the coming year ("revolution of the year": Ptolemy, Abu
+Ma'shar; Baigent, Campion & Harvey, Mundane Astrology, 1984). Mars on an angle of a
+place's ingress chart (rising, setting, culminating or anti-culminating) is read as
+violence or war for that place during the year. Astrocartography (Jim Lewis) maps
+the places where each planet is on an angle as lines on the globe. This is the
+project's first LOCATION test: earlier tests only asked WHEN, this one asks WHERE.
+
+Chart and line definitions (ephemeris only)
+-------------------------------------------
+- Ingress moment for year Y: when the Sun's geocentric tropical longitude = 0 deg
+  (Swiss Ephemeris, Moshier). Ingress year Y = [ingress Y, ingress Y+1).
+- At that moment: Mars's geocentric right ascension RA and declination dec, and
+  Greenwich sidereal time GST (all in degrees).
+- For a place at latitude phi, east longitude lam, Mars's local hour angle is
+  H = GST + lam - RA. Mars is on the
+      MC (culminating)        when H = 0
+      IC (anti-culminating)   when H = 180
+      ASC (rising)            when H = -H0
+      DSC (setting)           when H = +H0,   where cos H0 = -tan(phi) tan(dec).
+  If |tan(phi) tan(dec)| > 1 Mars does not rise or set there: only MC and IC count.
+- Distance of a place from the Mars lines = smallest |H - line|, wrapped to
+  0-180 deg. This equals degrees of longitude along the place's own parallel.
+- A place is IN ORB if that distance is 10 deg or less.
+Base rate, computed from the ephemeris only, before looking at any conflict data:
+  IN ORB covers 22.2% of longitudes at any latitude GED covers (checked for
+  1989-2024 at latitudes 0, 30 and 50 deg).
+
+Data
+----
+UCDP GED Global v26.1. Events whose date_start falls in ingress years 1989-2024
+(ingress 1989-03-20 to the 2025 ingress), giving 36 ingress years. The 2025 ingress
+year is incomplete in the data and is excluded, as are events before the 1989
+ingress. Only events with where_prec <= 4 (located to a first-order admin region or
+better); country-level and vaguer locations are excluded. All violence types.
+Each event is assigned to the ingress year of its date_start.
+
+PRIMARY TEST (the one that counts)
+----------------------------------
+Statistic: for each ingress year, the share of that year's events that are IN ORB of
+           that year's Mars lines; then the mean of those 36 yearly shares. Each
+           year gets equal weight, because the ingress is a yearly chart.
+Null:      for each year independently, rotate that year's Mars lines by a uniform
+           random longitude offset (the same as shifting all of the year's events
+           east or west together). This keeps the geography and clustering of
+           each year's conflicts and keeps the 22.2% coverage. It is justified
+           because the ingress falls at a different hour each year, so where the
+           lines land in longitude varies across years. 100,000 draws.
+Test:      two-sided permutation p from that null.
+Supported if: the observed mean share is ABOVE the null mean AND p < 0.0071.
+           This threshold corrects for multiple testing. This is the project's 7th
+           locked primary test (Mars-Pluto on GED, Mars-Pluto on MID, Barbault on
+           Brecke, Bonatti on COW, Bonatti replication on UCDP, Saturn-Pluto on
+           Brecke, and this one). 0.05 / 7 = 0.0071 (Bonferroni, which equals Holm
+           here because all earlier primary p-values are > 0.1).
+Also reported: whether it would pass at the uncorrected p < 0.05.
+Power note: the real sample size is 36 years, not the number of events, because the
+           whole year's events move together under the null. Only a large effect
+           can pass.
+
+SECONDARY TEST (reported alongside, same null, direction rule and threshold)
+----------------------------------------------------------------------------
+Same as the primary, but each year's share is weighted by deaths: sum of `best` for
+IN ORB events divided by the year's total `best`; then the mean over the 36 years.
+
+EXPLORATORY ONLY (no conclusions drawn from these alone)
+--------------------------------------------------------
+- Orbs of 5 and 15 deg
+- Each angle separately (MC, IC, ASC, DSC)
+- Each violence type separately (state-based / non-state / one-sided)
+- Event-weighted pooling (all events of all years together, same per-year null)
+- Conflict onsets only: the first GED event of each conflict_new_id
+- Saturn lines of the same ingress charts, as a comparison malefic
+- Mars lines of the other three quarterly ingresses (Cancer, Libra, Capricorn),
+  each applied to its own quarter
+About 20 comparisons, so about 1 p < 0.05 result is expected by chance alone.
