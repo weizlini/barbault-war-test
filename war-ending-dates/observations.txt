@@ -1,0 +1,131 @@
+WAR ENDING DATES (BONATTI'S MARS-RETROGRADE RULE): OBSERVATIONS
+================================================================
+Script:  mars_retrograde_endings_test.py
+Locked:  HYPOTHESIS.txt (written before the first run)
+Data:    COW Inter-State Wars v4.0 (95 wars, 1816-2007, all with day-level end dates)
+         COW MID v5.0 (2,031 disputes with known start and end days, not ongoing)
+Mars retrograde on 9.4% of days. Circular-shift permutation tests, min shift 30 days.
+
+
+SUMMARY
+-------
+Neither locked test is supported, but both lean the way Bonatti predicts: wars end a
+little LESS often while Mars is retrograde (0.78x and 0.82x). The strict reading
+("no war ends until Mars goes direct") is clearly false. 7 of 95 COW wars and 85 of
+1,089 MID force disputes ended during retrograde, and wars that started during a
+retrograde ended inside it at about the chance rate. One exploratory pattern stands
+out: COW wars bunch up ending in the month or so AFTER Mars goes direct. It is a
+small-sample, post-hoc lead, and the much larger MID data does not reproduce it.
+
+
+PRIMARY TEST (locked: COW war end dates on retrograde days)
+-----------------------------------------------------------
+  7 vs 9.0 expected (0.78x, p = 0.61)  -> NOT SUPPORTED
+  The direction is right, but with 95 wars a 22% shortfall is indistinguishable from
+  chance.
+
+SECONDARY (locked: MID use-of-force/war disputes lasting >= 1 day, n = 1,089)
+----------------------------------------------------------------------------
+  85 vs 103.1 expected (0.82x, p = 0.12)  -> NOT SUPPORTED
+  Same direction, a bit closer to significance, still within chance.
+
+
+EXPLORATORY (no conclusions from these alone)
+---------------------------------------------
+1. Literal reading ("a war that appears under retrograde Mars doesn't end until he
+   goes direct"):
+     COW: 2 of 9 wars that started during retrograde also ended inside it
+          (22% vs 16% expected, p = 0.60)
+     MID: 23 of 96 (24% vs 28% expected, p = 0.40)
+   No sign of the rule: wars started under retrograde end before the direct station
+   at the normal rate.
+
+2. Endings in the 30 days AFTER Mars stations direct:
+     COW: 9 vs 3.6 expected (2.49x, p = 0.010)   <- the one notable result
+     MID: 38 vs 41.8 (0.91x, p = 0.62)
+   The 9 COW wars: Chaco (1935), Third Sino-Japanese (1941, a COW coding artefact:
+   it ends the day before Pearl Harbor because it merges into WWII), Nomonhan (1939),
+   Sinai (1956), Six Day War (1967), Football War (1969), Angola (1976), Second
+   Ogaden phase 2 (1978), Kosovo (1999).
+   Checks run after seeing this result (post-hoc, so treat with extra caution):
+     - Window length: 15 d 3 vs 1.8 (p = 0.35); 45 d 14 vs 5.4 (p = 0.0009);
+       60 d 14 vs 7.2 (p = 0.012). It holds from 30 to 60 days but not at 15.
+     - Starts too: COW war STARTS are also high in the 30 days after the direct
+       station (7 vs 3.6, p = 0.06). Short wars that start just after the station
+       also end just after it (Six Day War, Football War, Sinai), so part of the
+       "ending" pile-up comes from the starts.
+     - Removing that overlap: wars lasting > 90 days still show it (5 vs 2.3,
+       p = 0.046), but only 5 wars.
+     - MID shows nothing at 15, 45 or 60 days (0.81x-1.07x, all p > 0.45).
+   Verdict: interesting but weak. It is post-hoc (I tried several window lengths), it
+   rests on 9-14 wars, and it disappears in MID's 1,089 disputes, which cover many
+   of the same conflicts.
+
+3. Endings in the 30 days BEFORE Mars stations retrograde: COW 1.09x, MID 0.89x.
+   Nothing.
+
+4. All MID disputes, any hostility level, including single-day incidents (n = 2,031):
+   192 vs 192.4 expected (1.00x, p = 0.99). Exactly at chance.
+
+
+INTERPRETATION
+--------------
+- Bonatti's rule, read strictly, is falsified: wars end during Mars retrograde
+  routinely.
+- Read loosely as "somewhat fewer endings during retrograde", the data lean that way
+  in both locked tests (0.78x, 0.82x), but neither is significant. The broadest
+  sample (all MID disputes) is exactly 1.00x.
+- The COW "endings after the direct station" pattern is the strongest-looking result
+  here. It is the only one worth a new locked test, and only on independent data.
+
+
+CAVEATS
+-------
+- COW war end dates are the last end date across all participants and phases. Some
+  wars "end" for coding reasons (e.g. Third Sino-Japanese merging into WWII).
+- MID end dates mark the last militarized incident, not a peace agreement.
+- COW wars and MID war-level disputes overlap, so the two locked tests are not fully
+  independent.
+- Bonatti framed the rule within the Aries-ingress chart (a retrograde Mars in the
+  revolution of the year). This test uses the simpler daily reading: Mars retrograde
+  on the day the war ends.
+
+
+REPLICATION OF THE AFTER-DIRECT LEAD (UCDP CONFLICT TERMINATION)
+================================================================
+Script:  ucdp_after_direct_test.py
+Locked:  HYPOTHESIS_2_ucdp_after_direct.txt (written before the first run)
+Data:    UCDP Conflict Termination v4-2024, 1946-2023. Non-interstate episodes
+         (extrasystemic, internal, internationalized internal) with an exact end date.
+         After-direct window = 3.9% of days.
+
+RESULT: NOT REPLICATED. The lead is dead.
+
+  PRIMARY (exact end date, n = 211):         6 vs 8.2 expected (0.73x, p = 0.45)
+  SECONDARY (exact or day-assigned, n = 283): 6 vs 11.0 expected (0.54x, p = 0.20)
+  Both go the OPPOSITE way to the COW lead (fewer endings after the direct station,
+  not more), though neither is significant.
+
+Exploratory:
+  - Endings on retrograde days (Bonatti's original reading): 18 vs 20.0 (0.90x,
+    p = 0.70). Same weak lean as COW/MID, again within chance.
+  - 60-day window: 10 vs 16.4 (0.61x, p = 0.16). Also the opposite way.
+  - Deliberate endings only (peace agreement, ceasefire, victory; n = 159):
+    6 vs 6.2 (0.97x, p = 0.90). Exactly at chance.
+  - Interstate episodes (n = 48): 6 vs 1.9 (3.21x, p = 0.03). This is NOT
+    independent evidence. The 6 endings are the same COW wars that produced the
+    lead: the Six Day War counted three times (Israel vs Egypt, Jordan and Syria,
+    all ending 1967-06-10), Sinai 1956, the Football War 1969 and Ogaden 1978. It
+    just re-measures the original handful of wars.
+
+Conclusion: the after-direct pile-up came from a few interstate wars, several of them
+short wars that both started and ended just after the station. With independent
+conflicts (211 civil and colonial terminations) it disappears and even reverses.
+Bonatti's Mars-retrograde rule, in any reading tested here (strict, loose or
+after-direct), is not supported.
+
+
+POSSIBLE NEXT STEPS
+-------------------
+- Move on to the next ranked signature in the research report (Saturn-Pluto,
+  Mars on an angle of the Aries ingress, Mars-Saturn conjunction).

@@ -1,0 +1,52 @@
+LOCKED HYPOTHESIS: BONATTI'S RULE (WARS DO NOT END WHILE MARS IS RETROGRADE)
+============================================================================
+Written 2026-12-16, BEFORE any test was run on this data. Do not edit after the
+first run; record any changes of plan in observations.txt instead.
+
+Source of the rule
+------------------
+Guido Bonatti, Liber Astronomiae, Tr. 8.1 (Abu Ma'shar via Bonatti, Dykes translation),
+in the context of Mars in the revolution of the year: if Mars is retrograde, war "will
+appear, but its appearance will not be come to an end until Mars goes direct".
+(See reports/Mundane astrology war signatures.md.)
+
+Mars is retrograde about 9.4% of days (about 2.5 months every ~26 months), so the
+rule makes a sharp prediction: wars should rarely or never END on days when Mars is
+retrograde. This is the project's first test of war ENDINGS rather than starts.
+
+Retrograde definition
+---------------------
+Mars is retrograde on a day if its geocentric ecliptic longitude speed is negative at
+12:00 UT (Swiss Ephemeris, Moshier, FLG_SPEED).
+
+PRIMARY TEST (the one that counts)
+----------------------------------
+Data:      COW Inter-State War Data v4.0, all 95 wars, 1816-2007. A war's end date is
+           the LATEST end date of any participant in any phase (EndYear/Month/Day 1
+           and 2). All 95 have day-level end dates.
+Statistic: number of wars whose end date falls on a Mars-retrograde day vs expected.
+Test:      two-sided circular-shift permutation test over 1816-01-01 to 2007-12-31,
+           shifts of 30 days or less excluded.
+Supported if: p < 0.05 AND FEWER wars end on retrograde days than expected.
+Anything else counts as not supported. That includes a significant EXCESS of
+endings during retrograde, which contradicts the rule.
+
+SECONDARY TEST (reported alongside, same settings)
+--------------------------------------------------
+Data:      COW MID v5.0 disputes that reached use of force or war (hostlev 4-5), with
+           known start and end days, lasting at least 1 day (start date != end date),
+           and not ongoing at the end of 2014. Single-day incidents are excluded
+           because they never "appear" as an ongoing conflict.
+Statistic and test: as above, over 1816-01-01 to 2014-12-31.
+Supported if: p < 0.05 AND fewer endings on retrograde days than expected.
+
+EXPLORATORY ONLY (no conclusions drawn from these alone)
+--------------------------------------------------------
+- Literal reading: of wars/disputes that START while Mars is retrograde, how many END
+  before Mars goes direct (i.e. inside the same retrograde period)? The rule predicts
+  none. This is compared with a circular shift of the retrograde periods.
+- Pile-up after the direct station: are endings overrepresented in the 30 days after
+  Mars stations direct?
+- All MID disputes (any hostility level), and the 30 days before vs after the
+  retrograde station.
+About 8-10 comparisons, so 0-1 p < 0.05 results are expected by chance alone.

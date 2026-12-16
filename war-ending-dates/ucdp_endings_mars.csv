@@ -1,0 +1,506 @@
+c_epid,conflict_id,location,side_b,type_of_conflict,c_outcome,c_ependprec,end_date,retro,after_direct
+20001,200,Bolivia,Popular Revolutionary Movement,3,4.0,1.0,1946-07-21,False,False
+20002,200,Bolivia,MNR,3,3.0,1.0,1949-09-16,False,False
+20003,200,Bolivia,MNR,3,4.0,1.0,1952-04-12,True,False
+20004,200,Bolivia,ELN,3,3.0,1.0,1967-10-16,False,False
+20101,201,Cambodia (Kampuchea),Khmer Issarak,1,1.0,1.0,1953-11-09,False,False
+20201,202,China,PLA,3,4.0,1.0,1949-12-08,False,False
+20301,203,Greece,DSE,3,3.0,1.0,1949-10-16,False,False
+20401,204,Indonesia,Indonesian People's Army,1,1.0,1.0,1949-08-15,False,False
+20501,205,Iran,KDPI,4,3.0,1.0,1946-12-16,False,False
+20502,205,Iran,KDPI,3,5.0,5.0,1968-12-31,False,False
+20503,205,Iran,KDPI,3,5.0,5.0,1988-12-31,False,False
+20504,205,Iran,KDPI,3,5.0,2.0,1990-08-17,False,False
+20505,205,Iran,KDPI,3,5.0,2.0,1993-11-11,False,False
+20506,205,Iran,KDPI,3,5.0,2.0,1996-07-28,False,False
+20507,205,Iran,KDPI,3,5.0,2.0,2016-12-20,False,False
+20508,205,Iran,KDPI,3,5.0,2.0,2018-10-12,False,False
+20601,206,Iran,Republic of Azerbaijan,4,3.0,1.0,1946-12-16,False,False
+20701,207,Israel,IZL [Etzel],1,5.0,5.0,1946-12-31,False,False
+20801,208,Laos,Lao Issara,1,4.0,5.0,1953-12-31,False,False
+20901,209,Philippines,Huk,3,3.0,5.0,1954-12-31,False,False
+20902,209,Philippines,CPP,3,2.0,3.0,1997-12-30,False,False
+21001,210,Russia (Soviet Union),Forest Brothers,3,5.0,5.0,1948-12-31,False,False
+21101,211,Russia (Soviet Union),"LNPA, LTS(p)A",3,5.0,5.0,1946-12-31,False,False
+21201,212,Russia (Soviet Union),BDPS,3,5.0,5.0,1948-12-31,False,False
+21301,213,Russia (Soviet Union),UPA,3,5.0,5.0,1950-12-31,False,False
+21401,214,"France, Thailand",Government of Thailand,2,1.0,1.0,1946-11-17,False,False
+21501,215,"Albania, United Kingdom",Government of United Kingdom,2,2.0,5.0,1946-12-31,False,False
+21601,216,Vietnam (North Vietnam),Viet minh,1,1.0,1.0,1954-07-20,True,False
+21701,217,China,Taiwanese insurgents,3,3.0,1.0,1947-03-24,False,False
+21801,218,"India, Pakistan",Government of Pakistan,2,2.0,1.0,1948-12-31,False,False
+21802,218,"India, Pakistan",Government of Pakistan,2,1.0,1.0,1965-12-15,False,False
+21803,218,"India, Pakistan",Government of Pakistan,2,1.0,3.0,1971-12-17,False,False
+21804,218,"India, Pakistan",Government of Pakistan,2,5.0,5.0,1984-12-31,False,False
+21805,218,"India, Pakistan",Government of Pakistan,2,5.0,5.0,1987-12-31,False,False
+21806,218,"India, Pakistan",Government of Pakistan,2,5.0,5.0,1992-12-31,True,False
+21807,218,"India, Pakistan",Government of Pakistan,2,5.0,2.0,1994-11-28,False,False
+21808,218,"India, Pakistan",Government of Pakistan,2,2.0,1.0,2003-11-26,False,False
+21809,218,"India, Pakistan",Government of Pakistan,2,2.0,1.0,2020-12-31,False,False
+21901,219,Madagascar (Malagasy),MDRM,1,3.0,5.0,1947-12-31,False,False
+22001,220,Paraguay,"Opposition coalition (Febreristas, Liberals and Communists)",3,3.0,1.0,1947-08-21,False,False
+22002,220,Paraguay,Military faction (forces of Alfredo Stroessner),3,4.0,1.0,1954-05-05,False,False
+22003,220,Paraguay,Military faction (forces of Andres Rodriguez),3,4.0,1.0,1989-02-03,False,False
+22101,221,Myanmar (Burma),KNU,3,5.0,1.0,1992-11-22,False,False
+22102,221,Myanmar (Burma),KNU,3,5.0,1.0,1995-07-13,False,False
+22103,221,Myanmar (Burma),KNU,3,5.0,4.0,1998-07-14,False,False
+22104,221,Myanmar (Burma),"DKBA 5, KNU",3,2.0,5.0,2011-12-31,False,False
+22105,221,Myanmar (Burma),DKBA 5,3,5.0,1.0,2013-04-29,False,False
+22201,222,Myanmar (Burma),CPB,3,6.0,1.0,1988-12-31,False,False
+22202,222,Myanmar (Burma),ABSDF,3,5.0,5.0,1992-12-31,True,False
+22203,222,Myanmar (Burma),ABSDF,3,5.0,5.0,1994-12-31,False,False
+22204,222,Myanmar (Burma),PSLF,3,5.0,5.0,2015-11-13,False,False
+22205,222,Myanmar (Burma),PSLF,3,5.0,2.0,2019-12-20,False,False
+22301,223,Myanmar (Burma),Mujahid Party,3,3.0,1.0,1961-11-15,False,False
+22302,223,Myanmar (Burma),RPF,3,5.0,5.0,1978-12-31,False,False
+22303,223,Myanmar (Burma),RSO,3,5.0,3.0,1991-12-29,False,False
+22304,223,Myanmar (Burma),RSO,3,5.0,1.0,1994-06-23,False,False
+22305,223,Myanmar (Burma),ULA,3,2.0,1.0,2020-11-26,False,True
+22401,224,Myanmar (Burma),NMSP,3,5.0,5.0,1963-12-31,False,False
+22402,224,Myanmar (Burma),NMSP,3,5.0,1.0,1990-03-22,False,False
+22403,224,Myanmar (Burma),BMA,3,3.0,4.0,1996-12-23,False,False
+22501,225,Costa Rica,National Liberation Army,3,4.0,1.0,1948-04-20,False,True
+22601,226,"Hyderabad, India",Government of India,2,4.0,1.0,1948-09-18,False,False
+22701,227,India,CPI,3,5.0,5.0,1951-12-31,False,False
+22702,227,India,CPI-ML,3,3.0,5.0,1971-12-31,False,False
+22703,227,India,PWG,3,5.0,1.0,1994-12-02,False,False
+22801,228,"Egypt, Iraq, Israel, Jordan, Lebanon, Syria",Government of Israel,2,2.0,1.0,1949-01-07,False,False
+22901,229,Malaysia,CPM,1,6.0,1.0,1957-08-31,False,False
+23001,230,Yemen (North Yemen),Opposition coalition,3,4.0,1.0,1948-03-15,True,False
+23101,231,Myanmar (Burma),PNDF,3,3.0,1.0,1950-05-05,False,True
+23102,231,Myanmar (Burma),KIO,3,2.0,5.0,1992-12-31,True,False
+23103,231,Myanmar (Burma),KIO,3,5.0,5.0,2019-12-31,False,False
+23201,232,"China, Taiwan",Government of Taiwan,2,5.0,5.0,1950-12-31,False,False
+23202,232,"China, Taiwan",Government of Taiwan,2,5.0,5.0,1954-12-31,False,False
+23203,232,"China, Taiwan",Government of Taiwan,2,5.0,5.0,1958-12-31,False,True
+23301,233,Guatemala,Military faction (Guatemala),3,3.0,1.0,1949-07-19,False,False
+23302,233,Guatemala,Forces of Carlos Castillo Armas,3,4.0,1.0,1954-06-27,True,False
+23303,233,Guatemala,FAR I,3,5.0,5.0,1963-12-31,False,False
+23304,233,Guatemala,URNG,3,1.0,5.0,1995-12-31,False,False
+23401,234,Israel,Hamas,3,5.0,5.0,1994-12-31,False,False
+23501,235,"North Korea, South Korea",Government of South Korea,2,2.0,1.0,1953-07-27,False,False
+23601,236,China,Tibet,3,3.0,1.0,1950-10-09,False,False
+23602,236,China,Tibet,3,5.0,5.0,1956-12-31,False,False
+23603,236,China,Tibet,3,3.0,1.0,1959-04-23,False,False
+23701,237,Indonesia,Republic of South Moluccas,3,3.0,1.0,1950-11-15,False,False
+23801,238,United States of America,Puerto Rican Nationalist Party,1,3.0,1.0,1950-11-01,False,False
+23901,239,"Egypt, United Kingdom",Government of United Kingdom,2,5.0,5.0,1952-12-31,False,False
+24001,240,Thailand,Military faction (navy),3,3.0,1.0,1951-07-01,False,False
+24002,240,Thailand,CPT,3,5.0,5.0,1982-12-31,False,False
+24101,241,Kenya,Mau Mau,1,3.0,5.0,1956-12-31,False,False
+24201,242,Cuba,M-26-7,3,3.0,1.0,1953-07-27,False,False
+24202,242,Cuba,M-26-7,3,4.0,5.0,1958-12-31,False,True
+24203,242,Cuba,Cuban Revolutionary Council,4,3.0,1.0,1961-04-20,False,False
+24301,243,Indonesia,Darul Islam,3,5.0,5.0,1953-12-31,False,False
+24302,243,Indonesia,"Darul Islam, Permesta Movement, PRRI",3,2.0,5.0,1961-12-31,False,False
+24401,244,Morocco,Istiqlal,1,1.0,1.0,1956-03-02,False,False
+24501,245,Tunisia,National Liberation Army,1,6.0,4.0,1956-03-20,False,False
+24601,246,Algeria,FLN ,1,1.0,1.0,1962-03-19,False,False
+24702,247,Argentina,Military faction (colorados),3,3.0,1.0,1963-09-22,False,False
+24801,248,Cyprus,EOKA,1,1.0,1.0,1959-02-19,False,False
+24901,249,South Vietnam,FNL,4,6.0,5.0,1964-12-31,False,False
+25001,250,"Hungary, Russia (Soviet Union)",Government of Russia (Soviet Union),2,4.0,1.0,1956-11-14,False,False
+25101,251,India,NNC,3,5.0,5.0,1959-12-31,False,False
+25102,251,India,NNC,3,5.0,1.0,1968-06-15,False,False
+25103,251,India,NSCN-IM,3,2.0,1.0,1997-07-22,False,False
+25104,251,India,NSCN-IM,3,2.0,2.0,2000-09-13,False,False
+25201,252,"Egypt, France, Israel, United Kingdom","Government of France, Government of Israel, Government of United Kingdom",2,2.0,1.0,1956-11-06,False,True
+25301,253,Myanmar (Burma),KNPP,3,5.0,5.0,1957-12-31,False,False
+25302,253,Myanmar (Burma),KNPP,3,5.0,5.0,1987-12-31,False,False
+25303,253,Myanmar (Burma),KNPP,3,5.0,4.0,1992-11-06,False,False
+25304,253,Myanmar (Burma),KNPP,3,5.0,2.0,1996-10-06,False,False
+25305,253,Myanmar (Burma),KNPP,3,5.0,1.0,2005-01-25,False,False
+25401,254,Cameroon,UPC,1,6.0,5.0,1959-12-31,False,False
+25501,255,"Honduras, Nicaragua",Government of Nicaragua,2,1.0,1.0,1957-05-07,False,False
+25601,256,"Mauritania, Morocco",NLA,1,3.0,4.0,1958-06-30,False,False
+25701,257,"Mauritania, Morocco",NLA,1,3.0,4.0,1958-06-30,False,False
+25801,258,Oman,State of Oman/Free Oman,4,3.0,1.0,1957-08-26,False,False
+25901,259,Iraq,Military faction (forces of Abdul Wahab al-Shawaf),3,3.0,1.0,1959-03-10,False,False
+25903,259,Iraq,SCIRI,3,5.0,5.0,1984-12-31,False,False
+25904,259,Iraq,SCIRI,3,5.0,5.0,1987-12-31,False,False
+25905,259,Iraq,SCIRI,3,5.0,2.0,1996-10-25,False,False
+26001,260,Lebanon,Independent Nasserite Movement,3,1.0,2.0,1958-07-31,False,False
+26004,260,Lebanon,Forces of Michel Aoun,4,3.0,1.0,1990-10-13,False,False
+26101,261,Malaysia,CPM,4,3.0,1.0,1960-07-31,False,False
+26102,261,Malaysia,CPM,3,5.0,5.0,1975-12-31,True,False
+26103,261,Malaysia,CPM,3,5.0,5.0,1981-12-31,False,False
+26201,262,Laos,Pathet Lao,4,1.0,1.0,1961-04-26,False,False
+26202,262,Laos,Pathet Lao,4,1.0,1.0,1973-09-14,False,False
+26203,262,Laos,LRM,3,3.0,5.0,1990-04-10,False,False
+26402,264,Myanmar (Burma),SSA,3,5.0,5.0,1973-12-31,False,False
+26403,264,Myanmar (Burma),MTA,3,5.0,5.0,1988-12-31,False,False
+26404,264,Myanmar (Burma),RCSS,3,5.0,1.0,2002-09-24,False,False
+26407,264,Myanmar (Burma),SSPP,3,5.0,2.0,2015-11-30,False,False
+26501,265,DR Congo (Zaire),State of Katanga,3,3.0,1.0,1962-12-28,True,False
+26502,265,DR Congo (Zaire),Kata Katanga,4,5.0,2.0,2014-11-05,False,False
+26503,265,DR Congo (Zaire),Kata Katanga,4,5.0,5.0,2020-12-31,False,False
+26601,266,DR Congo (Zaire),Independent Mining State of South Kasai,3,3.0,5.0,1962-12-31,True,False
+26701,267,Ethiopia,Military faction (forces of Mengistu Neway),3,3.0,2.0,1960-12-17,True,False
+26801,268,"Ethiopia, Somalia",Government of Somalia,2,2.0,1.0,1964-03-30,False,False
+26802,268,"Ethiopia, Somalia",Government of Somalia,2,3.0,1.0,1978-03-23,False,True
+26803,268,"Ethiopia, Somalia",Government of Somalia,2,3.0,1.0,1980-12-03,False,False
+26901,269,Nepal,NC,3,2.0,5.0,1962-12-31,True,False
+26902,269,Nepal,CPN-M,3,1.0,1.0,2006-09-21,False,False
+27001,270,France,OAS,3,3.0,5.0,1962-06-30,False,False
+27101,271,Iraq,KDP,3,1.0,1.0,1970-03-11,False,False
+27102,271,Iraq,PUK,3,5.0,2.0,1992-03-13,False,False
+27103,271,Iraq,PUK,3,5.0,2.0,1996-09-30,False,False
+27201,272,"France, Tunisia",Government of Tunisia,2,1.0,1.0,1961-07-22,False,False
+27301,273,Brunei,North Kalimantan Liberation Army,1,3.0,2.0,1962-12-31,True,False
+27401,274,"China, India",Government of India,2,3.0,1.0,1962-11-21,False,False
+27402,274,"China, India",Government of India,2,4.0,5.0,1967-12-31,False,False
+27403,274,"China, India",Government of India,2,2.0,1.0,2020-12-31,False,False
+27501,275,Ethiopia,EPLF,3,4.0,2.0,1991-05-31,False,False
+27601,276,"Indonesia, Netherlands",Government of Netherlands,2,1.0,1.0,1962-09-21,False,False
+27701,277,Venezuela,Military faction (navy),3,3.0,5.0,1962-12-31,True,False
+27702,277,Venezuela,Bandera Roja,3,3.0,1.0,1982-10-04,False,False
+27703,277,Venezuela,Military faction (forces of Hugo ChÃ¡vez) ,3,3.0,1.0,1992-11-27,False,False
+27801,278,"Algeria, Morocco",Government of Morocco,2,1.0,1.0,1963-11-04,False,False
+27901,279,Guinea-Bissau,PAIGC,1,1.0,1.0,1973-12-31,False,False
+28001,280,Malaysia,CCO,4,5.0,5.0,1966-12-31,False,False
+28101,281,"Indonesia, Malaysia",Government of Malaysia,2,1.0,1.0,1966-08-11,False,False
+28201,282,Sudan,SSLM,3,1.0,1.0,1972-01-31,False,False
+28301,283,DR Congo (Zaire),CNL,3,3.0,5.0,1965-12-31,False,False
+28302,283,DR Congo (Zaire),Military Faction (Forces of Jean Schramme),3,3.0,1.0,1967-11-05,False,False
+28303,283,DR Congo (Zaire),FLNC,3,3.0,1.0,1978-06-15,False,False
+28304,283,DR Congo (Zaire),RCD,4,1.0,2.0,2001-09-29,False,False
+28401,284,Gabon,Military faction (forces loyal to LÃ©on M'Ba),4,3.0,1.0,1964-02-19,False,False
+28501,285,Mozambique,Frelimo,1,1.0,1.0,1974-09-07,False,False
+28601,286,South Yemen,FLOSY,1,1.0,1.0,1967-11-29,False,False
+28701,287,Burundi,Military faction (forces loyal to Gervais Nyangoma),3,3.0,2.0,1965-10-19,False,False
+28702,287,Burundi,Palipehutu,3,5.0,2.0,1992-04-14,False,False
+28703,287,Burundi,Palipehutu-FNL,3,1.0,1.0,2006-09-26,False,False
+28704,287,Burundi,Palipehutu-FNL,3,1.0,1.0,2008-08-22,False,False
+28801,288,Chad,First Liberation Army,4,3.0,1.0,1972-11-24,False,False
+28802,288,Chad,GUNT,4,5.0,5.0,1984-12-31,False,False
+28803,288,Chad,CDR,4,2.0,2.0,1987-11-01,False,False
+28805,288,Chad,MDJT,3,5.0,1.0,2003-12-14,False,False
+28806,288,Chad,FPRN,3,5.0,2.0,2010-04-28,False,False
+28807,288,Chad,CCMSR,3,5.0,5.0,2018-12-31,False,False
+28808,288,Chad,FACT,3,5.0,5.0,2021-12-31,False,False
+28809,288,Chad,CCMSR,3,5.0,5.0,2023-12-31,False,False
+28901,289,Colombia,ELN,3,2.0,5.0,2016-12-31,False,False
+29001,290,Dominican Republic,Military faction (constitutionalists),3,5.0,1.0,1965-08-31,False,False
+29101,291,Indonesia,OPM,3,5.0,5.0,1965-12-31,False,False
+29102,291,Indonesia,OPM,3,5.0,5.0,1969-12-31,False,False
+29103,291,Indonesia,OPM,3,5.0,5.0,1978-12-31,False,False
+29104,291,Indonesia,OPM,3,5.0,5.0,1981-12-31,False,False
+29105,291,Indonesia,OPM,3,3.0,5.0,1984-12-31,False,False
+29202,292,Peru,Sendero Luminoso,3,5.0,5.0,1999-12-31,False,False
+29203,292,Peru,Sendero Luminoso,3,2.0,1.0,2010-12-30,False,False
+29301,293,"South Vietnam, Vietnam (North Vietnam)",Government of Vietnam (North Vietnam),2,4.0,1.0,1975-04-30,False,False
+29401,294,"Cambodia (Kampuchea), Thailand",Government of Thailand,2,5.0,5.0,1978-12-31,False,False
+29402,294,"Cambodia (Kampuchea), Thailand",Government of Thailand,2,5.0,1.0,2011-05-02,False,False
+29501,295,Ghana,NLC,3,4.0,1.0,1966-02-24,False,False
+29502,295,Ghana,Military faction (forces of Jerry John Rawlings),3,4.0,1.0,1981-12-31,False,False
+29503,295,Ghana,Military faction (forces of Ekow Dennis and Edward Adjei-Ampofo) ,3,3.0,1.0,1983-06-19,False,False
+29601,296,India,MNF,3,5.0,5.0,1968-12-31,False,False
+29701,297,Nigeria,Military faction (forces of Patrick Nzeogwu),3,4.0,1.0,1966-07-29,False,False
+29702,297,Nigeria,JAS,3,5.0,1.0,2009-07-30,False,False
+29801,298,South Africa,SWAPO,3,1.0,1.0,1989-05-13,False,False
+29901,299,Syria,Military faction (forces loyal to Nureddin Atassi and Youssef Zeayen),3,4.0,1.0,1966-02-23,False,False
+29902,299,Syria,Muslim Brotherhood,3,3.0,1.0,1982-02-02,False,False
+30001,300,Cambodia (Kampuchea),KR,4,4.0,1.0,1975-04-17,False,False
+30101,301,"Israel, Jordan",Government of Jordan,2,3.0,1.0,1967-06-10,False,True
+30201,302,"Israel, Syria",Government of Syria,2,3.0,1.0,1967-06-10,False,True
+30202,302,"Israel, Syria",Government of Syria,2,2.0,1.0,1973-10-24,True,False
+30301,303,Nigeria,Republic of Biafra,3,3.0,1.0,1970-01-12,False,False
+30401,304,"China, Myanmar (Burma)",Government of Myanmar (Burma),2,5.0,5.0,1969-12-31,False,False
+30501,305,"China, Russia (Soviet Union)",Government of Russia (Soviet Union),2,5.0,5.0,1969-12-31,False,False
+30601,306,"El Salvador, Honduras",Government of Honduras,2,2.0,1.0,1969-07-18,False,True
+30701,307,Guinea,RFDG,3,5.0,1.0,2001-07-19,True,False
+30802,308,Philippines,ASG,3,5.0,5.0,2020-12-31,False,False
+30901,309,Sudan,Sudanese Communist Party,3,3.0,1.0,1971-07-22,True,False
+30902,309,Sudan,National Front,3,3.0,1.0,1976-07-02,False,False
+30903,309,Sudan,SLM/A,3,5.0,5.0,2018-12-31,False,False
+31001,310,Madagascar (Malagasy),Monima ,3,3.0,3.0,1971-04-30,False,False
+31101,311,Morocco,Military faction (forces of Mohamed Madbouh),3,3.0,1.0,1971-07-11,True,False
+31201,312,Pakistan,Mukti Bahini,3,4.0,1.0,1971-12-16,False,False
+31301,313,Sri Lanka,JVP,3,3.0,1.0,1971-06-09,False,False
+31302,313,Sri Lanka,JVP,3,3.0,1.0,1990-02-23,False,False
+31401,314,Uganda,Kikosi Maalum,3,3.0,1.0,1972-09-20,False,False
+31402,314,Uganda,Military faction (forces of Charles Arube),3,3.0,1.0,1974-03-23,False,False
+31405,314,Uganda,ADF,4,6.0,5.0,2017-12-31,False,False
+31501,315,United Kingdom,PIRA,3,5.0,1.0,1991-11-26,False,False
+31502,315,United Kingdom,RIRA,3,2.0,1.0,1998-08-15,False,False
+31601,316,El Salvador,Military faction (forces of Benjamin Mejia),3,3.0,1.0,1972-03-25,False,False
+31602,316,El Salvador,FMLN,3,1.0,1.0,1991-11-18,False,False
+31802,318,Zimbabwe (Rhodesia),PF,3,1.0,1.0,1979-12-21,False,False
+31901,319,Uruguay,MLN/Tupamaros,3,3.0,5.0,1972-12-31,False,False
+32001,320,"South Yemen, Yemen (North Yemen)",Government of Yemen (North Yemen),2,1.0,1.0,1972-10-19,False,False
+32002,320,"South Yemen, Yemen (North Yemen)",Government of Yemen (North Yemen),2,2.0,1.0,1979-03-30,False,False
+32101,321,Chile,"Military faction (forces of Augusto Pinochet, Toribio Merino and Leigh Guzman) ",3,4.0,1.0,1973-09-11,False,False
+32201,322,Bangladesh,PCJSS,3,2.0,5.0,1991-12-31,False,False
+32301,323,"Cyprus, Turkey",Government of Turkey,2,2.0,1.0,1974-08-16,False,False
+32401,324,"Iran, Iraq",Government of Iraq,2,1.0,5.0,1974-12-31,False,False
+32402,324,"Iran, Iraq",Government of Iraq,2,2.0,1.0,1988-08-20,False,False
+32501,325,Pakistan,BLF,3,2.0,1.0,1977-07-05,False,False
+32502,325,Pakistan,BLA,3,5.0,1.0,2004-12-25,False,False
+32601,326,Eritrea,EIJM - AS,3,5.0,5.0,1997-06-30,False,False
+32602,326,Eritrea,EIJM - AS,3,5.0,5.0,1999-11-29,False,False
+32603,326,Eritrea,EIJM - AS,3,5.0,1.0,2003-08-09,True,False
+32701,327,Angola,UNITA,3,5.0,1.0,1995-12-24,False,False
+32702,327,Angola,UNITA,4,1.0,1.0,2002-04-01,False,False
+32801,328,"Cambodia (Kampuchea), Vietnam (North Vietnam)",Government of Vietnam (North Vietnam),2,5.0,1.0,1977-12-31,True,False
+32901,329,Ethiopia,Ogaden Liberation Front,3,3.0,5.0,1964-12-31,False,False
+32902,329,Ethiopia,WSLF,4,3.0,5.0,1983-12-31,False,False
+32903,329,Ethiopia,ONLF,3,5.0,1.0,1994-02-26,False,False
+32905,329,Ethiopia,ONLF,3,5.0,5.0,2016-12-31,False,False
+33001,330,Indonesia,CNRT,3,5.0,5.0,1988-12-31,False,False
+33002,330,Indonesia,CNRT,3,5.0,2.0,1992-12-15,True,False
+33003,330,Indonesia,CNRT,3,1.0,1.0,1999-09-22,False,False
+33101,331,Morocco,POLISARIO,3,5.0,1.0,1989-11-16,False,False
+33201,332,Mozambique,Renamo,3,1.0,1.0,1992-10-19,False,False
+33202,332,Mozambique,Renamo,3,1.0,1.0,2014-07-27,False,False
+33203,332,Mozambique,Renamo,3,2.0,1.0,2016-11-07,False,False
+33204,332,Mozambique,ASWJ,3,5.0,2.0,2019-07-12,False,False
+33401,334,"China, Vietnam (North Vietnam)",Government of Vietnam (North Vietnam),2,3.0,5.0,1974-12-31,False,False
+33402,334,"China, Vietnam (North Vietnam)",Government of Vietnam (North Vietnam),2,4.0,5.0,1981-12-31,False,False
+33403,334,"China, Vietnam (North Vietnam)",Government of Vietnam (North Vietnam),2,5.0,5.0,1984-12-31,False,False
+33404,334,"China, Vietnam (North Vietnam)",Government of Vietnam (North Vietnam),2,5.0,5.0,1988-12-31,False,False
+33501,335,India,TNV,3,1.0,1.0,1988-08-12,False,False
+33502,335,India,ATTF,3,1.0,5.0,1992-12-31,True,False
+33504,335,India,NLFT-B,3,5.0,1.0,2004-12-28,False,False
+33601,336,Nicaragua,FSLN,3,4.0,1.0,1979-07-19,False,False
+33602,336,Nicaragua,Contras,3,2.0,1.0,1990-04-19,False,False
+33702,337,Somalia,USC/SNA,3,6.0,1.0,1996-12-20,False,False
+33703,337,Somalia,SRRC,3,6.0,1.0,2002-10-28,False,False
+33801,338,Iran,MEK,3,5.0,5.0,1982-12-31,False,False
+33802,338,Iran,MEK,3,3.0,5.0,1988-12-31,False,False
+33803,338,Iran,MEK,3,5.0,3.0,1991-04-03,False,False
+33804,338,Iran,MEK,3,5.0,1.0,1993-12-11,False,False
+33805,338,Iran,MEK,3,5.0,1.0,1997-11-02,False,False
+33806,338,Iran,MEK,3,5.0,1.0,2001-09-16,False,False
+33807,338,Iran,PJAK,3,2.0,1.0,2011-12-27,False,False
+33808,338,Iran,PJAK,3,5.0,5.0,2021-12-31,False,False
+33901,339,Iran,APCO,3,5.0,5.0,1980-12-31,False,False
+34001,340,Saudi Arabia,JSM,3,3.0,1.0,1979-12-04,False,False
+34101,341,Liberia,Military faction (forces of Samuel Doe),3,4.0,1.0,1980-04-14,False,True
+34201,342,Spain,ETA,3,5.0,5.0,1982-12-29,False,False
+34202,342,Spain,ETA,3,2.0,5.0,1987-12-31,False,False
+34203,342,Spain,ETA,3,5.0,1.0,1991-12-13,False,False
+34301,343,Tunisia,RÃ©sistance ArmÃ©e Tunisienne,3,3.0,1.0,1980-01-28,True,False
+34401,344,Gambia,NRC,4,3.0,1.0,1981-08-05,False,False
+34501,345,South Africa,ANC,3,5.0,5.0,1983-12-31,False,False
+34502,345,South Africa,ANC,3,5.0,5.0,1988-12-31,False,False
+34601,346,"Argentina, United Kingdom",Government of United Kingdom,2,4.0,1.0,1982-06-14,False,False
+34701,347,India,PLA,3,5.0,5.0,1988-12-31,False,False
+34702,347,India,PLA,3,2.0,1.0,1996-12-19,False,False
+34801,348,Kenya,Military faction (forces of Hezekiah Ochuka),3,3.0,1.0,1982-08-21,False,False
+34901,349,"Chad, Nigeria",Government of Nigeria,2,2.0,1.0,1983-11-01,False,False
+35001,350,"Grenada, United States of America",Government of United States of America,2,4.0,1.0,1983-10-27,False,False
+35101,351,India,Sikh insurgents,3,5.0,2.0,1993-12-24,False,False
+35201,352,Sri Lanka,LTTE,3,2.0,1.0,2001-12-12,False,False
+35202,352,Sri Lanka,LTTE,3,5.0,1.0,2003-08-09,True,False
+35203,352,Sri Lanka,LTTE,3,3.0,1.0,2009-07-04,False,False
+35301,353,Cameroon,UPC,3,5.0,5.0,1961-12-31,False,False
+35302,353,Cameroon,Military faction (forces of Ibrahim Saleh),3,3.0,1.0,1984-04-09,True,False
+35303,353,Cameroon,JAS,3,5.0,2.0,2017-12-03,False,False
+35304,353,Cameroon,JAS,3,5.0,5.0,2020-12-31,False,False
+35401,354,Turkey,PKK,3,2.0,1.0,2013-02-26,False,False
+35501,355,"Burkina Faso, Mali",Government of Mali,2,1.0,1.0,1985-12-31,False,False
+35601,356,"Laos, Thailand",Government of Thailand,2,2.0,1.0,1988-02-17,False,False
+35701,357,Suriname,SLA,3,2.0,5.0,1987-12-31,False,False
+35801,358,Togo,MTD,3,3.0,1.0,1986-09-24,False,False
+35901,359,South Yemen,YSP - AFI,3,4.0,1.0,1986-01-20,False,False
+36001,360,Burkina Faso,Popular Front,3,4.0,1.0,1987-10-15,False,False
+36101,361,"Chad, Libya",Government of Libya,2,2.0,1.0,1987-09-12,False,False
+36201,362,Comoros,Presidential guard,3,4.0,1.0,1989-11-29,False,False
+36301,363,Ethiopia,ALF,3,5.0,5.0,1976-12-31,False,False
+36302,363,Ethiopia,ARDUF,3,5.0,5.0,1996-12-31,False,False
+36501,365,India,ULFA,3,2.0,2.0,1990-11-30,True,False
+36502,365,India,ULFA,3,2.0,1.0,2010-10-16,False,False
+36601,366,Indonesia,GAM,3,3.0,1.0,1991-12-28,False,False
+36602,366,Indonesia,GAM,3,1.0,1.0,2005-10-12,True,False
+36701,367,Panama,Military faction (forces of MoisÃ©s Giroldi) ,3,3.0,1.0,1989-10-03,False,False
+36801,368,"Panama, United States of America",Government of United States of America,2,4.0,2.0,1989-12-23,False,False
+36901,369,Papua New Guinea,BRA,3,1.0,1.0,1990-10-01,False,False
+36902,369,Papua New Guinea,BRA,3,2.0,1.0,1996-11-28,False,False
+37101,371,"Iraq, Kuwait",Government of Kuwait,2,4.0,1.0,1991-03-01,False,False
+37201,372,Mali,FPLA,3,5.0,6.0,1991-11-09,False,False
+37202,372,Mali,FIAA,3,2.0,1.0,1994-12-18,False,False
+37203,372,Mali,ATNMC,3,3.0,1.0,2009-01-22,False,False
+37204,372,Mali,CMA,3,4.0,1.0,2012-03-31,True,False
+37205,372,Mali,CMA,4,1.0,1.0,2015-05-18,False,False
+37301,373,Niger,CRA,3,1.0,1.0,1994-09-26,False,False
+37401,374,Rwanda,FPR,3,4.0,1.0,1994-07-04,False,False
+37402,374,Rwanda,FDLR-FOCA,3,5.0,1.0,2002-03-01,False,False
+37403,374,Rwanda,FDLR-FOCA,4,5.0,1.0,2012-12-02,False,False
+37404,374,Rwanda,FDLR-FOCA,4,5.0,2.0,2016-11-15,False,False
+37501,375,Senegal,MFDC,3,2.0,5.0,1990-12-31,True,False
+37502,375,Senegal,MFDC,3,2.0,1.0,1993-11-16,False,False
+37503,375,Senegal,MFDC,3,5.0,4.0,1995-12-01,False,False
+37504,375,Senegal,MFDC,3,5.0,1.0,1998-11-02,False,False
+37505,375,Senegal,MFDC,3,5.0,1.0,2001-12-07,False,False
+37506,375,Senegal,MFDC,3,1.0,1.0,2003-10-11,False,True
+37507,375,Senegal,MFDC,3,5.0,3.0,2011-12-30,False,False
+37601,376,Russia (Soviet Union),Republic of Armenia,3,6.0,1.0,1991-12-21,False,False
+37701,377,Russia (Soviet Union),APF,3,3.0,1.0,1990-01-27,False,False
+37801,378,Trinidad and Tobago,Jamaat al-Muslimeen,3,3.0,1.0,1990-08-02,False,False
+37901,379,Djibouti,FRUD,3,1.0,2.0,1994-03-04,False,False
+37902,379,Djibouti,FRUD-C,3,1.0,3.0,1999-08-31,False,False
+38001,380,Georgia,Zviadists,3,3.0,2.0,1993-11-16,False,False
+38101,381,Haiti,Military faction (forces of Himmler Rebu and Guy Francois) ,3,3.0,1.0,1989-04-08,False,False
+38102,381,Haiti,Military faction (forces of Raol CÃ©dras) ,3,4.0,1.0,1991-10-02,False,False
+38201,382,Sierra Leone,RUF,3,1.0,2.0,2001-12-20,False,False
+38301,383,Turkey,DHKP-C,3,5.0,5.0,1993-12-31,False,False
+38302,383,Turkey,TKP-ML,3,5.0,5.0,2000-12-31,False,False
+38303,383,Turkey,MKP,3,3.0,1.0,2005-10-17,True,False
+38401,384,Serbia (Yugoslavia),Republic of Slovenia,3,2.0,1.0,1991-07-03,False,False
+38501,385,Serbia (Yugoslavia),Republic of Croatia,3,6.0,1.0,1992-04-06,False,False
+38601,386,Algeria,AQIM,3,5.0,5.0,2020-12-31,False,False
+38701,387,Angola,FLEC-FAC,3,5.0,5.0,1992-12-31,True,False
+38702,387,Angola,FLEC-FAC,3,5.0,5.0,1998-12-31,False,False
+38703,387,Angola,FLEC-FAC,3,5.0,5.0,2004-12-31,False,False
+38704,387,Angola,FLEC-FAC,3,5.0,5.0,2007-12-31,True,False
+38705,387,Angola,FLEC-FAC,3,5.0,5.0,2009-12-31,True,False
+38706,387,Angola,FLEC-FAC-TN,3,5.0,5.0,2017-12-31,False,False
+38707,387,Angola,FLEC-FAC-TN,3,5.0,5.0,2020-12-31,False,False
+38708,387,Angola,FLEC-FAC-TN,3,5.0,5.0,2022-12-31,True,False
+38801,388,Azerbaijan,Republic of Artsakh,3,2.0,1.0,1994-07-15,False,False
+38802,388,Azerbaijan,Republic of Artsakh,4,5.0,5.0,1998-12-31,False,False
+38803,388,Azerbaijan,Republic of Artsakh,4,5.0,5.0,2005-12-05,True,False
+38804,388,Azerbaijan,Republic of Artsakh,4,5.0,5.0,2008-12-31,False,False
+38805,388,Azerbaijan,Republic of Artsakh,4,5.0,1.0,2012-09-25,False,False
+38806,388,Azerbaijan,Republic of Artsakh,4,5.0,2.0,2017-12-14,False,False
+38807,388,Azerbaijan,Republic of Artsakh,4,3.0,1.0,2023-09-28,False,False
+39001,390,Croatia,Serbian Republic of Krajina,3,1.0,1.0,1995-09-06,False,False
+39101,391,Egypt,al-Gama'a al-Islamiyya,3,2.0,1.0,1998-11-02,False,False
+39102,391,Egypt,Ansar Bayt al-Maqdis,3,6.0,1.0,2014-10-24,False,False
+39103,391,Egypt,Harakit Sawa'id Misr,3,5.0,2.0,2019-09-24,False,False
+39201,392,Georgia,Republic of Abkhazia,3,1.0,1.0,1993-11-29,False,False
+39301,393,Georgia,Republic of South Ossetia,3,2.0,1.0,1992-08-14,False,False
+39302,393,Georgia,Republic of South Ossetia,3,2.0,1.0,2004-10-12,False,False
+39303,393,Georgia,Republic of South Ossetia,4,2.0,1.0,2008-11-09,False,False
+39401,394,Moldova,PMR,3,2.0,1.0,1992-07-31,False,False
+39502,395,Tajikistan,Forces of Mullo Abdullo,3,3.0,3.0,2000-09-06,False,False
+39503,395,Tajikistan,IMU,3,3.0,1.0,2011-07-25,False,False
+39601,396,Azerbaijan,Military faction (forces of Suret Husseinov),3,4.0,1.0,1993-06-15,False,False
+39602,396,Azerbaijan,OPON Forces,3,3.0,1.0,1995-03-17,True,False
+39701,397,Bosnia-Herzegovina,Autonomous Province of Western Bosnia,3,3.0,1.0,1995-07-28,False,False
+39901,399,Russia (Soviet Union),Parliamentary Forces,3,3.0,1.0,1993-10-05,False,False
+40001,400,Mexico,EZLN,3,2.0,1.0,1994-02-23,False,False
+40002,400,Mexico,EPR,3,5.0,5.0,1996-12-31,False,False
+40101,401,Russia (Soviet Union),Chechen Republic of Ichkeria,3,2.0,1.0,1996-11-08,False,False
+40102,401,Russia (Soviet Union),Chechen Republic of Ichkeria,3,6.0,1.0,2007-10-06,False,False
+40201,402,Yemen (North Yemen),Democratic Republic of Yemen,3,3.0,1.0,1994-07-04,False,False
+40301,403,"Ecuador, Peru",Government of Peru,2,1.0,1.0,1995-02-17,True,False
+40401,404,Pakistan,MQM,3,5.0,2.0,1990-02-11,False,False
+40402,404,Pakistan,MQM,3,5.0,1.0,1996-09-04,False,False
+40501,405,"Cameroon, Nigeria",Government of Nigeria,2,5.0,3.0,1996-05-07,False,False
+40601,406,Niger,FDR,3,5.0,1.0,1995-07-10,False,False
+40701,407,Comoros,MPA/Republic of Anjouan,3,4.0,2.0,1997-09-05,False,False
+40801,408,Congo,Ninjas,3,2.0,1.0,1993-12-27,False,False
+40803,408,Congo,Ntsiloulous,4,2.0,5.0,2002-12-31,False,False
+40804,408,Congo,Ntsiloulous,3,2.0,2.0,2016-12-10,False,False
+40901,409,"Eritrea, Ethiopia",Government of Ethiopia,2,1.0,5.0,2000-06-18,False,False
+40902,409,"Eritrea, Ethiopia",Government of Ethiopia,2,5.0,1.0,2016-06-13,True,False
+41001,410,Guinea-Bissau,"Military Junta for the Consolidation of Democracy, Peace and Justice",4,4.0,2.0,1999-05-07,True,False
+41101,411,Lesotho,Military faction (Lesotho),4,3.0,2.0,1998-09-28,False,False
+41201,412,Serbia (Yugoslavia),UCK,4,1.0,1.0,1999-11-21,False,False
+41301,413,Ethiopia,OLF,3,5.0,5.0,1978-12-31,False,False
+41302,413,Ethiopia,OLF,3,5.0,5.0,1981-12-31,False,False
+41303,413,Ethiopia,OLF,3,5.0,3.0,1992-06-30,False,False
+41304,413,Ethiopia,OLF,3,5.0,5.0,1995-12-31,False,False
+41305,413,Ethiopia,OLF,3,5.0,5.0,2013-12-31,False,False
+41306,413,Ethiopia,OLF,3,5.0,5.0,2016-12-31,False,False
+41401,414,Russia (Soviet Union),Wahhabi movement of the Buinaksk district,3,3.0,1.0,1999-09-09,False,False
+41501,415,Uzbekistan,IMU,4,5.0,2.0,2000-10-01,False,False
+41502,415,Uzbekistan,JIG,3,3.0,1.0,2004-07-30,False,False
+41601,416,Central African Republic,Forces of Francois Bozize,3,4.0,1.0,2002-12-19,False,False
+41602,416,Central African Republic,Seleka,4,1.0,1.0,2006-12-01,False,False
+41603,416,Central African Republic,anti-Balaka,4,5.0,5.0,2014-12-31,False,False
+41701,417,North Macedonia,UCK,3,1.0,1.0,2001-08-17,False,True
+41801,418,United States of America,al-Qaida ,4,5.0,2.0,2017-12-04,False,False
+41802,418,United States of America,al-Qaida ,4,5.0,2.0,2019-09-07,False,False
+41901,419,Ivory Coast,FRCI,3,1.0,2.0,2004-11-09,False,False
+42001,420,"Australia, Iraq, United Kingdom, United States of America",Government of Iraq,2,3.0,1.0,2003-04-28,False,False
+42101,421,India,ABSU,3,5.0,5.0,1990-12-31,True,False
+42102,421,India,NDFB,3,5.0,2.0,1994-07-24,False,False
+42103,421,India,NDFB,3,5.0,2.0,1999-10-07,False,False
+42104,421,India,NDFB,3,2.0,1.0,2004-11-03,False,False
+42105,421,India,NDFB - RD,3,2.0,1.0,2010-11-08,False,False
+42106,421,India,NDFB-S,3,5.0,5.0,2014-12-31,False,False
+42201,422,Myanmar (Burma),UWSA,3,4.0,3.0,1997-07-15,False,False
+42401,424,Nigeria,Ahlul Sunnah Jamaa,3,3.0,1.0,2004-10-08,False,False
+42501,425,Nigeria,NDPVF,3,2.0,3.0,2004-09-20,False,False
+42601,426,Israel,Hezbollah,3,5.0,5.0,2000-12-31,False,False
+42602,426,Israel,Hezbollah,3,2.0,1.0,2006-08-23,False,False
+42701,427,"Tanzania, Uganda",Government of Uganda,2,3.0,1.0,1978-11-16,False,False
+42801,428,Mauritania,POLISARIO,3,1.0,5.0,1978-12-31,False,False
+42901,429,DR Congo (Zaire),BDK,3,3.0,3.0,2008-03-31,False,False
+42902,429,DR Congo (Zaire),BDK,4,5.0,2.0,2017-08-31,False,False
+42903,429,DR Congo (Zaire),BDK,4,3.0,1.0,2020-04-24,False,False
+43001,430,Niger,FLAA,3,1.0,1.0,1992-12-18,True,False
+43002,430,Niger,UFRA,3,2.0,1.0,1997-11-28,False,False
+43003,430,Niger,MNJ,3,2.0,2.0,2008-11-16,False,False
+43101,431,"Afghanistan, Russia (Soviet Union)",Government of Russia (Soviet Union),2,4.0,1.0,1979-12-28,False,False
+43201,432,Russia (Soviet Union),Forces of the Caucasus Emirate,3,3.0,2.0,2015-10-21,False,False
+43401,434,India,PULF,3,3.0,1.0,2008-12-22,False,False
+43501,435,"Djibouti, Eritrea",Government of Eritrea,2,5.0,2.0,2008-06-11,False,False
+43601,436,Ethiopia,SALF,4,5.0,5.0,1980-12-31,False,False
+43701,437,Ethiopia,SLM,3,5.0,2.0,1981-03-21,False,False
+43702,437,Ethiopia,SLM,3,3.0,5.0,1983-12-31,False,False
+43901,439,Myanmar (Burma),MNDAA,3,3.0,5.0,2009-12-31,True,False
+43902,439,Myanmar (Burma),MNDAA,3,5.0,2.0,2015-12-19,False,False
+43903,439,Myanmar (Burma),MNDAA,3,5.0,2.0,2017-03-12,False,False
+43904,439,Myanmar (Burma),MNDAA,3,5.0,5.0,2021-12-31,False,False
+44001,440,Myanmar (Burma),LNUP,3,6.0,5.0,1982-12-31,False,False
+44201,442,Mauritania,AQIM,4,5.0,2.0,2010-09-18,False,False
+1134201,11342,India,GNLA,3,5.0,1.0,2012-12-21,False,False
+1134202,11342,India,GNLA,3,6.0,2.0,2014-11-27,False,False
+1134301,11343,"Egypt, Israel",Government of Israel,2,3.0,1.0,1967-06-10,False,True
+1134302,11343,"Egypt, Israel",Government of Israel,2,2.0,1.0,1970-08-07,False,False
+1134303,11343,"Egypt, Israel",Government of Israel,2,3.0,1.0,1973-10-24,True,False
+1134602,11346,Libya,Forces of the House of Representatives,3,1.0,2.0,2015-04-19,False,False
+1134604,11346,Libya,Forces of the House of Representatives,4,2.0,1.0,2020-10-24,True,False
+1134701,11347,Mali,AQIM,3,5.0,3.0,2009-07-16,False,False
+1134801,11348,"South Sudan, Sudan",Government of Sudan,2,1.0,1.0,2012-12-26,False,False
+1134901,11349,China,ETIM,3,5.0,1.0,2008-08-29,False,False
+1135001,11350,Bangladesh,PBCP-J,3,5.0,1.0,2006-12-22,False,False
+1144701,11447,Ethiopia,IGLF,3,5.0,1.0,1991-10-10,False,False
+1147501,11475,Myanmar (Burma),NSCN-K,3,5.0,5.0,1991-12-31,False,False
+1147502,11475,Myanmar (Burma),NSCN-K,3,5.0,1.0,1995-05-03,False,False
+1147503,11475,Myanmar (Burma),NSCN-K,3,5.0,3.0,2001-05-18,True,False
+1147504,11475,Myanmar (Burma),NSCN-K,3,5.0,1.0,2007-02-15,False,False
+1148701,11487,Malaysia,Sultanate of Sulu,3,3.0,1.0,2013-04-24,False,False
+1188401,11884,Hyderabad,CPI,3,6.0,1.0,1948-09-18,False,False
+1304201,13042,Syria,PYD,3,6.0,1.0,2015-07-25,False,False
+1321901,13219,Ukraine,Maidan,3,4.0,1.0,2014-02-21,False,False
+1324601,13246,Ukraine,DPR,4,6.0,1.0,2014-09-16,False,False
+1324701,13247,Ukraine,LPR,4,6.0,1.0,2014-09-16,False,False
+1330601,13306,Ukraine,DPR,4,6.0,1.0,2022-02-21,False,False
+1332401,13324,"Kyrgyzstan, Tajikistan",Government of Tajikistan,2,1.0,2.0,2022-09-30,False,False
+1358801,13588,Russia (Soviet Union),IS,3,5.0,5.0,2020-12-31,False,False
+1361101,13611,Mali,FLM,3,6.0,2.0,2015-10-28,False,False
+1363801,13638,Cameroon,IS,3,5.0,2.0,2016-10-06,False,False
+1363802,13638,Cameroon,IS,4,5.0,2.0,2019-09-17,False,False
+1363803,13638,Cameroon,IS,4,5.0,5.0,2021-12-31,False,False
+1363804,13638,Cameroon,IS,3,5.0,5.0,2023-12-31,False,False
+1364001,13640,Chad,IS,3,5.0,2.0,2015-11-01,False,False
+1364002,13640,Chad,IS,3,5.0,5.0,2022-12-31,True,False
+1364501,13645,Yemen (North Yemen),IS,3,5.0,2.0,2015-10-06,False,False
+1364502,13645,Yemen (North Yemen),IS,3,5.0,2.0,2017-05-18,False,False
+1364503,13645,Yemen (North Yemen),IS,3,3.0,2.0,2021-09-23,False,False
+1364801,13648,Egypt,IS,3,3.0,5.0,2022-12-31,True,False
+1365301,13653,India,UNLFW,3,5.0,2.0,2018-12-03,False,False
+1367401,13674,Bangladesh,IS,3,5.0,2.0,2017-09-06,False,False
+1367501,13675,Lebanon,IS,3,5.0,2.0,2015-12-15,False,False
+1367502,13675,Lebanon,IS,3,5.0,2.0,2017-08-27,False,False
+1369201,13692,"Afghanistan, United Kingdom, United States of America","Government of United Kingdom, Government of United States of America",2,4.0,1.0,2001-11-13,False,False
+1369401,13694,Libya,IS,4,5.0,2.0,2019-09-29,False,False
+1372101,13721,Algeria,IS,3,5.0,2.0,2015-05-20,False,False
+1380901,13809,Syria,SDF,3,5.0,2.0,2016-11-28,False,False
+1388601,13886,Jordan,IS,3,5.0,2.0,2016-12-29,False,False
+1390201,13902,Turkey,IS,3,5.0,1.0,2017-09-06,False,False
+1393601,13936,Pakistan,IS,3,5.0,2.0,2019-10-28,False,False
+1393602,13936,Pakistan,IS,3,5.0,5.0,2023-12-31,False,False
+1407401,14074,Somalia,Republic of Somaliland,3,2.0,1.0,2018-11-05,False,False
+1419701,14197,Somalia,IS,4,5.0,5.0,2021-12-31,False,False
+1426801,14268,Iran,IS,3,5.0,2.0,2017-06-11,False,False
+1433301,14333,Tunisia,IS,3,5.0,2.0,2016-03-10,False,False
+1493501,14935,Ethiopia,Military faction (forces of Asaminew Tsige),3,3.0,1.0,2019-06-24,False,False
+1518301,15183,Tanzania,IS,3,5.0,5.0,2020-12-31,False,False
+1528301,15283,Central African Republic,FPRC,4,4.0,2.0,2015-12-14,False,False
+1543801,15438,Uganda,IS,3,5.0,5.0,2022-12-31,True,False
+1629201,16292,Tajikistan,IS,3,5.0,5.0,2019-12-31,False,False

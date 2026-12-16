@@ -1,0 +1,52 @@
+LOCKED HYPOTHESIS 2: CONFLICT ENDINGS PILE UP AFTER MARS STATIONS DIRECT (UCDP)
+==============================================================================
+Written 2026-12-16, BEFORE any test was run on this data. Do not edit after the
+first run; record any changes of plan in observations.txt instead.
+
+Background
+----------
+In the first Bonatti test (HYPOTHESIS.txt), an exploratory check found COW interstate
+war endings bunched in the 30 days after Mars stations direct: 9 vs 3.6 expected
+(2.49x, p = 0.010). It was post-hoc, rested on 9 wars, and did not appear in MID.
+This is a replication on INDEPENDENT data, with the window fixed at the 30 days
+originally checked (not the 45-day window that looked best afterwards).
+
+Data
+----
+UCDP Conflict Termination Dataset v4-2024, conflict level
+(data-sets/ucdp-termination/UCDPConflictTerminationDataset_v4_2024_Conflict.csv).
+Unit: one conflict episode (c_epid), counted once.
+Included: episodes that terminated (c_epterm = 1) with an exactly coded end date
+          (c_ependprec = 1: "day, month and year are precisely coded").
+Excluded: interstate conflicts (type_of_conflict = 2), so the sample does not overlap
+          with the COW interstate wars that produced the lead. Extrasystemic (1),
+          internal (3) and internationalized internal (4) are kept.
+End date: c_ependdate.
+
+Mars definition (same as test 1)
+--------------------------------
+Retrograde = geocentric ecliptic longitude speed < 0 at 12:00 UT (Swiss Ephemeris,
+Moshier). The "after direct" window = the first direct day after a retrograde period
+plus the following 29 days (30 days in all). That is about 3.8% of days.
+
+PRIMARY TEST (the one that counts)
+----------------------------------
+Statistic: number of episode end dates inside an after-direct window vs expected.
+Test:      two-sided circular-shift permutation test over 1946-01-01 to 2023-12-31,
+           shifts of 30 days or less excluded.
+Supported if: p < 0.05 AND MORE endings fall in the window than expected.
+Anything else counts as not supported, including a significant shortfall.
+
+SECONDARY TEST (reported alongside, same settings)
+--------------------------------------------------
+Same, but also including end dates where the day was assigned (c_ependprec = 1 or 2).
+
+EXPLORATORY ONLY (no conclusions drawn from these alone)
+--------------------------------------------------------
+- Bonatti's original reading on this data: endings on Mars-retrograde days (expect
+  fewer).
+- Deliberate endings only (c_outcome 1-4: peace agreement, ceasefire, victory),
+  leaving out "low activity" fade-outs.
+- Interstate episodes (type 2) on their own (overlap with COW, for comparison only).
+- A 60-day after-direct window.
+About 5-6 comparisons, so 0-1 p < 0.05 results are expected by chance alone.
