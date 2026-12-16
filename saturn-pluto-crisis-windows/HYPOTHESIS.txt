@@ -1,0 +1,66 @@
+LOCKED HYPOTHESIS: SATURN-PLUTO HARD ASPECTS AND CONFLICT OUTBREAKS
+===================================================================
+Written 2026-12-16 and committed ON ITS OWN, BEFORE any script was written or any
+test was run. The git history is the timestamp: the commit adding this file comes
+before the commit adding the script and results. Do not edit after that commit;
+record any changes of plan in observations.txt instead.
+
+Source of the claim
+-------------------
+Richard Tarnas, Cosmos and Psyche (2006), and the Tarnas school: Saturn-Pluto
+conjunctions, squares and oppositions mark periods of "crisis and contraction",
+including war. Tarnas uses wide orbs (about 15 deg, up to 20 deg). Both World Wars
+began near exact Saturn-Pluto alignments (August 1914 conjunction, September 1939
+square). It is the most-cited modern Western war pair (see
+reports/Mundane astrology war signatures.md). It is essentially unrelated to
+Barbault's Cyclic Index, so this is a new test, not a re-run.
+
+Ephemeris definition
+--------------------
+Geocentric ecliptic longitudes of Saturn and Pluto, daily at 12:00 UT (Swiss
+Ephemeris, Moshier). A day is IN ORB if the Saturn-Pluto angle is within +/-10 deg of
+0, 90, 180 or 270 deg. Base rates, computed from the ephemeris only, before looking
+at any conflict data:
+    1400-1899: +/-10 deg = 22.3% of days (+/-5 deg 11.3%, +/-15 deg 33.6%)
+    1816-2014: +/-10 deg = 22.4% of days
+About 57 distinct aspect phases in 1400-1899. Retrograde loops make the orb be
+entered about 140 times.
+
+PRIMARY TEST (the one that counts)
+----------------------------------
+Data:      Brecke Conflict Catalog, 1400-1899 (2,905 conflicts). This is out of sample
+           for Tarnas's 20th-century examples. Same sample and detrending as the
+           Barbault test (conflict-starting-years/HYPOTHESIS.txt).
+Measure:   conflict starts per year, detrended: log(1 + starts) minus its 51-year
+           centered rolling mean.
+Predictor: share of days in that year that are IN ORB (0 to 1).
+Statistic: Pearson r between the in-orb share and detrended starts.
+Test:      two-sided circular-shift permutation test, shifts of 10 years or less
+           excluded.
+Supported if: r > 0 AND p < 0.0083.
+           This threshold corrects for multiple testing. This is the project's 6th
+           locked primary test: Mars-Pluto on GED, Mars-Pluto on MID, Barbault on
+           Brecke, Bonatti on COW, Bonatti replication on UCDP, and this one.
+           0.05 / 6 = 0.0083 (Bonferroni, which equals Holm here because all
+           earlier primary p-values are > 0.1).
+Also reported: whether it would pass at the uncorrected p < 0.05.
+
+SECONDARY TEST (reported alongside, same direction rule and threshold)
+----------------------------------------------------------------------
+Data:      COW MID v5.0 disputes below war level (hostlev 2-4) with a known start
+           day, 1816-2014 (2,073 disputes, same sample as dispute-starting-dates/).
+Statistic: number of dispute starts on IN-ORB days vs expected.
+Test:      two-sided circular-shift permutation test over 1816-01-01 to 2014-12-31,
+           shifts of 365 days or less excluded. The windows last months to years,
+           so short shifts would barely move them.
+Supported if: more starts than expected AND p < 0.0083.
+
+EXPLORATORY ONLY (no conclusions drawn from these alone)
+--------------------------------------------------------
+- Orbs of +/-5 and +/-15 deg (primary and secondary samples)
+- Conjunction, squares and opposition separately
+- Brecke interstate conflicts only, and Brecke conflicts with >= 10,000 deaths
+- Brecke 1900-2000 (the period Tarnas's examples come from), with the same method
+- GPR historical index 1900-2026 (monthly in-orb share vs log GPRH)
+- COW interstate war starts (n = 95)
+About 15 comparisons, so about 1 p < 0.05 result is expected by chance alone.
