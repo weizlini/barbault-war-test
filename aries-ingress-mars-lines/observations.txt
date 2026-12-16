@@ -1,0 +1,63 @@
+OBSERVATIONS: MARS ANGULAR LINES OF THE ARIES INGRESS vs UCDP GED
+================================================================
+Run 2026-12-16, after the locked HYPOTHESIS.txt was committed and pushed on its own
+(commit 4915cd4). No change of plan from the hypothesis.
+
+Verdict: NOT SUPPORTED.
+
+Primary
+-------
+Mean yearly share of GED events within 10 deg of a Mars line: 23.89% vs 22.33%
+expected (1.07x), p = 0.58. Threshold was p < 0.0071 (0.05/7); it would not pass even
+at an uncorrected 0.05.
+374,765 events (where_prec <= 4), 36 ingress years 1989-2024.
+
+Secondary
+---------
+Death-weighted: 24.00% vs 22.32% (1.08x), p = 0.57. Not supported.
+
+Exploratory (15 comparisons, none with p < 0.05)
+------------------------------------------------
+orb 5 x1.10 p=0.57 | orb 15 x1.12 p=0.20
+MC x1.19 p=0.57 | IC x1.27 p=0.42 | ASC x1.04 p=0.90 | DSC x0.78 p=0.49
+state-based x1.07 p=0.64 | non-state x1.05 p=0.75 | one-sided x1.07 p=0.58
+event-weighted pooling x1.05 p=0.81
+conflict onsets x0.95 p=0.67  (the "where does a NEW war start" version: below chance)
+Saturn lines x1.16 p=0.21  (the comparison malefic does slightly "better" than Mars)
+Cancer x1.08 p=0.55 | Libra x1.01 p=0.95 | Capricorn x1.02 p=0.90
+Every ratio is between 0.78 and 1.27 and every p is above 0.19.
+
+What the yearly numbers look like
+---------------------------------
+The yearly share in orb swings from 1% to 75% (deaths-weighted: 1% to 97%). This is
+because each year's violence is concentrated in one or two regions (the Middle East,
+the Sahel and Horn of Africa, South Asia, Ukraine): a year's Mars lines either cross
+that hot zone or miss it. 17 of 36 years are above expected (11 of 36 by deaths),
+which is what chance gives. So the real sample is 36 coin-flips, as the hypothesis
+warned. A small true effect (say 1.1x) could not be detected here; a large one, of the
+kind astrocartography practice implies, is ruled out by this data.
+
+Checks done
+-----------
+- Ingress time: 1989 computed at 1989-03-20 15:28 UT, matching published equinox times.
+- Line geometry: for the 2003 ingress at latitude 30 N, the computed MC longitude has
+  Mars on the meridian (azimuth due south, altitude 36.6 deg = 90 - 30 + dec), and
+  the ASC/DSC longitudes have Mars at altitude 0.00 in the east and west
+  (swe.azalt). The hour-angle convention is right.
+- Expected share 22.33% vs the analytic 22.22% (4 x 20/360): the small gap is the
+  0.1 deg rotation grid; it is the same for observed and null in effect and does not
+  change any conclusion.
+
+Caveats
+-------
+- GED covers 1989-2024 only. Earlier conflict data with coordinates would add years
+  (power is set by the number of years, not events).
+- Lines are taken from one global ingress chart, as in astrocartography. Traditional
+  practice also casts the chart for each capital and reads house positions; that is a
+  different, country-level test (e.g. Mars angular at a capital vs that country's
+  conflict that year).
+- Precession/sidereal zodiac, other house conventions (e.g. Mars in houses 1/10 with
+  wider sectors) and parans were not tried; they were not in the locked hypothesis.
+
+Running tally of locked primaries (7): all not supported; every primary p is
+above 0.1, and this one is 0.58.
