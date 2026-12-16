@@ -1,0 +1,67 @@
+OBSERVATIONS: ENEMY IN THE 7TH OR 12TH HOUSE OF A NATIONAL CHART
+================================================================
+Run 2026-12-16, after the locked HYPOTHESIS.txt, the chart rule and charts.csv were
+committed and pushed on their own (commit 78bd1ab). No change of plan.
+
+Verdict: NOT SUPPORTED.
+
+Sample
+------
+149 usable charts (122 countries). 1,483 plausible chart pairs (2,966 directed),
+of which 515 fought at least once (1,030 directed).
+
+Primary
+-------
+Guest Ascendant in host's 7th or 12th Placidus house:
+166 hits among fought pairs vs 168.5 expected (0.99x), p = 0.77.
+Hit rate: 16.1% for pairs that fought vs 16.6% for pairs that could have but didn't.
+Threshold was p < 0.00625; not even in the predicted direction.
+
+Secondary
+---------
+Guest Sun in host's 7th/12th: 174 vs 168.1 (1.04x), p = 0.51. Not supported.
+
+Robustness (primary statistic)
+------------------------------
+Explicit times only (+USA): 52 vs 55.0 (0.94x), p = 0.53.
+Flagged rows dropped:       58 vs 61.4 (0.94x), p = 0.57.
+So the null does not come from the start_of_day convention or the shaky rows.
+
+Exploratory (7 comparisons)
+---------------------------
+7th only x0.92 p=0.29 | 12th only x1.05 p=0.50 | whole-sign x0.94 p=0.22
+war-level disputes x1.07 p=0.52 | originators only x0.92 p=0.27
+disputes counted instead of pairs x0.87 p=0.21
+guest Mars in host 7th/12th: 157 vs 174.2 (0.90x), p = 0.048, FEWER than expected,
+the opposite of the claim. One p < 0.05 among ~10 comparisons is what chance gives,
+and it points the wrong way.
+
+Checks done
+-----------
+- Chart computation against well-known published charts: Sibly USA gives Asc
+  12 deg 21' Sagittarius, Sun 13 deg Cancer (the standard figures). India
+  1947-08-15 00:00 IST Delhi gives Asc 0 deg 51' Gemini tropical, which is the
+  familiar Taurus ~7-8 deg in the sidereal (Lahiri) zodiac.
+- Base rate: about 16.5% of guests land in a host's 7th or 12th house, close to
+  the 2/12 = 16.7% expected for houses of average size.
+- The null is per host, so each country's own house sizes and its own set of
+  possible opponents are kept; founding-date waves (e.g. the 1960 African
+  midnight independences) cannot create a spurious result.
+
+Caveats
+-------
+- Coverage: 1,639 of 3,871 MID dyads have charts on both sides. The USSR, Imperial
+  Russia, pre-1947 Japan, Egypt, Syria and most of Latin America have no
+  documented founding time and are absent. A different chart source (e.g.
+  Campion's Book of World Horoscopes) would cover more, but its charts are
+  partly chosen by astrologers after the fact.
+- Pairs of charts, not disputes, are the unit, so the test asks "do enemies tend to
+  sit in each other's 7th/12th?", not "do such pairs fight more often". The
+  dispute-weighted version (x0.87, p=0.21) also shows no effect.
+- Tropical zodiac and Placidus, as is standard in Western mundane astrology. A
+  sidereal zodiac does not change which house a point falls in (houses and points
+  shift together), so the Placidus result holds in the sidereal zodiac too.
+  Whole-sign houses do depend on the zodiac: tropical whole-sign was checked
+  (x0.94); sidereal whole-sign (the usual Jyotish setup) was not tested.
+
+Running tally of locked primaries (8): all not supported.
