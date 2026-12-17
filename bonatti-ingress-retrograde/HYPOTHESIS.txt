@@ -1,0 +1,77 @@
+LOCKED HYPOTHESIS: BONATTI AS WRITTEN - MARS RETROGRADE IN THE REVOLUTION OF THE YEAR
+====================================================================================
+Written 2026-12-16 and committed ON ITS OWN, BEFORE any script was written or any
+test was run. The git history is the timestamp. Do not edit after that commit;
+record any changes of plan in observations.txt instead.
+
+Source of the rule
+------------------
+Guido Bonatti, Liber Astronomiae, Tr. 8.1 (transmitting Abu Ma'shar; Dykes
+translation), on Mars in the revolution of the year, i.e. the Aries ingress
+chart: if Mars is retrograde, war "will appear, but its appearance will not be
+come to an end until Mars goes direct". (See reports/Mundane astrology war
+signatures.md.)
+
+The earlier test (war-ending-dates/) simplified this to "wars do not end on ANY
+day Mars is retrograde". As written, the rule is conditional on the yearly chart:
+it applies in the years when Mars is retrograde AT the Aries ingress, and it
+says wars will not end from the ingress until Mars stations direct.
+
+Disclosure: the samples below were used before (war-ending-dates/) for the
+any-day retrograde version. Those results are known (e.g. MID force endings on
+retrograde days: 85 vs 103.1 expected, p = 0.12). The windows tested here are a
+small subset of retrograde days (about 1 in 7), so this test is not fully
+independent of that result.
+
+Definitions (ephemeris only)
+----------------------------
+- Aries ingress: Sun's geocentric tropical longitude = 0 deg (Swiss Ephemeris,
+  Moshier), the same computation as aries-ingress-mars-lines/.
+- Mars retrograde: geocentric longitude speed < 0.
+- An INGRESS-RETROGRADE YEAR is a year in which Mars is retrograde at the moment
+  of the Aries ingress. Its WINDOW runs from the ingress moment to the moment
+  Mars stations direct (speed changes from negative to positive).
+Computed from the ephemeris only, before looking at any conflict data:
+  1816-2023 has 28 such years (1822, 1824, 1839, ... 2012, 2014), windows 0.7 to
+  75 days long (mean 37.1), 1,038 window days in all, about 1.4% of all days.
+  1946-2023: 11 years, 420 window days.
+
+PRIMARY TEST (the one that counts)
+----------------------------------
+Data:      COW MID v5.0 disputes at use-of-force or war level (hostlev 4-5), with
+           known start and end days, lasting at least 1 day, not ongoing in
+           2014: the same sample as the secondary test in war-ending-dates/.
+Statistic: number of these disputes whose end date falls inside a window.
+Null:      the 28 window lengths are reassigned to 28 years drawn at random
+           without replacement from 1816-2014 (only years whose window would end
+           by 2014-12-31), each window starting at that year's Aries ingress.
+           This keeps the season (every window starts at the March equinox) and
+           the window lengths. 100,000 draws, seed 20261216.
+Test:      two-sided permutation p.
+Supported if: FEWER endings than the null mean AND p < 0.005.
+           This is the project's 10th locked primary test: 0.05 / 10 = 0.005
+           (Bonferroni, equal to Holm because every earlier primary p > 0.1).
+Also reported: the uncorrected p < 0.05 verdict, and how many endings fall in
+           windows at all (the rule says wars will not end there, so zero would
+           be the strict reading).
+
+SECONDARY TEST (same statistic, null, rule and threshold)
+---------------------------------------------------------
+Data:      UCDP Conflict Termination Dataset v4-2024, non-interstate episodes
+           with exactly coded end dates (c_ependprec = 1), 1946-2023: the same
+           sample as war-ending-dates/HYPOTHESIS_2_ucdp_after_direct.txt.
+           Windows: the 11 ingress-retrograde years in 1946-2023; null years
+           drawn from 1946-2023.
+
+EXPLORATORY ONLY (no conclusions drawn from these alone)
+--------------------------------------------------------
+- COW interstate wars (95 wars, latest end date)
+- All MID disputes (any hostility level, lasting at least 1 day)
+- UCDP episodes with end precision 1 or 2
+- Windows extended by 30 days past the direct station (endings should pile up
+  right after Mars goes direct)
+- Ingress-retrograde windows vs all OTHER retrograde days (does the yearly
+  chart add anything beyond plain retrograde?)
+- The same rule for the Cancer, Libra and Capricorn ingresses (Mars retrograde
+  at a quarterly ingress, window to the direct station)
+About 8 comparisons, so a p < 0.05 result is possible by chance alone.
