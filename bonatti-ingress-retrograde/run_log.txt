@@ -1,0 +1,22 @@
+Ingress-retrograde years 1816-2023: 28, window days 1038
+
+PRIMARY
+MID force-level dispute endings in windows             15 vs  14.27  x1.05  p=0.9140  (n=1089, 28 windows, 1038 days)
+  Supported (fewer AND p < 0.005): False
+  Uncorrected p < 0.05 with right direction: False
+
+SECONDARY
+UCDP non-interstate exact-date endings                  1 vs   2.23  x0.45  p=0.5119  (n=211, 11 windows, 419 days)
+  Supported: False
+
+EXPLORATORY
+COW interstate wars (latest end)                        0 vs   1.71  x0.00  p=0.2314  (n=95, 26 windows, 953 days)
+all MID disputes (>= 1 day)                            25 vs  19.94  x1.25  p=0.3853  (n=1418, 28 windows, 1038 days)
+UCDP endings, precision 1-2                             2 vs   2.74  x0.73  p=0.7695  (n=283, 11 windows, 419 days)
+MID force endings in 30 days AFTER the station         10 vs  11.77  x0.85  p=0.7224  (n=1089, 28 windows, 840 days)
+ingress windows vs other retrograde days (MID force)   15 vs  12.84  x1.17  p=0.5415  (n=85, 28 windows, 1040 days)
+Cancer ingress retrograde windows (MID force)           5 vs   6.10  x0.82  p=0.7736  (n=1089, 13 windows, 384 days)
+Libra ingress retrograde windows (MID force)            6 vs   5.63  x1.07  p=1.0000  (n=1089, 10 windows, 340 days)
+Capricorn ingress retrograde windows (MID force)        9 vs  12.93  x0.70  p=0.4341  (n=1089, 24 windows, 1039 days)
+
+Wrote results_summary.csv, aries_ingress_years.csv, primary_endings_in_windows.csv

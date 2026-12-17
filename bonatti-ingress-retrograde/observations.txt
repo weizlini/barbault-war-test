@@ -1,0 +1,64 @@
+OBSERVATIONS: BONATTI AS WRITTEN - MARS RETROGRADE IN THE REVOLUTION OF THE YEAR
+================================================================================
+Run 2026-12-16 with bonatti_ingress_test.py, after the locked HYPOTHESIS.txt was
+committed and pushed on its own (commit 8864e9f). Full output: run_log.txt.
+
+Change-of-plan note: in the exploratory Capricorn-ingress test, years run to 2013
+rather than 2014, because a December 2014 window would run past the end of the
+MID data. Nothing else differs from the hypothesis.
+
+Verdict: NOT SUPPORTED.
+
+Windows
+-------
+28 ingress-retrograde years in 1816-2023 (1,038 window days, about 1.4% of days),
+exactly as computed from the ephemeris before the test. Per-year table:
+aries_ingress_years.csv.
+
+Primary (MID force-level disputes, n = 1,089)
+---------------------------------------------
+15 endings inside windows vs 14.3 expected (1.05x), p = 0.91.
+Bonatti's strict reading predicts zero. 15 use-of-force disputes ended inside a
+window, including one at war level: MID 57, the Crimean War dispute, ending
+30 March 1856 (the Treaty of Paris), 10 days after an Aries ingress with Mars
+retrograde and about six weeks before Mars went direct. Full list:
+primary_endings_in_windows.csv.
+
+Secondary (UCDP non-interstate episodes, exact end dates, n = 211)
+-----------------------------------------------------------------
+1 ending vs 2.2 expected (0.45x), p = 0.51. In the predicted direction but based on
+11 windows and about two expected endings: no evidence either way.
+
+Exploratory (8 comparisons; none p < 0.05)
+------------------------------------------
+COW interstate wars: 0 vs 1.7 (p = 0.23). Consistent with the rule, but with fewer
+  than two wars expected, zero happens by chance about a fifth of the time.
+All MID disputes: 25 vs 19.9 (1.25x, p = 0.39), the wrong direction.
+UCDP precision 1-2: 2 vs 2.7 (p = 0.77).
+MID force endings in the 30 days after the direct station: 10 vs 11.8 (0.85x,
+  p = 0.72). No pile-up after Mars goes direct.
+Ingress windows vs all other retrograde days: of the 85 MID force endings on
+  retrograde days, 15 fall in ingress windows vs 12.8 expected (1.17x, p = 0.54).
+  The yearly chart adds nothing beyond plain retrograde (which was itself null).
+Quarterly ingresses: Cancer 5 vs 6.1 (p = 0.77), Libra 6 vs 5.6 (p = 1.00),
+  Capricorn 9 vs 12.9 (p = 0.43).
+
+Checks done
+-----------
+- Ingress times use the same function as aries-ingress-mars-lines/ (1989 ingress
+  checked against published equinox times there).
+- The 85 MID force endings on retrograde days match the earlier any-day test in
+  war-ending-dates/ (85 vs 103.1), so the samples and the retrograde definition
+  agree with that test.
+- The null keeps the season: every null window starts at a March equinox, with
+  the same 28 lengths, in other years of the same period.
+
+Interpretation
+--------------
+Read as Bonatti wrote it, the rule is a strong one ("will not end until Mars goes
+direct"), so even a single clear counterexample matters, and the MID data has 15,
+with the Treaty of Paris among them. Statistically, endings in the ingress windows
+run at chance (1.05x). The only results in the rule's direction (COW 0 vs 1.7,
+UCDP 1 vs 2.2) rest on about two expected events each.
+
+Running tally of locked primaries (10): all not supported.
