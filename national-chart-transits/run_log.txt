@@ -1,0 +1,64 @@
+sky + charts ready (1s); usable charts 149
+features ready (6s)
+panel: 97,096 chart-months, 122 countries; train 43,521 / test 53,575; onset months train 1469 / test 2056
+
+PRIMARY
+   [primary: 1000 perms in 53s]
+any MID onset, own-chart transits (51)         D_own=  -6.231e-4  null  -8.769±2.917e-4  p=0.2048
+  D_own > 0: False;  Supported (D_own>0 AND p<0.0056): False;  uncorrected p<0.05: False
+  aspect coefficients positive: 8 of 15
+
+SECONDARY
+   [secondary: 1000 perms in 55s]
+use-of-force onset (hostlev>=4)                D_own=  -4.888e-4  null  -7.960±3.708e-4  p=0.1938
+  Supported: False
+
+ROBUSTNESS (primary statistic)
+   [explicit times only (+USA): 1000 perms in 32s]
+explicit times only (+USA)                     D_own= -16.371e-4  null -15.463±5.631e-4  p=0.6194
+   [flagged rows dropped: 1000 perms in 31s]
+flagged rows dropped                           D_own= -17.010e-4  null -21.384±8.170e-4  p=0.3227
+
+EXPLORATORY (200 permutations each)
+   [mars: 200 perms in 6s]
+mars features only                             D_own=  -0.811e-4  null  -2.558±1.266e-4  p=0.0647
+   [saturn: 200 perms in 6s]
+saturn features only                           D_own=  -0.380e-4  null  -2.146±1.190e-4  p=0.0597
+   [pluto: 200 perms in 6s]
+pluto features only                            D_own=  -5.665e-4  null  -3.924±2.289e-4  p=0.7811
+   [asc: 200 perms in 3s]
+aspects to natal asc only                      D_own=  +0.137e-4  null  -0.422±0.635e-4  p=0.1144
+   [mc: 200 perms in 3s]
+aspects to natal mc only                       D_own=  -0.075e-4  null  -0.448±0.573e-4  p=0.2985
+   [sun: 200 perms in 3s]
+aspects to natal sun only                      D_own=  -0.323e-4  null  -0.507±0.629e-4  p=0.5025
+   [moon: 200 perms in 3s]
+aspects to natal moon only                     D_own=  +0.188e-4  null  -0.362±0.503e-4  p=0.0746
+   [mars: 200 perms in 3s]
+aspects to natal mars only                     D_own=  -1.087e-4  null  -0.455±0.556e-4  p=0.8905
+   [houses: 200 perms in 10s]
+house features only (36)                       D_own=  -4.803e-4  null  -6.607±2.597e-4  p=0.2836
+   [aspects: 200 perms in 5s]
+aspect features only (15)                      D_own=  -1.387e-4  null  -2.191±1.353e-4  p=0.3234
+   [orb 1.0: 200 perms in 11s]
+orb 1 deg                                      D_own=  -7.733e-4  null  -8.838±2.758e-4  p=0.4229
+   [orb 5.0: 200 perms in 11s]
+orb 5 deg                                      D_own=  -7.562e-4  null  -8.984±2.812e-4  p=0.3333
+   [war: 200 perms in 13s]
+war-level onsets (hostlev 5)                   D_own=  -0.934e-4  null  -2.165±1.574e-4  p=0.2139
+   [orig: 200 perms in 11s]
+originator onsets (orig=1)                     D_own=  -8.476e-4  null  -9.598±3.161e-4  p=0.4378
+   [reverse: 200 perms in 12s]
+reverse split (train 1970-2014, test 1816-1969) D_own=  -7.214e-4  null  -5.569±2.335e-4  p=0.7711
+   [benefic: 200 perms in 3s]
+benefics (Jup/Ven to Sun/Ven) vs dispute endings D_own=  -0.970e-4  null  -0.661±0.761e-4  p=0.7612
+
+Top 5 planet-house coefficients (exploratory lead only):
+       feature  coef_std
+ pluto_house10  0.059655
+ saturn_house5  0.051583
+  pluto_house9  0.048864
+saturn_house11  0.040378
+  pluto_house6  0.038325
+
+Wrote results_summary.csv, coefficients_primary.csv, house_coefficients_ranked.csv  (total 295s)
