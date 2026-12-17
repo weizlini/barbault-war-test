@@ -1,0 +1,121 @@
+LOCKED HYPOTHESIS v2: TRANSITS TO NATIONAL CHARTS AND DISPUTE ONSETS (COUNTRY-MONTH PANEL)
+=======================================================================================
+Written 2026-12-16 and committed ON ITS OWN, BEFORE any script was written or any
+test was run. The git history is the timestamp. Do not edit after that commit;
+record any changes of plan in observations.txt instead.
+
+THIS FILE SUPERSEDES HYPOTHESIS.txt (v1, commit f966639), which is kept unchanged
+for the record. v1 was replaced before any script existed and before any transit,
+panel or model was computed, so nothing was seen that could have guided the
+change. The ONLY change: v1 used transits through the natal 7th house alone (3
+features). Mundane astrology is divided on which house signals war (4th: the
+homeland and its territory; 7th: open enemies and war; 12th: hidden enemies;
+10th: government), so v2 uses transits through ALL 12 natal houses (36
+features) and lets the out-of-sample test decide. Everything else is identical.
+Where the two files differ, this one is the locked test.
+
+Source of the claim
+-------------------
+Mundane astrology's main predictive method: a nation's founding chart is
+"activated" when slow malefics (Mars, Saturn, Pluto) make hard aspects to its
+angles and personal points, or move through key houses of it (the 7th of open
+enemies, the 4th of the homeland, and others); those
+are the times the nation goes to war (Baigent, Campion & Harvey, Mundane
+Astrology, 1984; Campion, Book of World Horoscopes; standard practice in
+published mundane forecasts). The earlier enemy-houses test was static
+synastry; this tests the dynamic, timed version.
+
+What is being tested
+--------------------
+NATAL SPECIFICITY. Does a country's OWN chart, with transits to it, predict when
+that country enters a militarized dispute, better than (a) a standard
+conflict-history model alone, and (b) the same model fed transits to SOMEONE
+ELSE'S chart? Condition (b) matters: transits to any chart share the sky of that
+month, so only the country's own chart can carry the claimed effect. A purely
+sky-wide effect (e.g. "Pluto in Capricorn years are violent") cannot pass this
+test; that kind of claim was tested elsewhere in the project.
+
+Data (all already in the repo; no new downloads)
+-----------------------------------------------
+- Charts: national-charts/charts.csv, USABLE rows only, rules in
+  national-charts/CHART_RULE.txt. Natal points computed as in
+  national-chart-enemy-houses/ (Swiss Ephemeris Moshier, tropical, Placidus):
+  Ascendant, MC, Sun, Moon, Mars, and the 12 Placidus house cusps.
+- Disputes: COW MID v5.0 participant file (MIDB), 1816-2014. Every participation
+  has a known start and end month.
+- COW Direct Contiguity v3.2 (contdird.csv) and COW major powers (majors2016.csv).
+
+Panel
+-----
+One row per chart-month: every month from 1816-01 to 2014-12 in which a usable
+chart is in force for that country (the 15th of the month falls in
+[effective_from, valid_to)).
+Outcome (primary): the country starts at least one MID participation that month
+(either side, any hostility level).
+
+Transit features (51), each = fraction of the month's days (daily, 12:00 UT,
+geocentric) on which the condition holds:
+- For transiting Mars, Saturn and Pluto, and natal Ascendant, MC, Sun, Moon and
+  Mars (15 features): the transiting planet is within 3 deg of a hard aspect
+  (0, 90, 180 or 270 deg) to the natal point. (Ascendant hard aspects include the
+  Descendant; MC hard aspects include the IC.)
+- For transiting Mars, Saturn and Pluto, and each natal house 1 to 12
+  (36 features): the planet is in that Placidus house of the natal chart.
+  A planet's 12 house fractions sum to 1, so only 11 per planet are free; the L2
+  penalty keeps the fit well defined and no house is dropped.
+
+Baseline features (8), all from data before the month in question:
+1. log(1 + the country's MID onsets in the previous 12 months)
+2. log(1 + its onsets in months 13-60 before)
+3. log(1 + months since its last onset), capped at 600 (600 if none since 1816)
+4. log(1 + its MID participations ongoing at the start of the month)
+5. major power this month (0/1)
+6. log(1 + number of land-contiguous states, conttype 1, that year)
+7. log(1 + number of contiguous states, any type, with a MID onset in the
+   previous 12 months)
+8. log(1 + all MID onsets worldwide in the previous 12 months)
+
+Model
+-----
+Logistic regression fitted by Newton/IRLS (numpy), features standardized on the
+training rows, L2 penalty 1.0 on the coefficients (not the intercept).
+Train on chart-months 1816-01 to 1969-12; test on 1970-01 to 2014-12.
+Score: mean log loss on the test rows.
+
+PRIMARY TEST (the one that counts)
+----------------------------------
+Statistic: D_own = test log loss(baseline) - test log loss(baseline + transits to
+           the country's own chart). Positive = transits improve prediction.
+Null:      chart-swap. Randomly permute which chart's transit features go with
+           which chart's rows (a random permutation of the usable charts), refit,
+           and recompute D. 1,000 permutations, seed 20261216.
+Test:      one-sided: p = (1 + number of null D >= D_own) / 1001.
+Supported if: D_own > 0 AND p < 0.0056.
+           This is the project's 9th locked primary test: 0.05 / 9 = 0.0056
+           (Bonferroni, equal to Holm because every earlier primary p > 0.1).
+Also reported: whether D_own > 0 at all; the uncorrected p < 0.05 verdict; the
+           signs of the 15 aspect coefficients (the claim predicts positive).
+
+SECONDARY TEST (same model, null, rule and threshold)
+-----------------------------------------------------
+Outcome: the country starts a MID participation at use-of-force level or above
+(participant hostlev 4 or 5).
+
+ROBUSTNESS (fixed by CHART_RULE.txt; primary statistic)
+-------------------------------------------------------
+(a) explicit-time charts only (+USA); (b) all flagged rows dropped.
+
+EXPLORATORY ONLY (no conclusions drawn from these alone)
+--------------------------------------------------------
+- Each transiting planet's features alone (Mars / Saturn / Pluto)
+- Each natal point's aspect features alone (Asc, MC, Sun, Moon, Mars)
+- House features alone (36), and aspect features alone (15)
+- Ranking of the 36 planet-house coefficients. A house that stands out (e.g.
+  Saturn through the 4th) is only a lead for a NEW locked test on other data;
+  it is not a finding of this test.
+- Orbs of 1 and 5 deg
+- War-level onsets (hostlev 5); originator onsets only (orig = 1)
+- Reverse split: train 1970-2014, test 1816-1969
+- Benefic check: Jupiter and Venus hard aspects to natal Sun and Venus vs the
+  country's MID participations ENDING that month (a peace outcome)
+About 20 comparisons, so about 1 p < 0.05 result is expected by chance alone.
