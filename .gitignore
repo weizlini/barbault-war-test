@@ -224,3 +224,6 @@ __marimo__/
 
 # UCDP GED extracted CSV is 274 MB (over GitHub 100 MB limit); keep the zip, unzip locally
 data-sets/ucdp-ged/GEDEvent_v26_1.csv
+
+# local export archive
+/barbault-war-test.zip
