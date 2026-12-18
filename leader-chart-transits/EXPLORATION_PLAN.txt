@@ -49,8 +49,8 @@ WHAT IS SCANNED
 NULL MODEL
 ----------
 Within-leader circular shift: each leader's event days are shifted together by a
-random offset within his own days in office (inside the exploration period), keeping
-the number and clustering of his events. The expected count in each cell is what the
+random offset within their own days in office (inside the exploration period), keeping
+the number and clustering of their events. The expected count in each cell is what the
 leader's own tenure would give by chance. Leaders with fewer than 60 days in office in
 the period are left out of the transit scan. Family-wise corrected p-values come from
 the minimum p across all cells in each permutation.
