@@ -1,0 +1,131 @@
+LEADER CHARTS AND CONFLICT (EXPLORATION, 1875-1969): OBSERVATIONS
+==================================================================
+Plan:    EXPLORATION_PLAN.txt (committed 377630a before any analysis)
+Script:  leader_transit_explore.py  (run_log.txt)
+Checks:  posthoc_ww2_check.txt (post-hoc, not in the plan)
+Data:    Archigos 4.1 leaders with Wikidata-cleaned birth dates
+         (leader-charts/leader_birthdates.csv); MID 5.0 participant entries (MIDB),
+         1875-01-01 to 1969-12-31 only. The 1970-2014 holdout was not opened.
+Null:    within-leader circular shift of event days, 2,000 permutations; family-wise
+         p from the minimum p across all cells in each permutation.
+
+This is an exploration, not a test. Nothing here is a finding; at most it names a
+candidate for a locked test on the 1970-2014 holdout.
+
+
+SAMPLE
+------
+2,000 leader spells overlap 1875-1969; 1,705 have a day-level birth date.
+Events (one per country-day), and those with a dated leader and >= 60 days in office:
+  initiators (side A originators)   939 ->   886 events, 323 leader spells
+  all participant entries          2,124 -> 1,963 events, 529 leader spells
+  targets (side B originators)      922 ->   831 events, 334 leader spells
+  entries reaching use of force    1,151 -> 1,062 events, 392 leader spells
+422 cells per outcome: 7 transiting bodies x 10 natal points x 6 aspect groupings,
+plus eclipses on natal Sun / Mars. Base rates check out (e.g. a Mars hard aspect to a
+fixed point is active on 6.5-6.9% of days).
+
+
+SUMMARY
+-------
+Overall, leaders' charts look like noise. The number of cells with p < 0.05 is at
+chance level for every outcome (17, 29, 28 and 19 against 21 expected), and the hard
+aspects of Mars, Saturn, Uranus and Pluto are above 1.0x in exactly half their cells
+(median ratio 0.99-1.05).
+
+Mars square the natal Sun, the starting idea, shows nothing: for initiators it is
+0.75x (22 vs 29.2, p = 0.19), the wrong way, and for all entries 1.00x.
+
+The one possible lead is Pluto in hard aspect to the leader's natal Sun, for
+countries that are targeted or drawn into disputes. It holds up when the World War II
+years are removed, and it is spread across about 40 leaders. It is weak and was found
+by looking at hundreds of cells, so it is only a candidate for the holdout.
+
+
+1. THE STARTING IDEA: MARS TO THE NATAL SUN
+-------------------------------------------
+                      initiators           all entries          targets
+  square              22 vs 29.2 (0.75x)   64 vs 64.3 (1.00x)   30 vs 26.9 (1.12x)
+  all hard aspects    50 vs 58.4 (0.86x)   124 vs 128.4 (0.97x) 58 vs 54.0 (1.08x)
+  p (hard)            0.28                 0.71                 0.57
+Leaders do not start disputes when Mars squares their Sun. If anything, slightly less.
+Mars to the natal Mars (the "Mars return" and its squares) and to the natal Moon is
+also flat (0.87x-1.13x, every p > 0.26).
+
+
+2. NATAL "WARLIKE" CHARTS (BETWEEN LEADERS)
+-------------------------------------------
+Leaders born with Sun-Mars, Mars-Saturn or Mars-Pluto in hard aspect (orb 6) do not
+start or join more disputes per year in office than other leaders of the same
+country. Rate ratios 0.74-1.18, every p > 0.22. Sun-Mars natives are, if anything,
+less belligerent as initiators (0.74x, p = 0.44).
+
+
+3. THE TOP CELLS ARE ERA EFFECTS
+--------------------------------
+The single most extreme cell in the whole scan was Neptune trine natal Pluto for
+targets (78 vs 54.0, 1.44x, p = 0.0005, family-wise p = 0.0005). It is not
+astrological in any meaningful sense:
+  - natal Pluto is almost the same for everyone born in the same decade, and
+    Neptune moves about 2 degrees a year, so the cell simply marks "leaders born
+    around 1880-1890 who were in office in the late 1930s and 1940s";
+  - its excess comes from Hitler (12 vs 3.3), Nasser, Mussolini, Stalin and small
+    countries overrun in 1939-1940;
+  - with WWII dates (1939-09-01 to 1945-09-02) removed it falls to 1.19x (p = 0.23).
+The within-leader null assumes events could fall anywhere in a leader's tenure. Wars
+come in bursts, so slow transits (Neptune, Pluto, generational natal points) can pick
+up whole eras. Other top cells (Jupiter square natal Saturn, Saturn opposite natal
+Neptune, Sun conjunct natal Moon) are mixed soft/hard aspects with no traditional war
+meaning, in both directions, and none survives the family-wise correction.
+
+
+4. THE ONE CANDIDATE: PLUTO HARD TO THE NATAL SUN
+-------------------------------------------------
+Transiting Pluto conjunct, square or opposite (within 3 deg) the leader's natal Sun.
+Traditional reading: a crisis of power, the ruler challenged by force.
+                         all dates                 WWII removed (post-hoc)
+  targets                74 vs 56.1 (1.32x, p = 0.017)   53 vs 38.3 (1.38x, p = 0.004)
+  all entries            171 vs 135.0 (1.27x, p = 0.023) 117 vs 96.1 (1.22x, p = 0.013)
+  initiators             74 vs 60.9 (1.22x, p = 0.34)    45 vs 41.8 (1.08x, p = 0.59)
+  uses of force          89 vs 69.9 (1.27x, p = 0.11)
+Why it is worth a locked test:
+  - it is a traditional, malefic, hard aspect to the ruler's Sun, in the direction the
+    tradition predicts;
+  - it is the clearest member of a coherent group: for targets, Saturn and Pluto hard
+    aspects to the natal Sun and Mars are all 1.11x-1.35x;
+  - unlike the top cell, it gets stronger, not weaker, without WWII;
+  - natal Sun depends on birth day, not birth decade, so it is not a generation marker;
+  - the excess is spread out: 38 leaders have a target hit, and the top 10 account
+    for 60% of the excess (Hansson, Farouk, Mussolini, Huerta, Kassem, Abdullah I,
+    Tito, Truman, Salazar, Stauning).
+Why it is weak:
+  - in the full scan its family-wise p is 0.99. It is one of 422 cells times 4
+    outcomes, and about 20 cells per outcome reach p < 0.05 by chance;
+  - the WWII check was chosen after seeing the results;
+  - it is about being targeted, not about leaders starting fights: for initiators it is
+    small and not significant;
+  - Pluto moves slowly, so a hit lasts 1-3 years and each leader contributes a block
+    of days. The effective sample is dozens of leaders, not hundreds of events.
+
+
+CAVEATS
+-------
+- No birth times: natal Moon is off by up to about 7 degrees, and no houses, angles or
+  Ascendant transits could be tested, though astrologers often rely on them.
+- Archigos lists one leader per country. In some countries (constitutional monarchies,
+  parliamentary systems) the person listed may not be the one astrologers would use.
+- MID hostlev is the highest level a state reaches in the whole dispute, not on the day
+  it enters.
+- Birth dates are 86% complete; missing leaders are more often pre-1900 and from small
+  states.
+
+
+NEXT STEP
+---------
+If pursued: lock "transiting Pluto hard aspect (orb 3) to the leader's natal Sun ->
+more dispute entries as target" (with all entries as secondary) in a HYPOTHESIS.txt,
+commit it, and only then run it once on 1970-2014. It would be the 11th locked
+primary (threshold 0.05/11 = 0.0045). Rough power, assuming the holdout has about as
+many target entries as 1875-1969 (about 900; not counted, to keep the holdout closed):
+about 6.7% base rate gives about 60 expected; a true 1.3x would give about 78, which
+the test would detect only about half the time at that threshold.

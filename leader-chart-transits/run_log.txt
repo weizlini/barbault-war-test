@@ -1,0 +1,119 @@
+spells overlapping 1875-1969: 2000; with birth date: 1705
+initiators     country-days   939 | in a spell   936 | leader has birth date   886
+all_entries    country-days  2124 | in a spell  2101 | leader has birth date  1968
+targets        country-days   922 | in a spell   905 | leader has birth date   834
+force_entries  country-days  1151 | in a spell  1136 | leader has birth date  1066
+eclipses: 445
+
+=== initiators: 886 events in 323 leader spells ===
+transit   natal             aspect  base_share  observed  expected  ratio      p  p_fwer  malefic_hard
+Jupiter  Saturn             square      0.0315        46     27.67  1.662 0.0025  0.4633         False
+ Saturn   Pluto             square      0.0352        15     31.65  0.474 0.0060  0.8256         False
+ Saturn   Pluto hard (conj/sq/opp)      0.0667        38     59.93  0.634 0.0065  0.8476          True
+ Saturn Mercury        conjunction      0.0162        27     13.59  1.987 0.0070  0.8751         False
+ Saturn   Pluto            sextile      0.0284        38     24.62  1.544 0.0120  0.9760         False
+Jupiter     Sun        conjunction      0.0149        22     12.98  1.695 0.0220  0.9990         False
+  Pluto     Sun              trine      0.0602        38     53.95  0.704 0.0230  0.9990         False
+Neptune Jupiter hard (conj/sq/opp)      0.0593        68     52.70  1.290 0.0240  0.9995         False
+    Sun   Pluto hard (conj/sq/opp)      0.0667        76     59.29  1.282 0.0290  1.0000         False
+  Pluto   Pluto            sextile      0.1381       150    121.72  1.232 0.0315  1.0000         False
+    Sun  Saturn hard (conj/sq/opp)      0.0668        75     58.85  1.274 0.0320  1.0000         False
+Neptune Jupiter             square      0.0270        33     23.83  1.385 0.0345  1.0000         False
+Mars to natal Sun:
+            aspect  base_share  observed  expected  ratio      p
+            square      0.0326        22     29.22  0.753 0.1934
+hard (conj/sq/opp)      0.0654        50     58.44  0.856 0.2844
+           sextile      0.0333        35     29.63  1.181 0.3803
+             trine      0.0339        25     29.66  0.843 0.4083
+       conjunction      0.0158        11     14.11  0.780 0.4238
+        opposition      0.0170        17     15.11  1.125 0.7001
+
+=== all_entries: 1963 events in 529 leader spells ===
+transit   natal             aspect  base_share  observed  expected  ratio      p  p_fwer  malefic_hard
+ Saturn Neptune         opposition      0.0267        30     53.10  0.565 0.0015  0.2894         False
+    Sun    Moon        conjunction      0.0168        15     33.09  0.453 0.0015  0.2894         False
+Neptune   Pluto              trine      0.0647       169    126.71  1.334 0.0015  0.2894         False
+ Uranus    Moon        conjunction      0.0193        57     37.47  1.521 0.0025  0.4813         False
+    Sun   Pluto             square      0.0333        90     65.31  1.378 0.0050  0.7836         False
+ Saturn   Pluto hard (conj/sq/opp)      0.0662        99    131.35  0.754 0.0060  0.8496          True
+Jupiter     Sun            sextile      0.0336        44     66.81  0.659 0.0080  0.9240         False
+ Saturn    Mars        conjunction      0.0186        54     36.66  1.473 0.0080  0.9240         False
+ Saturn   Pluto             square      0.0363        49     71.97  0.681 0.0100  0.9565         False
+Jupiter  Saturn         opposition      0.0162        18     31.89  0.564 0.0115  0.9730         False
+  Pluto   Pluto            sextile      0.1306       301    255.85  1.176 0.0165  0.9955         False
+    Sun Mercury        conjunction      0.0166        19     32.79  0.579 0.0180  0.9965         False
+Mars to natal Sun:
+            aspect  base_share  observed  expected  ratio      p
+             trine      0.0340        54     66.33  0.814 0.1324
+           sextile      0.0339        74     66.56  1.112 0.3883
+       conjunction      0.0157        27     31.06  0.869 0.4873
+hard (conj/sq/opp)      0.0651       124    128.42  0.966 0.7146
+            square      0.0326        64     64.29  0.996 1.0000
+        opposition      0.0168        33     33.07  0.998 1.0000
+
+=== targets: 831 events in 334 leader spells ===
+transit   natal             aspect  base_share  observed  expected  ratio      p  p_fwer  malefic_hard
+Neptune   Pluto              trine      0.0651        78     54.03  1.444 0.0005  0.0005         False
+    Sun Neptune             square      0.0332        42     27.59  1.522 0.0055  0.7866         False
+  Pluto     Sun        conjunction      0.0032         7      2.44  2.868 0.0070  0.8726         False
+ Uranus    Moon        conjunction      0.0187        25     15.33  1.631 0.0085  0.9190         False
+ Saturn    Mars hard (conj/sq/opp)      0.0659        72     54.07  1.331 0.0130  0.9750          True
+ Saturn  Uranus            sextile      0.0453        51     36.46  1.399 0.0165  0.9915         False
+  Pluto     Sun hard (conj/sq/opp)      0.0685        74     56.11  1.319 0.0165  0.9915          True
+ Saturn    Mars        conjunction      0.0178        24     14.52  1.653 0.0170  0.9930         False
+ Saturn Neptune        conjunction      0.0124        18     10.60  1.698 0.0175  0.9935         False
+    Sun  Uranus            sextile      0.0330        15     27.65  0.542 0.0180  0.9960         False
+ Saturn     Sun hard (conj/sq/opp)      0.0598        65     48.31  1.345 0.0185  0.9965          True
+Jupiter     Sun            sextile      0.0353        18     30.20  0.596 0.0235  0.9980         False
+Mars to natal Sun:
+            aspect  base_share  observed  expected  ratio      p
+            square      0.0324        30     26.90  1.115 0.5657
+hard (conj/sq/opp)      0.0646        58     53.95  1.075 0.5702
+             trine      0.0341        26     28.25  0.920 0.6962
+       conjunction      0.0156        14     12.96  1.080 0.7931
+           sextile      0.0341        29     28.36  1.022 0.9235
+        opposition      0.0166        14     14.08  0.994 1.0000
+
+=== force_entries: 1062 events in 392 leader spells ===
+transit   natal             aspect  base_share  observed  expected  ratio      p  p_fwer  malefic_hard
+Jupiter  Saturn             square      0.0318        52     33.51  1.552 0.0015  0.2664         False
+ Saturn Neptune         opposition      0.0248        14     27.17  0.515 0.0100  0.9520         False
+Neptune    Moon            sextile      0.0437        60     46.04  1.303 0.0155  0.9935         False
+   Mars Jupiter              trine      0.0326        21     34.51  0.609 0.0170  0.9965         False
+Neptune  Uranus            sextile      0.0424        58     45.09  1.286 0.0185  0.9970         False
+    Sun    Moon        conjunction      0.0167         8     17.77  0.450 0.0225  0.9995         False
+Jupiter   Venus             square      0.0331        48     34.47  1.393 0.0235  0.9995         False
+  Pluto     Sun              trine      0.0530        41     56.57  0.725 0.0260  0.9995         False
+ Saturn    Moon hard (conj/sq/opp)      0.0694        56     74.70  0.750 0.0285  0.9995          True
+Neptune Neptune hard (conj/sq/opp)      0.0397        27     42.28  0.639 0.0300  1.0000         False
+ Saturn   Pluto hard (conj/sq/opp)      0.0675        54     72.02  0.750 0.0330  1.0000          True
+ Saturn   Pluto         opposition      0.0186        11     20.01  0.550 0.0335  1.0000         False
+Mars to natal Sun:
+            aspect  base_share  observed  expected  ratio      p
+             trine      0.0346        30     36.73  0.817 0.2869
+           sextile      0.0339        38     35.95  1.057 0.7346
+            square      0.0324        33     34.92  0.945 0.8021
+       conjunction      0.0160        18     16.84  1.069 0.8021
+hard (conj/sq/opp)      0.0651        68     69.56  0.978 0.8466
+        opposition      0.0166        17     17.81  0.955 0.9025
+
+      outcome  events_used  leader_spells_used  cells  p<0.05  expected_p<0.05  p<0.01  expected_p<0.01    min_p  min_p_fwer
+   initiators          886                 323    422      17             21.1       4              4.2 0.002499    0.463268
+  all_entries         1963                 529    422      29             21.1       9              4.2 0.001499    0.289355
+      targets          831                 334    422      28             21.1       4              4.2 0.000500    0.000500
+force_entries         1062                 392    422      19             21.1       2              4.2 0.001499    0.266367
+
+Natal 'warlike' aspects, between leaders (within-country permutation):
+      outcome     natal_aspect  leaders_with  leaders_without  share_with  rate_ratio      p
+   initiators    Sun-Mars hard           214             1336       0.138       0.742 0.4383
+   initiators Mars-Saturn hard           208             1342       0.134       1.184 0.2359
+   initiators  Mars-Pluto hard           174             1376       0.112       1.058 0.9525
+  all_entries    Sun-Mars hard           214             1336       0.138       0.840 0.4988
+  all_entries Mars-Saturn hard           208             1342       0.134       1.043 0.3758
+  all_entries  Mars-Pluto hard           174             1376       0.112       1.072 0.8056
+      targets    Sun-Mars hard           214             1336       0.138       0.966 0.6772
+      targets Mars-Saturn hard           208             1342       0.134       0.955 0.8671
+      targets  Mars-Pluto hard           174             1376       0.112       1.095 0.8116
+force_entries    Sun-Mars hard           214             1336       0.138       0.855 0.5297
+force_entries Mars-Saturn hard           208             1342       0.134       1.175 0.2254
+force_entries  Mars-Pluto hard           174             1376       0.112       1.128 0.9530

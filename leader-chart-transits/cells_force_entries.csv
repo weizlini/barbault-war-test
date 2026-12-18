@@ -1,0 +1,423 @@
+transit,natal,aspect,base_share,observed,expected,ratio,p,p_fwer,malefic_hard
+Jupiter,Saturn,square,0.0318,52,33.51,1.552,0.0015,0.2664,False
+Saturn,Neptune,opposition,0.0248,14,27.17,0.515,0.01,0.952,False
+Neptune,Moon,sextile,0.0437,60,46.04,1.303,0.0155,0.9935,False
+Mars,Jupiter,trine,0.0326,21,34.51,0.609,0.017,0.9965,False
+Neptune,Uranus,sextile,0.0424,58,45.09,1.286,0.0185,0.997,False
+Sun,Moon,conjunction,0.0167,8,17.77,0.45,0.0225,0.9995,False
+Jupiter,Venus,square,0.0331,48,34.47,1.393,0.0235,0.9995,False
+Pluto,Sun,trine,0.053,41,56.57,0.725,0.026,0.9995,False
+Saturn,Moon,hard (conj/sq/opp),0.0694,56,74.7,0.75,0.0285,0.9995,True
+Neptune,Neptune,hard (conj/sq/opp),0.0397,27,42.28,0.639,0.03,1.0,False
+Saturn,Pluto,hard (conj/sq/opp),0.0675,54,72.02,0.75,0.033,1.0,True
+Saturn,Pluto,opposition,0.0186,11,20.01,0.55,0.0335,1.0,False
+Uranus,Moon,opposition,0.0129,6,13.87,0.433,0.0375,1.0,False
+Saturn,Mars,hard (conj/sq/opp),0.0672,88,70.97,1.24,0.0385,1.0,True
+Saturn,Venus,hard (conj/sq/opp),0.0639,51,68.07,0.749,0.0385,1.0,True
+Jupiter,Moon,sextile,0.0319,22,34.38,0.64,0.043,1.0,False
+Jupiter,Jupiter,sextile,0.0322,22,34.44,0.639,0.0435,1.0,False
+Neptune,Neptune,opposition,0.0074,2,7.87,0.254,0.049,1.0,False
+Sun,Sun,square,0.0332,47,35.1,1.339,0.049,1.0,False
+Jupiter,Mars,trine,0.0344,24,36.47,0.658,0.0545,1.0,False
+Saturn,Mars,square,0.0321,45,33.72,1.335,0.0555,1.0,False
+Uranus,Mercury,conjunction,0.0151,6,16.02,0.375,0.056,1.0,False
+Saturn,Moon,square,0.036,26,38.77,0.671,0.0565,1.0,False
+Jupiter,Saturn,hard (conj/sq/opp),0.0663,85,69.63,1.221,0.068,1.0,False
+Uranus,Sun,trine,0.0356,27,38.47,0.702,0.0705,1.0,False
+Neptune,Jupiter,hard (conj/sq/opp),0.062,79,66.05,1.196,0.0725,1.0,False
+Uranus,Uranus,square,0.0405,54,42.58,1.268,0.076,1.0,False
+Jupiter,Mercury,trine,0.0397,30,41.86,0.717,0.077,1.0,False
+Saturn,Pluto,sextile,0.0301,42,31.53,1.332,0.078,1.0,False
+Jupiter,Sun,sextile,0.0338,25,35.84,0.698,0.0795,1.0,False
+Neptune,Mercury,sextile,0.0245,34,25.87,1.314,0.0795,1.0,False
+Eclipse,Sun,"conj/opp, 90 days",0.0365,50,38.9,1.285,0.0855,1.0,False
+Saturn,Pluto,square,0.0385,30,41.02,0.731,0.0885,1.0,False
+Sun,Mercury,conjunction,0.0166,10,17.33,0.577,0.0885,1.0,False
+Uranus,Moon,conjunction,0.02,28,20.64,1.357,0.0975,1.0,False
+Sun,Pluto,square,0.0333,46,35.71,1.288,0.098,1.0,False
+Pluto,Sun,conjunction,0.0077,15,7.95,1.888,0.098,1.0,False
+Mars,Mars,sextile,0.0338,46,36.35,1.266,0.099,1.0,False
+Neptune,Pluto,trine,0.0675,87,71.8,1.212,0.1,1.0,False
+Sun,Jupiter,hard (conj/sq/opp),0.0668,85,70.83,1.2,0.1,1.0,False
+Saturn,Mars,conjunction,0.0179,27,19.1,1.414,0.1,1.0,False
+Jupiter,Moon,trine,0.0336,45,35.0,1.286,0.1004,1.0,False
+Jupiter,Pluto,opposition,0.0126,7,13.38,0.523,0.1019,1.0,False
+Jupiter,Venus,trine,0.0371,29,39.69,0.731,0.1039,1.0,False
+Pluto,Pluto,sextile,0.1308,162,138.65,1.168,0.1069,1.0,False
+Saturn,Venus,sextile,0.0297,22,31.6,0.696,0.1089,1.0,False
+Uranus,Pluto,conjunction,0.0309,44,32.42,1.357,0.1089,1.0,False
+Jupiter,Neptune,opposition,0.0145,9,15.76,0.571,0.1114,1.0,False
+Pluto,Sun,hard (conj/sq/opp),0.0661,89,69.87,1.274,0.1114,1.0,True
+Neptune,Venus,hard (conj/sq/opp),0.0659,82,69.25,1.184,0.1114,1.0,False
+Mars,Venus,conjunction,0.0164,24,17.38,1.381,0.1144,1.0,False
+Pluto,Mars,sextile,0.0279,23,30.5,0.754,0.1244,1.0,False
+Saturn,Saturn,hard (conj/sq/opp),0.0753,92,78.49,1.172,0.1259,1.0,True
+Pluto,Venus,hard (conj/sq/opp),0.0635,54,67.17,0.804,0.1279,1.0,True
+Saturn,Moon,opposition,0.0185,13,20.16,0.645,0.1284,1.0,False
+Jupiter,Venus,hard (conj/sq/opp),0.0652,81,68.5,1.183,0.1294,1.0,False
+Uranus,Saturn,opposition,0.015,22,15.87,1.387,0.1294,1.0,False
+Jupiter,Jupiter,conjunction,0.0153,22,15.92,1.382,0.1299,1.0,False
+Neptune,Sun,opposition,0.018,25,19.04,1.313,0.1349,1.0,False
+Jupiter,Pluto,sextile,0.0397,52,42.04,1.237,0.1359,1.0,False
+Saturn,Venus,opposition,0.0154,10,16.63,0.601,0.1359,1.0,False
+Sun,Jupiter,square,0.0334,45,35.55,1.266,0.1389,1.0,False
+Neptune,Neptune,square,0.0323,25,34.4,0.727,0.1394,1.0,False
+Neptune,Mercury,opposition,0.0168,12,18.16,0.661,0.1409,1.0,False
+Neptune,Venus,square,0.0304,39,31.77,1.227,0.1439,1.0,False
+Pluto,Sun,opposition,0.0121,17,12.82,1.326,0.1504,1.0,False
+Saturn,Mercury,conjunction,0.0174,24,17.44,1.376,0.1534,1.0,False
+Uranus,Venus,conjunction,0.0215,32,22.68,1.411,0.1594,1.0,False
+Mars,Mercury,sextile,0.0309,24,32.24,0.745,0.1614,1.0,False
+Pluto,Mercury,conjunction,0.0122,19,12.84,1.48,0.1729,1.0,False
+Mars,Mars,conjunction,0.016,23,17.1,1.345,0.1734,1.0,False
+Sun,Uranus,sextile,0.0334,27,35.49,0.761,0.1749,1.0,False
+Uranus,Saturn,hard (conj/sq/opp),0.0676,84,71.8,1.17,0.1754,1.0,True
+Saturn,Venus,square,0.0326,26,34.32,0.758,0.1759,1.0,False
+Mars,Pluto,sextile,0.0309,40,32.38,1.235,0.1789,1.0,False
+Saturn,Mercury,opposition,0.0174,24,18.1,1.326,0.1789,1.0,False
+Pluto,Mars,trine,0.0249,19,26.67,0.713,0.1839,1.0,False
+Sun,Sun,hard (conj/sq/opp),0.0666,82,70.73,1.159,0.1849,1.0,False
+Uranus,Pluto,hard (conj/sq/opp),0.0819,100,86.6,1.155,0.1884,1.0,True
+Sun,Sun,trine,0.0335,43,35.44,1.213,0.1914,1.0,False
+Mars,Moon,square,0.0338,28,36.0,0.778,0.1944,1.0,False
+Sun,Neptune,conjunction,0.017,24,18.12,1.324,0.1964,1.0,False
+Mars,Venus,opposition,0.0169,12,17.7,0.678,0.2004,1.0,False
+Pluto,Mercury,square,0.0429,31,45.9,0.675,0.2039,1.0,False
+Saturn,Sun,sextile,0.0317,41,33.42,1.227,0.2114,1.0,False
+Pluto,Saturn,trine,0.0214,29,22.6,1.283,0.2139,1.0,False
+Sun,Jupiter,conjunction,0.0167,23,17.59,1.307,0.2144,1.0,False
+Uranus,Venus,hard (conj/sq/opp),0.0664,82,70.26,1.167,0.2179,1.0,True
+Sun,Pluto,opposition,0.0162,12,17.18,0.699,0.2219,1.0,False
+Mars,Saturn,conjunction,0.0168,12,17.5,0.686,0.2254,1.0,False
+Saturn,Saturn,trine,0.0336,44,35.6,1.236,0.2294,1.0,False
+Uranus,Uranus,hard (conj/sq/opp),0.0667,81,70.64,1.147,0.2304,1.0,True
+Pluto,Saturn,conjunction,0.0132,10,13.93,0.718,0.2339,1.0,False
+Uranus,Jupiter,trine,0.0347,46,36.43,1.263,0.2364,1.0,False
+Pluto,Uranus,sextile,0.0436,37,46.37,0.798,0.2364,1.0,False
+Sun,Mercury,opposition,0.0169,13,18.17,0.716,0.2379,1.0,False
+Pluto,Venus,conjunction,0.0164,10,17.34,0.577,0.2444,1.0,False
+Saturn,Sun,square,0.0292,25,31.53,0.793,0.2489,1.0,False
+Pluto,Saturn,sextile,0.0408,36,43.55,0.827,0.2519,1.0,False
+Sun,Pluto,hard (conj/sq/opp),0.0667,81,71.13,1.139,0.2549,1.0,False
+Jupiter,Uranus,trine,0.0354,45,37.61,1.197,0.2564,1.0,False
+Saturn,Neptune,conjunction,0.0124,18,13.36,1.347,0.2589,1.0,False
+Saturn,Neptune,sextile,0.0259,21,27.84,0.754,0.2629,1.0,False
+Mars,Pluto,trine,0.0343,29,36.27,0.8,0.2639,1.0,False
+Saturn,Mercury,square,0.0332,29,35.55,0.816,0.2664,1.0,False
+Sun,Mercury,square,0.0331,42,35.02,1.199,0.2694,1.0,False
+Sun,Venus,trine,0.0333,29,35.67,0.813,0.2699,1.0,False
+Mars,Uranus,square,0.0324,41,34.33,1.194,0.2699,1.0,False
+Jupiter,Saturn,opposition,0.0168,13,17.9,0.726,0.2719,1.0,False
+Saturn,Venus,trine,0.0376,46,39.17,1.174,0.2724,1.0,False
+Neptune,Mercury,conjunction,0.0238,30,25.33,1.184,0.2734,1.0,False
+Jupiter,Moon,conjunction,0.0155,12,16.8,0.714,0.2749,1.0,False
+Mars,Venus,square,0.0332,42,35.19,1.193,0.2769,1.0,False
+Jupiter,Pluto,conjunction,0.0144,19,14.78,1.285,0.2809,1.0,False
+Uranus,Moon,square,0.0243,20,26.05,0.768,0.2864,1.0,False
+Mars,Sun,trine,0.0346,30,36.73,0.817,0.2869,1.0,False
+Mars,Moon,hard (conj/sq/opp),0.0667,62,70.71,0.877,0.2899,1.0,True
+Jupiter,Sun,conjunction,0.016,22,17.06,1.289,0.2909,1.0,False
+Neptune,Sun,conjunction,0.0324,29,34.31,0.845,0.2924,1.0,False
+Neptune,Jupiter,opposition,0.0181,23,19.17,1.2,0.2929,1.0,False
+Sun,Pluto,conjunction,0.0171,23,18.24,1.261,0.2989,1.0,False
+Saturn,Sun,hard (conj/sq/opp),0.0631,59,67.94,0.868,0.2999,1.0,True
+Mars,Mars,hard (conj/sq/opp),0.0654,79,70.05,1.128,0.2999,1.0,True
+Sun,Venus,square,0.0332,29,35.23,0.823,0.3028,1.0,False
+Jupiter,Sun,trine,0.0338,30,36.26,0.827,0.3038,1.0,False
+Pluto,Sun,sextile,0.0387,47,40.95,1.148,0.3043,1.0,False
+Saturn,Saturn,square,0.0378,46,39.18,1.174,0.3073,1.0,False
+Sun,Mars,sextile,0.0333,29,35.21,0.824,0.3093,1.0,False
+Neptune,Mars,sextile,0.0377,47,40.14,1.171,0.3098,1.0,False
+Neptune,Jupiter,conjunction,0.0207,27,22.03,1.226,0.3128,1.0,False
+Mars,Mars,trine,0.0333,41,34.71,1.181,0.3143,1.0,False
+Neptune,Venus,opposition,0.0168,22,17.51,1.256,0.3148,1.0,False
+Pluto,Uranus,trine,0.0197,25,21.03,1.189,0.3253,1.0,False
+Uranus,Mercury,hard (conj/sq/opp),0.06,55,63.51,0.866,0.3338,1.0,True
+Sun,Mercury,trine,0.0335,41,35.32,1.161,0.3338,1.0,False
+Pluto,Jupiter,square,0.0438,52,46.5,1.118,0.3348,1.0,False
+Saturn,Saturn,conjunction,0.022,28,23.13,1.211,0.3383,1.0,False
+Pluto,Moon,opposition,0.0123,16,12.96,1.235,0.3383,1.0,False
+Saturn,Uranus,sextile,0.0394,48,41.76,1.149,0.3383,1.0,False
+Sun,Uranus,hard (conj/sq/opp),0.0665,79,70.67,1.118,0.3428,1.0,False
+Sun,Moon,opposition,0.0167,22,17.84,1.233,0.3468,1.0,False
+Neptune,Venus,trine,0.046,39,49.09,0.795,0.3468,1.0,False
+Mars,Moon,opposition,0.0156,12,16.06,0.747,0.3473,1.0,False
+Pluto,Moon,sextile,0.0313,27,32.91,0.82,0.3488,1.0,False
+Mars,Venus,trine,0.0331,41,35.2,1.165,0.3498,1.0,False
+Uranus,Venus,opposition,0.0164,21,17.39,1.208,0.3528,1.0,False
+Pluto,Jupiter,trine,0.0292,35,30.96,1.13,0.3533,1.0,False
+Mars,Saturn,sextile,0.0353,43,37.32,1.152,0.3558,1.0,False
+Neptune,Mars,opposition,0.0108,9,11.57,0.778,0.3563,1.0,False
+Neptune,Jupiter,square,0.0232,29,24.85,1.167,0.3588,1.0,False
+Neptune,Uranus,opposition,0.0021,4,2.21,1.81,0.3603,1.0,False
+Jupiter,Moon,hard (conj/sq/opp),0.0685,65,72.51,0.896,0.3608,1.0,False
+Jupiter,Saturn,sextile,0.0337,42,36.12,1.163,0.3648,1.0,False
+Mars,Neptune,opposition,0.0178,15,19.04,0.788,0.3658,1.0,False
+Mars,Venus,hard (conj/sq/opp),0.0664,78,70.27,1.11,0.3688,1.0,True
+Jupiter,Mars,hard (conj/sq/opp),0.068,65,72.66,0.895,0.3693,1.0,False
+Saturn,Sun,opposition,0.0167,14,18.12,0.773,0.3753,1.0,False
+Sun,Mars,opposition,0.0165,21,17.39,1.208,0.3783,1.0,False
+Pluto,Jupiter,conjunction,0.0236,18,25.19,0.714,0.3783,1.0,False
+Sun,Uranus,conjunction,0.0165,21,17.41,1.206,0.3843,1.0,False
+Pluto,Mercury,trine,0.0385,45,40.97,1.098,0.3853,1.0,False
+Mars,Jupiter,square,0.0332,30,35.28,0.85,0.3858,1.0,False
+Pluto,Mercury,hard (conj/sq/opp),0.0673,60,71.68,0.837,0.3868,1.0,True
+Neptune,Saturn,opposition,0.0155,20,16.54,1.209,0.3888,1.0,False
+Mars,Venus,sextile,0.0332,40,34.92,1.145,0.3903,1.0,False
+Sun,Venus,hard (conj/sq/opp),0.0667,63,70.37,0.895,0.3938,1.0,False
+Jupiter,Venus,sextile,0.03,27,32.02,0.843,0.3943,1.0,False
+Saturn,Uranus,trine,0.0264,23,28.04,0.82,0.3948,1.0,False
+Uranus,Saturn,square,0.0355,44,37.75,1.166,0.3958,1.0,False
+Pluto,Uranus,square,0.031,29,32.91,0.881,0.4008,1.0,False
+Pluto,Mercury,sextile,0.028,26,30.07,0.865,0.4038,1.0,False
+Neptune,Jupiter,trine,0.0272,23,28.63,0.803,0.4048,1.0,False
+Uranus,Moon,hard (conj/sq/opp),0.0572,54,60.56,0.892,0.4068,1.0,True
+Mars,Mercury,conjunction,0.0171,22,18.43,1.194,0.4073,1.0,False
+Uranus,Saturn,sextile,0.0401,48,42.35,1.133,0.4113,1.0,False
+Jupiter,Pluto,hard (conj/sq/opp),0.0668,64,70.66,0.906,0.4163,1.0,False
+Uranus,Moon,sextile,0.0287,26,30.64,0.849,0.4168,1.0,False
+Pluto,Mercury,opposition,0.0122,10,12.95,0.772,0.4193,1.0,False
+Saturn,Uranus,opposition,0.0092,13,9.86,1.318,0.4193,1.0,False
+Sun,Saturn,sextile,0.0333,40,35.13,1.139,0.4238,1.0,False
+Mars,Uranus,hard (conj/sq/opp),0.0668,78,71.27,1.094,0.4298,1.0,True
+Uranus,Sun,hard (conj/sq/opp),0.076,73,81.26,0.898,0.4303,1.0,True
+Sun,Venus,sextile,0.0332,40,35.13,1.139,0.4323,1.0,False
+Jupiter,Neptune,sextile,0.0367,34,39.1,0.869,0.4338,1.0,False
+Sun,Neptune,square,0.0332,31,35.56,0.872,0.4373,1.0,False
+Sun,Jupiter,trine,0.0335,40,35.4,1.13,0.4388,1.0,False
+Jupiter,Venus,opposition,0.0168,14,17.96,0.78,0.4408,1.0,False
+Neptune,Venus,sextile,0.0332,40,35.19,1.137,0.4428,1.0,False
+Jupiter,Mars,square,0.0336,31,35.88,0.864,0.4503,1.0,False
+Pluto,Mars,conjunction,0.0088,7,9.47,0.739,0.4518,1.0,False
+Pluto,Saturn,square,0.0258,30,26.92,1.114,0.4533,1.0,False
+Saturn,Neptune,hard (conj/sq/opp),0.0699,69,75.72,0.911,0.4563,1.0,True
+Pluto,Jupiter,opposition,0.0152,13,15.99,0.813,0.4583,1.0,False
+Sun,Uranus,opposition,0.0167,21,17.62,1.192,0.4613,1.0,False
+Neptune,Neptune,sextile,0.0066,5,7.07,0.707,0.4618,1.0,False
+Uranus,Sun,opposition,0.0188,16,19.98,0.801,0.4618,1.0,False
+Saturn,Moon,trine,0.0312,29,33.35,0.87,0.4618,1.0,False
+Neptune,Pluto,sextile,0.0121,10,12.8,0.781,0.4783,1.0,False
+Sun,Neptune,sextile,0.0338,32,36.16,0.885,0.4808,1.0,False
+Jupiter,Neptune,trine,0.0282,26,30.46,0.854,0.4843,1.0,False
+Uranus,Pluto,opposition,0.0043,3,4.65,0.646,0.4843,1.0,False
+Mars,Neptune,trine,0.0337,32,36.1,0.886,0.4883,1.0,False
+Mars,Jupiter,hard (conj/sq/opp),0.067,65,70.75,0.919,0.4888,1.0,True
+Mars,Moon,conjunction,0.0173,22,18.65,1.179,0.4888,1.0,False
+Sun,Pluto,trine,0.0328,39,34.93,1.117,0.4908,1.0,False
+Jupiter,Pluto,square,0.0398,38,42.5,0.894,0.4918,1.0,False
+Neptune,Uranus,conjunction,0.0465,44,49.23,0.894,0.4918,1.0,False
+Sun,Mars,trine,0.0332,31,35.49,0.873,0.4993,1.0,False
+Sun,Moon,trine,0.0331,31,35.23,0.88,0.4998,1.0,False
+Pluto,Saturn,opposition,0.018,16,19.34,0.827,0.5027,1.0,False
+Mars,Neptune,hard (conj/sq/opp),0.0671,65,70.74,0.919,0.5042,1.0,True
+Saturn,Mercury,sextile,0.0389,36,41.25,0.873,0.5077,1.0,False
+Sun,Saturn,trine,0.0334,31,35.34,0.877,0.5092,1.0,False
+Jupiter,Neptune,conjunction,0.0152,19,16.04,1.185,0.5097,1.0,False
+Sun,Mercury,hard (conj/sq/opp),0.0665,65,70.52,0.922,0.5097,1.0,False
+Uranus,Mercury,opposition,0.0098,12,9.98,1.202,0.5177,1.0,False
+Saturn,Mercury,hard (conj/sq/opp),0.068,77,71.08,1.083,0.5187,1.0,True
+Uranus,Neptune,square,0.0218,26,22.96,1.133,0.5187,1.0,False
+Mars,Neptune,conjunction,0.0161,14,16.89,0.829,0.5277,1.0,False
+Neptune,Pluto,hard (conj/sq/opp),0.0556,54,59.23,0.912,0.5282,1.0,False
+Neptune,Mars,hard (conj/sq/opp),0.0702,69,74.35,0.928,0.5322,1.0,False
+Pluto,Venus,trine,0.0262,25,27.67,0.903,0.5322,1.0,False
+Jupiter,Venus,conjunction,0.0153,19,16.07,1.182,0.5332,1.0,False
+Uranus,Uranus,conjunction,0.0026,4,2.82,1.418,0.5337,1.0,False
+Uranus,Mercury,trine,0.0378,36,40.37,0.892,0.5347,1.0,False
+Uranus,Mercury,sextile,0.0301,28,31.91,0.877,0.5347,1.0,False
+Pluto,Moon,hard (conj/sq/opp),0.0569,65,60.47,1.075,0.5377,1.0,True
+Jupiter,Jupiter,hard (conj/sq/opp),0.0642,73,67.54,1.081,0.5402,1.0,False
+Jupiter,Mercury,hard (conj/sq/opp),0.0678,67,72.35,0.926,0.5417,1.0,False
+Pluto,Venus,square,0.0183,17,19.34,0.879,0.5437,1.0,False
+Pluto,Saturn,hard (conj/sq/opp),0.057,56,60.19,0.93,0.5492,1.0,True
+Pluto,Moon,square,0.0225,27,23.87,1.131,0.5532,1.0,False
+Mars,Saturn,square,0.0322,37,33.46,1.106,0.5567,1.0,False
+Jupiter,Pluto,trine,0.0305,29,32.5,0.892,0.5587,1.0,False
+Pluto,Moon,trine,0.0244,23,25.96,0.886,0.5662,1.0,False
+Saturn,Sun,trine,0.0312,37,33.41,1.107,0.5677,1.0,False
+Neptune,Saturn,hard (conj/sq/opp),0.078,88,82.8,1.063,0.5687,1.0,False
+Saturn,Saturn,sextile,0.0332,32,35.67,0.897,0.5697,1.0,False
+Neptune,Pluto,square,0.0551,54,58.61,0.921,0.5697,1.0,False
+Saturn,Uranus,hard (conj/sq/opp),0.071,81,75.72,1.07,0.5712,1.0,True
+Jupiter,Mercury,square,0.0373,36,39.8,0.904,0.5732,1.0,False
+Saturn,Neptune,trine,0.0419,48,44.46,1.08,0.5802,1.0,False
+Uranus,Jupiter,conjunction,0.0134,16,13.97,1.146,0.5822,1.0,False
+Neptune,Saturn,trine,0.0274,32,29.06,1.101,0.5827,1.0,False
+Uranus,Jupiter,hard (conj/sq/opp),0.0672,76,71.09,1.069,0.5832,1.0,True
+Pluto,Venus,opposition,0.0288,27,30.48,0.886,0.5842,1.0,False
+Pluto,Sun,square,0.0463,57,49.1,1.161,0.5997,1.0,False
+Sun,Neptune,trine,0.0331,32,35.19,0.909,0.6002,1.0,False
+Neptune,Jupiter,sextile,0.0261,31,27.58,1.124,0.6007,1.0,False
+Uranus,Venus,sextile,0.0376,44,40.03,1.099,0.6022,1.0,False
+Jupiter,Moon,square,0.0338,33,36.43,0.906,0.6037,1.0,False
+Saturn,Pluto,conjunction,0.0104,13,10.98,1.184,0.6107,1.0,False
+Saturn,Moon,sextile,0.0323,31,34.23,0.906,0.6127,1.0,False
+Saturn,Venus,conjunction,0.0159,15,17.12,0.876,0.6162,1.0,False
+Pluto,Venus,sextile,0.0279,27,29.71,0.909,0.6177,1.0,False
+Jupiter,Sun,opposition,0.0153,14,16.44,0.852,0.6192,1.0,False
+Mars,Saturn,hard (conj/sq/opp),0.0649,64,68.03,0.941,0.6252,1.0,True
+Saturn,Mars,opposition,0.0173,16,18.15,0.881,0.6287,1.0,False
+Neptune,Sun,sextile,0.0314,36,33.18,1.085,0.6287,1.0,False
+Uranus,Jupiter,sextile,0.0431,43,46.15,0.932,0.6317,1.0,False
+Uranus,Pluto,square,0.0467,53,49.53,1.07,0.6332,1.0,False
+Sun,Neptune,opposition,0.0161,15,17.21,0.871,0.6342,1.0,False
+Mars,Pluto,opposition,0.0171,20,17.88,1.118,0.6397,1.0,False
+Jupiter,Uranus,opposition,0.0175,21,18.58,1.13,0.6407,1.0,False
+Mars,Mars,opposition,0.0165,20,17.57,1.139,0.6417,1.0,False
+Eclipse,Mars,"conj/opp, 90 days",0.039,45,41.5,1.084,0.6432,1.0,False
+Uranus,Neptune,opposition,0.0005,0,0.52,0.0,0.6437,1.0,False
+Pluto,Uranus,hard (conj/sq/opp),0.0513,51,54.09,0.943,0.6472,1.0,True
+Pluto,Jupiter,hard (conj/sq/opp),0.0825,83,87.68,0.947,0.6477,1.0,True
+Uranus,Pluto,trine,0.0102,9,10.76,0.836,0.6477,1.0,False
+Uranus,Mars,sextile,0.0287,33,30.22,1.092,0.6527,1.0,False
+Mars,Saturn,opposition,0.016,15,17.07,0.879,0.6552,1.0,False
+Pluto,Pluto,hard (conj/sq/opp),0.0593,66,62.83,1.05,0.6582,1.0,True
+Pluto,Pluto,square,0.0593,66,62.83,1.05,0.6582,1.0,False
+Mars,Neptune,sextile,0.0321,37,34.05,1.087,0.6607,1.0,False
+Uranus,Mars,conjunction,0.0195,24,20.86,1.15,0.6657,1.0,False
+Saturn,Mars,trine,0.0303,30,32.64,0.919,0.6677,1.0,False
+Jupiter,Mars,opposition,0.0159,15,17.05,0.88,0.6737,1.0,False
+Neptune,Moon,trine,0.0331,38,35.07,1.084,0.6737,1.0,False
+Jupiter,Uranus,hard (conj/sq/opp),0.0683,76,72.39,1.05,0.6802,1.0,False
+Neptune,Saturn,conjunction,0.0242,27,25.29,1.068,0.6817,1.0,False
+Neptune,Sun,trine,0.0272,31,28.62,1.083,0.6817,1.0,False
+Mars,Jupiter,sextile,0.0325,32,34.86,0.918,0.6857,1.0,False
+Uranus,Pluto,sextile,0.0584,65,61.93,1.05,0.6882,1.0,False
+Saturn,Uranus,square,0.0359,41,38.38,1.068,0.6892,1.0,False
+Saturn,Jupiter,sextile,0.0371,41,38.29,1.071,0.6917,1.0,False
+Pluto,Moon,conjunction,0.0221,22,23.65,0.93,0.6977,1.0,False
+Uranus,Uranus,trine,0.0448,46,48.58,0.947,0.7106,1.0,False
+Uranus,Uranus,opposition,0.0236,23,25.24,0.911,0.7121,1.0,False
+Uranus,Jupiter,square,0.0418,47,44.36,1.059,0.7131,1.0,False
+Saturn,Jupiter,hard (conj/sq/opp),0.0676,69,72.24,0.955,0.7131,1.0,True
+Jupiter,Mercury,conjunction,0.0138,13,14.65,0.888,0.7146,1.0,False
+Sun,Sun,conjunction,0.0166,16,17.59,0.91,0.7211,1.0,False
+Sun,Moon,hard (conj/sq/opp),0.0667,68,71.36,0.953,0.7211,1.0,False
+Sun,Mars,conjunction,0.017,16,17.95,0.891,0.7251,1.0,False
+Sun,Moon,square,0.0332,38,35.75,1.063,0.7276,1.0,False
+Jupiter,Saturn,conjunction,0.0177,20,18.23,1.097,0.7291,1.0,False
+Neptune,Sun,square,0.0216,21,22.98,0.914,0.7291,1.0,False
+Pluto,Neptune,square,0.0696,77,73.92,1.042,0.7341,1.0,False
+Saturn,Saturn,opposition,0.0155,18,16.19,1.112,0.7346,1.0,False
+Mars,Sun,sextile,0.0339,38,35.95,1.057,0.7346,1.0,False
+Pluto,Mars,hard (conj/sq/opp),0.0609,62,64.74,0.958,0.7381,1.0,True
+Jupiter,Sun,square,0.0358,36,38.2,0.943,0.7391,1.0,False
+Mars,Mercury,square,0.0341,34,36.27,0.937,0.7396,1.0,False
+Jupiter,Neptune,square,0.0338,38,35.87,1.059,0.7426,1.0,False
+Jupiter,Saturn,trine,0.0327,37,34.64,1.068,0.7446,1.0,False
+Neptune,Mercury,trine,0.0191,19,20.53,0.925,0.7481,1.0,False
+Jupiter,Jupiter,trine,0.0348,35,37.02,0.946,0.7481,1.0,False
+Saturn,Sun,conjunction,0.0172,20,18.29,1.093,0.7511,1.0,False
+Saturn,Jupiter,opposition,0.0178,17,18.94,0.898,0.7526,1.0,False
+Neptune,Mars,square,0.0399,40,42.43,0.943,0.7571,1.0,False
+Uranus,Sun,square,0.0423,43,45.28,0.95,0.7656,1.0,False
+Uranus,Saturn,trine,0.0257,26,27.8,0.935,0.7671,1.0,False
+Uranus,Uranus,sextile,0.0258,29,27.33,1.061,0.7716,1.0,False
+Pluto,Mars,opposition,0.0074,7,7.9,0.886,0.7836,1.0,False
+Pluto,Neptune,hard (conj/sq/opp),0.0758,83,80.42,1.032,0.7926,1.0,True
+Pluto,Uranus,conjunction,0.0124,14,12.66,1.106,0.7926,1.0,False
+Neptune,Venus,conjunction,0.0187,21,19.97,1.052,0.7926,1.0,False
+Uranus,Sun,sextile,0.0304,34,32.02,1.062,0.7926,1.0,False
+Uranus,Neptune,sextile,0.0582,60,62.12,0.966,0.7931,1.0,False
+Pluto,Neptune,sextile,0.0708,80,75.54,1.059,0.7961,1.0,False
+Sun,Saturn,square,0.0333,37,35.48,1.043,0.7971,1.0,False
+Neptune,Saturn,sextile,0.0353,36,37.86,0.951,0.7976,1.0,False
+Neptune,Uranus,square,0.0204,23,21.74,1.058,0.8006,1.0,False
+Mars,Sun,square,0.0324,33,34.92,0.945,0.8021,1.0,False
+Mars,Sun,conjunction,0.016,18,16.84,1.069,0.8021,1.0,False
+Saturn,Jupiter,conjunction,0.0155,15,16.42,0.914,0.8041,1.0,False
+Neptune,Uranus,hard (conj/sq/opp),0.0689,71,73.18,0.97,0.8046,1.0,False
+Uranus,Neptune,hard (conj/sq/opp),0.0526,58,55.55,1.044,0.8081,1.0,True
+Saturn,Moon,conjunction,0.0149,17,15.78,1.078,0.8101,1.0,False
+Mars,Mercury,hard (conj/sq/opp),0.0675,74,71.93,1.029,0.8106,1.0,True
+Saturn,Neptune,square,0.0327,37,35.19,1.051,0.8141,1.0,False
+Uranus,Mars,opposition,0.0161,16,17.04,0.939,0.8146,1.0,False
+Mars,Uranus,opposition,0.0176,20,18.52,1.08,0.8211,1.0,False
+Uranus,Sun,conjunction,0.0149,14,16.0,0.875,0.8221,1.0,False
+Mars,Uranus,conjunction,0.0168,17,18.42,0.923,0.8271,1.0,False
+Pluto,Neptune,conjunction,0.0054,5,5.62,0.89,0.8286,1.0,False
+Pluto,Uranus,opposition,0.008,8,8.51,0.94,0.8341,1.0,False
+Neptune,Mercury,hard (conj/sq/opp),0.0658,68,69.94,0.972,0.8436,1.0,False
+Uranus,Venus,square,0.0285,29,30.19,0.961,0.8441,1.0,False
+Mars,Sun,hard (conj/sq/opp),0.0651,68,69.56,0.978,0.8466,1.0,True
+Pluto,Neptune,trine,0.0158,17,16.39,1.038,0.8481,1.0,False
+Uranus,Moon,trine,0.0365,37,38.54,0.96,0.8536,1.0,False
+Sun,Mars,hard (conj/sq/opp),0.067,73,71.2,1.025,0.8546,1.0,False
+Jupiter,Neptune,hard (conj/sq/opp),0.0635,66,67.67,0.975,0.8566,1.0,False
+Mars,Mercury,trine,0.0328,36,34.98,1.029,0.8576,1.0,False
+Mars,Pluto,hard (conj/sq/opp),0.0673,73,71.36,1.023,0.8576,1.0,True
+Pluto,Jupiter,sextile,0.0336,37,35.66,1.038,0.8616,1.0,False
+Sun,Sun,sextile,0.0333,34,35.4,0.96,0.8646,1.0,False
+Mars,Neptune,square,0.0333,36,34.81,1.034,0.8661,1.0,False
+Sun,Uranus,square,0.0334,37,35.64,1.038,0.8686,1.0,False
+Mars,Pluto,conjunction,0.0156,16,16.52,0.968,0.8916,1.0,False
+Neptune,Sun,hard (conj/sq/opp),0.0721,75,76.33,0.983,0.8926,1.0,False
+Sun,Sun,opposition,0.0168,19,18.04,1.053,0.9,1.0,False
+Mars,Sun,opposition,0.0166,17,17.81,0.955,0.9025,1.0,False
+Sun,Jupiter,opposition,0.0167,17,17.68,0.962,0.907,1.0,False
+Sun,Venus,conjunction,0.0167,17,17.56,0.968,0.91,1.0,False
+Sun,Venus,opposition,0.0168,17,17.59,0.967,0.912,1.0,False
+Jupiter,Uranus,conjunction,0.0154,17,16.44,1.034,0.913,1.0,False
+Jupiter,Moon,opposition,0.0191,20,19.29,1.037,0.9145,1.0,False
+Sun,Saturn,conjunction,0.0168,17,17.85,0.953,0.9145,1.0,False
+Mars,Mercury,opposition,0.0163,18,17.23,1.045,0.918,1.0,False
+Jupiter,Mars,conjunction,0.0185,19,19.73,0.963,0.918,1.0,False
+Sun,Jupiter,sextile,0.0333,36,35.28,1.02,0.919,1.0,False
+Uranus,Mars,hard (conj/sq/opp),0.073,79,77.64,1.018,0.9205,1.0,True
+Uranus,Mars,trine,0.0281,29,29.68,0.977,0.9215,1.0,False
+Mars,Saturn,trine,0.0321,35,34.15,1.025,0.923,1.0,False
+Saturn,Mercury,trine,0.0293,32,31.43,1.018,0.9235,1.0,False
+Jupiter,Uranus,sextile,0.0298,32,31.4,1.019,0.927,1.0,False
+Sun,Uranus,trine,0.0335,35,35.7,0.981,0.9295,1.0,False
+Saturn,Jupiter,trine,0.0363,38,38.64,0.983,0.9305,1.0,False
+Saturn,Mars,sextile,0.034,35,35.61,0.983,0.9315,1.0,False
+Mars,Mars,square,0.0329,36,35.39,1.017,0.9315,1.0,False
+Uranus,Mercury,square,0.0351,37,37.51,0.986,0.9325,1.0,False
+Mars,Uranus,sextile,0.0333,36,35.35,1.018,0.9325,1.0,False
+Jupiter,Jupiter,square,0.0347,36,36.74,0.98,0.934,1.0,False
+Uranus,Mars,square,0.0374,39,39.73,0.982,0.936,1.0,False
+Sun,Moon,sextile,0.0333,36,35.22,1.022,0.936,1.0,False
+Saturn,Pluto,trine,0.0366,38,38.53,0.986,0.94,1.0,False
+Pluto,Mars,square,0.0447,48,47.37,1.013,0.9415,1.0,False
+Jupiter,Uranus,square,0.0354,38,37.37,1.017,0.942,1.0,False
+Sun,Neptune,hard (conj/sq/opp),0.0663,70,70.9,0.987,0.95,1.0,False
+Sun,Saturn,hard (conj/sq/opp),0.0668,72,71.01,1.014,0.9565,1.0,False
+Neptune,Moon,hard (conj/sq/opp),0.0674,71,71.67,0.991,0.964,1.0,False
+Neptune,Mars,trine,0.0272,28,28.75,0.974,0.971,1.0,False
+Pluto,Pluto,conjunction,0.0,0,0.0,,1.0,1.0,False
+Uranus,Neptune,conjunction,0.0303,32,32.07,0.998,1.0,1.0,False
+Pluto,Neptune,opposition,0.0009,1,0.89,1.124,1.0,1.0,False
+Uranus,Saturn,conjunction,0.0171,18,18.19,0.99,1.0,1.0,False
+Sun,Mars,square,0.0336,36,35.86,1.004,1.0,1.0,False
+Uranus,Jupiter,opposition,0.012,13,12.76,1.019,1.0,1.0,False
+Sun,Mercury,sextile,0.0331,35,35.4,0.989,1.0,1.0,False
+Pluto,Pluto,trine,0.0,0,0.0,,1.0,1.0,False
+Pluto,Pluto,opposition,0.0,0,0.0,,1.0,1.0,False
+Uranus,Neptune,trine,0.0069,7,7.24,0.967,1.0,1.0,False
+Saturn,Jupiter,square,0.0343,37,36.88,1.003,1.0,1.0,False
+Neptune,Moon,conjunction,0.0125,13,13.24,0.982,1.0,1.0,False
+Neptune,Mars,conjunction,0.0194,20,20.36,0.983,1.0,1.0,False
+Saturn,Uranus,conjunction,0.0259,27,27.48,0.983,1.0,1.0,False
+Neptune,Saturn,square,0.0384,41,40.98,1.001,1.0,1.0,False
+Neptune,Uranus,trine,0.0114,12,11.85,1.012,1.0,1.0,False
+Neptune,Mercury,square,0.0251,26,26.45,0.983,1.0,1.0,False
+Neptune,Neptune,conjunction,0.0,0,0.0,,1.0,1.0,False
+Jupiter,Jupiter,opposition,0.0142,15,14.88,1.008,1.0,1.0,False
+Neptune,Neptune,trine,0.0866,92,92.04,1.0,1.0,1.0,False
+Jupiter,Mars,sextile,0.0343,36,36.13,0.996,1.0,1.0,False
+Neptune,Pluto,conjunction,0.0004,0,0.4,0.0,1.0,1.0,False
+Neptune,Pluto,opposition,0.0002,0,0.22,0.0,1.0,1.0,False
+Jupiter,Mercury,sextile,0.0342,36,35.95,1.001,1.0,1.0,False
+Jupiter,Sun,hard (conj/sq/opp),0.0671,72,71.7,1.004,1.0,1.0,False
+Mars,Pluto,square,0.0345,37,36.95,1.001,1.0,1.0,False
+Mars,Uranus,trine,0.0335,35,35.32,0.991,1.0,1.0,False
+Mars,Jupiter,opposition,0.0166,17,17.5,0.972,1.0,1.0,False
+Mars,Jupiter,conjunction,0.0171,18,17.98,1.001,1.0,1.0,False
+Mars,Moon,sextile,0.0328,35,34.95,1.001,1.0,1.0,False
+Mars,Moon,trine,0.0341,36,36.34,0.991,1.0,1.0,False
+Uranus,Venus,trine,0.028,30,29.51,1.017,1.0,1.0,False
+Neptune,Moon,square,0.0438,46,46.48,0.99,1.0,1.0,False
+Neptune,Moon,opposition,0.0112,12,11.94,1.005,1.0,1.0,False
+Sun,Pluto,sextile,0.034,36,35.74,1.007,1.0,1.0,False
+Sun,Saturn,opposition,0.0167,18,17.69,1.018,1.0,1.0,False
+Jupiter,Mercury,opposition,0.0167,18,17.9,1.006,1.0,1.0,False
