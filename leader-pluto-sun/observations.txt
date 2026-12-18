@@ -1,0 +1,79 @@
+PLUTO HARD TO THE LEADER'S NATAL SUN (HOLDOUT 1970-2014): OBSERVATIONS
+======================================================================
+Locked:  HYPOTHESIS.txt, committed and pushed on its own (ff0995b) before this
+         script existed.
+Script:  pluto_sun_test.py (run_log.txt, results_summary.csv)
+Data:    Archigos 4.1 + leader-charts/leader_birthdates.csv; MID 5.0 participant
+         entries (MIDB), 1970-01-01 to 2014-12-31.
+Null:    within-leader circular shift, 10,000 permutations, one-sided.
+Threshold: p < 0.0045 (0.05 / 11 locked primaries)
+
+The first run stopped with a pandas error while loading the leader table, before any
+conflict data was read or compared; after a one-line fix (a["flags"] instead of
+a.flags) the test ran once as locked.
+
+
+SUMMARY
+-------
+The locked hypothesis is NOT SUPPORTED. In the holdout, countries are targeted
+slightly LESS often while Pluto is in hard aspect to their leader's natal Sun (0.90x).
+The exploration lead (1.32x in 1875-1969) does not replicate. This is the 11th locked
+primary in the repository, and the 11th null.
+
+
+PRIMARY (locked: target entries, Pluto hard natal Sun, orb 3)
+-------------------------------------------------------------
+  84 target entries on active days vs 93.2 expected (0.90x, p = 0.87)
+  1,159 events across 432 leader spells  -> NOT SUPPORTED
+
+SECONDARY (locked: all participant entries)
+-------------------------------------------
+  196 vs 190.9 (1.03x, p = 0.35). No effect.
+
+ROBUSTNESS
+----------
+  R1 orb 2:                       targets 57 vs 61.8 (0.92x); all entries 1.05x (p = 0.30)
+  R2 unflagged Wikidata dates:    targets 65 vs 74.0 (0.88x); all entries 1.02x (p = 0.39)
+Same picture under every version: no excess for targets.
+
+
+EXPLORATORY (7 comparisons, no conclusions from these alone)
+------------------------------------------------------------
+  E1 initiators                   90 vs 80.9 (1.11x, p = 0.17)
+  E2 entries reaching use of force 100 vs 79.9 (1.25x, p = 0.020)
+  E3 conjunction (targets)        26 vs 25.9 (1.01x)
+  E4 square (targets)             44 vs 46.9 (0.94x)
+  E5 opposition (targets)         14 vs 20.5 (0.68x)
+  E6 Saturn hard natal Sun        74 vs 74.8 (0.99x)
+  E7 Saturn hard natal Mars       78 vs 75.5 (1.03x)
+E2 is the one nominal hit (about 0.35 expected by chance across 7). It does not
+rescue the hypothesis: in the exploration the same outcome was 1.27x with p = 0.11,
+and the outcome the lead was chosen on (targets) is 0.90x here. It is a different
+outcome from the one locked, and chasing it would repeat the pattern this project
+keeps documenting: a nominal hit in a side comparison after the main one fails.
+The Saturn group that made the lead look coherent (Saturn hard to Sun and Mars for
+targets, 1.33-1.35x in 1875-1969) is flat here (0.99x, 1.03x).
+
+
+INTERPRETATION
+--------------
+- The exploration did its job: it named one candidate, and the untouched holdout
+  shows it was chance. In 1875-1969 the cell was one of 422 x 4, its family-wise
+  p was 0.99, and the holdout result (0.90x) is what that predicts.
+- Together with the exploration as a whole (cells at p < 0.05 at chance level for all
+  four outcomes; Mars square natal Sun 0.75x for initiators), there is no sign in
+  leaders' birth charts of when their countries start, join or are dragged into
+  militarized disputes.
+
+
+CAVEATS
+-------
+- Leaders' charts without birth times: no houses, angles or Ascendant/MC transits.
+- One leader per country (Archigos); in some systems astrologers would use another
+  person's chart.
+- MID dates mark the first militarized incident, not a decision to fight.
+- Power was limited: about 93 expected events, so a true 1.3x effect would have been
+  detected only about half the time at the 0.0045 threshold. The observed 0.90x,
+  though, is not what a real 1.3x effect looks like. The permutation spread is
+  sd = 8.5 events, so a rough one-sided upper 95% bound on the ratio is
+  (84 + 1.645 x 8.5) / 93.2 = 1.05x.

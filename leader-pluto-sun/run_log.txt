@@ -1,0 +1,19 @@
+targets        country-days  1268, in a spell  1248
+all_entries    country-days  2820, in a spell  2781
+initiators     country-days  1260, in a spell  1251
+force_entries  country-days  1264, in a spell  1249
+PRIMARY   targets       Pluto hard natal Sun, orb 3        84 vs   93.20 (0.901x) p = 0.87391  [1159 events, 432 spells]
+SECONDARY all_entries   Pluto hard natal Sun, orb 3       196 vs  190.88 (1.027x) p = 0.35316  [2597 events, 587 spells]
+R1        targets       orb 2                              57 vs   61.82 (0.922x) p = 0.76812  [1159 events, 432 spells]
+R2        targets       unflagged Wikidata dates only      65 vs   73.95 (0.879x) p = 0.89431  [881 events, 341 spells]
+R1        all_entries   orb 2                             132 vs  126.12 (1.047x) p = 0.30107  [2597 events, 587 spells]
+R2        all_entries   unflagged Wikidata dates only     153 vs  149.76 (1.022x) p = 0.39126  [1906 events, 469 spells]
+E1        initiators    Pluto hard natal Sun               90 vs   80.89 (1.113x) p = 0.16648  [1169 events, 354 spells]
+E2        force_entries Pluto hard natal Sun              100 vs   79.85 (1.252x) p = 0.02040  [1150 events, 373 spells]
+E3        targets       Pluto conjunct natal Sun           26 vs   25.88 (1.005x) p = 0.52285  [1159 events, 432 spells]
+E4        targets       Pluto square natal Sun             44 vs   46.90 (0.938x) p = 0.71253  [1159 events, 432 spells]
+E5        targets       Pluto opposite natal Sun           14 vs   20.46 (0.684x) p = 0.96480  [1159 events, 432 spells]
+E6        targets       Saturn hard natal Sun              74 vs   74.79 (0.989x) p = 0.56134  [1159 events, 432 spells]
+E7        targets       Saturn hard natal Mars             78 vs   75.49 (1.033x) p = 0.39556  [1159 events, 432 spells]
+
+PRIMARY verdict (ratio > 1 and p < 0.0045): NOT SUPPORTED

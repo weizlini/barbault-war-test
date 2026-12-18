@@ -1,0 +1,14 @@
+test,outcome,definition,events,spells,observed,expected,ratio,p_one_sided
+PRIMARY,targets,"Pluto hard natal Sun, orb 3",1159,432,84,93.2,0.901,0.87391
+SECONDARY,all_entries,"Pluto hard natal Sun, orb 3",2597,587,196,190.88,1.027,0.35316
+R1,targets,orb 2,1159,432,57,61.82,0.922,0.76812
+R2,targets,unflagged Wikidata dates only,881,341,65,73.95,0.879,0.89431
+R1,all_entries,orb 2,2597,587,132,126.12,1.047,0.30107
+R2,all_entries,unflagged Wikidata dates only,1906,469,153,149.76,1.022,0.39126
+E1,initiators,Pluto hard natal Sun,1169,354,90,80.89,1.113,0.16648
+E2,force_entries,Pluto hard natal Sun,1150,373,100,79.85,1.252,0.0204
+E3,targets,Pluto conjunct natal Sun,1159,432,26,25.88,1.005,0.52285
+E4,targets,Pluto square natal Sun,1159,432,44,46.9,0.938,0.71253
+E5,targets,Pluto opposite natal Sun,1159,432,14,20.46,0.684,0.9648
+E6,targets,Saturn hard natal Sun,1159,432,74,74.79,0.989,0.56134
+E7,targets,Saturn hard natal Mars,1159,432,78,75.49,1.033,0.39556
