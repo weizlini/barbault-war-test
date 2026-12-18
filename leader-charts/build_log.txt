@@ -1,0 +1,14 @@
+2802 leaders; 1167 with DBpedia links
+step 1 matched 1078
+  616 offices, 13426 office holders
+match_method
+office_holder              1138
+wikipedia_link             1031
+unmatched                   628
+office_holder_ambiguous       3
+manual_override               2
+final_source
+wikidata    2040
+NaN          422
+archigos     340
+wrote /Users/willeizlini/code/barbault-war-test/leader-charts/leader_birthdates.csv
