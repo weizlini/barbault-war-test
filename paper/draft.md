@@ -1,8 +1,8 @@
-# Ten Pre-registered Tests of Mundane-Astrology War Signatures Against Historical Conflict Data, 1400–2025
+# Eleven Pre-registered Tests of Mundane-Astrology War Signatures Against Historical Conflict Data, 1400–2025
 
 **[Author name]**
 
-*Draft, 16 December 2026. Not for circulation. Items marked TODO are unfinished.*
+*Draft, 17 December 2026. Not for circulation. Items marked TODO are unfinished.*
 
 ---
 
@@ -11,8 +11,8 @@
 Mundane astrology is the branch of astrology that forecasts collective events. It
 has claimed for two thousand years that particular planetary configurations mark
 the outbreak, location and ending of wars. These claims are rarely tested against
-systematic data. We tested ten of them, each specified in advance in a hypothesis
-file committed to a public git repository. For the last five, git history shows the
+systematic data. We tested eleven of them, each specified in advance in a hypothesis
+file committed to a public git repository. For the last six, git history shows the
 file was published before any analysis code existed.
 
 The claims span the modern Western, medieval Arabic–Latin and national-chart
@@ -26,6 +26,8 @@ traditions:
 - Mars on the angles of the Aries ingress chart, mapped as astrocartography lines
 - national-chart synastry, with the enemy's Ascendant in the 7th or 12th house
 - transits to 149 national founding charts in an out-of-sample forecasting panel
+- transits to the birth charts of national leaders, first explored on 1875–1969 and
+  then tested on held-back data from 1970–2014
 
 Outcomes come from six public datasets:
 
@@ -38,12 +40,14 @@ Outcomes come from six public datasets:
 
 Null distributions preserve the structure of each outcome: its autocorrelation,
 seasonality, geographic clustering, or a country's own conflict history and
-neighbourhood. **None of the ten primary hypotheses was supported. None reached
+neighbourhood. **None of the eleven primary hypotheses was supported. None reached
 even an uncorrected p < 0.05; the smallest primary p was 0.19.**
 
 Several exploratory findings looked impressive at first, with nominal p down to
 0.0007. Each one failed on independent data, was confined to the period its theory
-was built from, or reversed direction. One exploratory lead has not yet been
+was built from, or reversed direction. An open scan of 422 transit combinations in
+leaders' birth charts named one candidate; the held-back years showed it was chance
+(0.90×). One exploratory lead has not yet been
 replicated: the Mars–Pluto conjunction and daily conflict-event counts. We argue
 that the pattern of early hits dissolving under replication is the main finding.
 It is a concrete demonstration of how persuasive astrological case evidence arises
@@ -86,24 +90,29 @@ resolution, and recent decades at the level of individual geolocated events. The
 datasets make it possible to test mundane claims directly, with nulls that respect
 the structure of conflict data.
 
-This paper reports ten such tests. Each primary hypothesis, outcome, statistic,
+This paper reports eleven such tests. Each primary hypothesis, outcome, statistic,
 null model and pass threshold was written into a hypothesis file before the test
-was run. For the last five tests, the file was committed and pushed to a public
+was run. For the last six tests, the file was committed and pushed to a public
 repository before any analysis code existed.
 
 ### 1.1 Contributions
 
-1. **Ten pre-registered tests** of the main war signatures of three astrological
+1. **Eleven pre-registered tests** of the main war signatures of three astrological
    traditions, on six independent datasets spanning 900–2025.
 2. **Structure-preserving nulls** for conflict data:
    - circular shifts for autocorrelated series
    - per-year longitude rotations for geographically clustered events
    - within-host label shuffles for dyadic data
    - chart swaps to isolate natal specificity
+   - within-leader circular shifts for leaders' own charts
 3. **A database of 149 national founding charts** for 122 countries. Each is timed
    from documented legal founding moments using history sources only, under a
    selection rule fixed before any chart was compared with conflict data.
-4. **A record of how apparent discoveries fail.** We report every nominally
+4. **Day-level birth dates for 2,380 of 2,802 national leaders** (Archigos 4.1,
+   1840–2015), cleaned against Wikidata, with every disagreement flagged.
+5. **An exploration–holdout design.** For leaders' charts we first scanned openly,
+   on 1875–1969 only, and locked the one lead before opening 1970–2014.
+6. **A record of how apparent discoveries fail.** We report every nominally
    significant exploratory result and what happened when it was tested again.
 
 ---
@@ -113,10 +122,10 @@ repository before any analysis code existed.
 We selected the claims from a literature review of four traditions (modern Western,
 medieval Arabic–Latin, Indian and Chinese). Candidates were ranked by how prominent
 they are in the literature and how testable they are against dated conflict data
-(see `reports/Mundane astrology war signatures.md`). Table 1 lists the ten locked
+(see `reports/Mundane astrology war signatures.md`). Table 1 lists the eleven locked
 primary hypotheses in the order they were run.
 
-**Table 1. The ten primary hypotheses.**
+**Table 1. The eleven primary hypotheses.**
 
 | # | Claim | Tradition / source | Outcome data |
 |---|---|---|---|
@@ -130,11 +139,17 @@ primary hypotheses in the order they were run.
 | 8 | A country's enemy has its Ascendant in the country's 7th or 12th house | Lilly (1647); mundane synastry | MID dyads × 149 national charts |
 | 9 | Transits of Mars, Saturn and Pluto to a nation's own chart mark the months it enters disputes | Standard mundane practice | MID country-month panel, 1816–2014 |
 | 10 | In years with Mars retrograde at the Aries ingress, wars do not end until Mars goes direct | Bonatti, *Liber Astronomiae* Tr. 8 | MID force-level dispute endings |
+| 11 | A country is targeted when transiting Pluto is in hard aspect (±3°) to its leader's natal Sun (the one lead from an exploration of 1875–1969) | Mundane practice on rulers' charts | MID target entries, 1970–2014 |
 
 Tests 1 and 2 were the project's starting point. In the literature review, Mars–Pluto
 turned out to be the weakest-sourced of the candidates: no primary or well-documented
 secondary source treats it as a war signature. We report it because it was tested
 first, and because it produced the project's first apparent discovery (§6).
+
+Test 11 is different in kind. Astrologers who forecast war from a leader's chart do
+not agree on one signature, and the commentary we found names a different transit
+for each war, after the fact. Rather than pick one, we scanned every combination on
+older data and locked whatever stood out (§4.5).
 
 ---
 
@@ -145,13 +160,14 @@ first, and because it produced the project's first apparent discovery (§6).
 | Dataset | Version | Coverage | Unit | Used in |
 |---|---|---|---|---|
 | COW Inter-State War Data (Sarkees & Wayman 2010) | 4.0 | 1816–2007 | 95 wars, day-level start and end dates | exploratory; 4 |
-| COW Militarized Interstate Disputes (Palmer et al. 2022) | 5.0 | 1816–2014 | 2,436 disputes; 5,883 participations | 2, 8, 9, 10 |
+| COW Militarized Interstate Disputes (Palmer et al. 2022) | 5.0 | 1816–2014 | 2,436 disputes; 5,883 participations | 2, 8, 9, 10, 11 |
 | UCDP Georeferenced Event Dataset (Sundberg & Melander 2013) | 26.1 | 1989–2025 | 417,968 events with coordinates | 1, 7 |
 | UCDP Conflict Termination (Kreutz 2010) | 4-2024 | 1946–2023 | conflict episodes with end dates | 5; secondary for 10 |
 | Geopolitical Risk index (Caldara & Iacoviello 2022) | 2026 release | 1900–2026 monthly; 1985–2026 daily | newspaper-based index | exploratory |
 | Brecke Conflict Catalog (Brecke 1999) | 18-variable release | 1400–2000 (Europe from 900) | 3,708 conflicts | 3, 6 |
 | COW Direct Contiguity (Stinnett et al. 2002) | 3.2 | 1816–2016 | dyad-years | 8, 9 |
 | COW State System, major powers | 2016 | 1816–2016 | major-power periods | 8, 9 |
+| Archigos political leaders (Goemans et al. 2009) | 4.1 | 1840–2015 | 3,409 spells in office, 2,802 leaders | 11 |
 
 **Ephemeris.** All planetary positions come from the Swiss Ephemeris (Astrodienst),
 using its built-in Moshier ephemeris. Positions are geocentric and tropical,
@@ -183,6 +199,22 @@ openings rather than votes, or uncertain historical time zones are flagged. They
 are dropped in a pre-specified robustness check. Appendix A summarises the
 database.
 
+**Leaders' birth dates.** Archigos gives a full birth date for only 1,702 of its
+2,802 leaders. The gaps include every US president from Grant to George W. Bush.
+Spot checks also found errors, among them Hitler's birth recorded a month late. We
+matched each leader to Wikidata in two ways:
+- through the Wikipedia link Archigos supplies, where there is one;
+- otherwise, against everyone Wikidata lists as holding a country's head-of-state or
+  head-of-government office, requiring the same birth year, a shared surname and the
+  same country.
+
+Two matches were corrected by hand, with written reasons. Only day-precision
+Wikidata dates are used. The final table has day-level dates for 2,380 leaders and
+86% of leader spells, against 62% from Archigos alone. Where both sources give a
+date they agree exactly for 87–93% of leaders. The disagreements are mostly
+Archigos errors, all flagged (Appendix C). Birth times are almost never documented,
+so leaders' charts are computed for 12:00 UT and have no houses or angles.
+
 ---
 
 ## 4. Methods
@@ -202,7 +234,7 @@ Changes of plan after a test has run are recorded only in the test's
 that names and keeps the old one. This happened once: test 9 widened its house
 features from the 7th house alone to all twelve houses.
 
-The repository history is the audit trail. For tests 6–10, the hypothesis file was
+The repository history is the audit trail. For tests 6–11, the hypothesis file was
 committed and pushed in a commit that comes before the commit adding any analysis
 script. For tests 1–5, the hypothesis files were written before the first run but
 committed together with their results, so their order is asserted but not provable
@@ -222,12 +254,13 @@ files where relevant, for example test 10's overlap with test 4's samples.
 | 8 | 78bd1ab | 4dc66b3 | Yes |
 | 9 | f966639 (v1); 43863b7 (v2) | f1ed90f | Yes |
 | 10 | 8864e9f | 13f3b20 | Yes |
+| 11 | ff0995b (exploration plan: 377630a) | cbd5ce9 (exploration script: 619b041) | Yes |
 
 ### 4.2 Multiple testing
 
-The ten primary tests are treated as one family. From test 6 onward, each new
+The eleven primary tests are treated as one family. From test 6 onward, each new
 hypothesis set its threshold by Bonferroni over all primaries locked so far
-(0.05/6, 0.05/7, …, 0.05/10 = 0.005). Since no primary p-value falls below 0.1,
+(0.05/6, 0.05/7, …, 0.05/11 = 0.0045). Since no primary p-value falls below 0.1,
 Bonferroni and Holm give the same verdicts, and no correction changes any conclusion.
 Each hypothesis file also states how many exploratory comparisons it plans, so the
 reader can see how many nominal hits chance alone would produce.
@@ -266,6 +299,12 @@ that preserves the relevant structure:
 - **Window reassignment (test 10).** The 28 observed window lengths are placed at the
   Aries ingresses of randomly drawn other years. This keeps the season and the
   window lengths.
+- **Within-leader circular shift (test 11 and its exploration).** Each leader's event
+  days are shifted together by a random offset, between 30 days and their tenure
+  minus 30 days, and wrapped within that leader's own days in office. This keeps
+  each leader's number of events and their clustering. The comparison is with the
+  same leader's other days, which controls for belligerent leaders and turbulent
+  eras.
 
 ### 4.4 Test 9: the forecasting panel
 
@@ -293,6 +332,36 @@ Test 9 is the most direct test of how mundane astrologers actually forecast.
 - **Statistic:** the reduction in test-set mean log loss from adding the transits,
   D_own, compared with 1,000 chart-swap permutations.
 
+### 4.5 Leaders' charts: exploration, then a locked holdout test
+
+Before any leader's chart was compared with conflict data, a plan was committed that
+split the MID record in two:
+- **Exploration:** 1875–1969.
+- **Holdout:** 1970–2014. Nothing about leaders' charts in this period was counted,
+  plotted or summarised until a hypothesis had been locked.
+
+**The exploration** looked at four kinds of entry into a dispute, by the country
+whose leader's chart is read:
+- initiators (originators on side A)
+- all entries
+- targets (originators on side B)
+- entries reaching use of force
+
+For each, it scanned 422 cells:
+- 7 transiting bodies (Sun, Mars, Jupiter, Saturn, Uranus, Neptune, Pluto)
+- against 10 natal points (the Sun to Pluto, including the Moon)
+- for 5 aspects plus their hard-aspect union, with a 3° orb
+- plus eclipses falling on the natal Sun or Mars
+
+The null was the within-leader circular shift, with 2,000 permutations and
+family-wise p-values from the minimum p in each permutation. It also compared
+leaders born with "warlike" natal aspects against other leaders of the same country.
+
+**The holdout test.** The plan named in advance what would count as a lead: a hard
+aspect from a malefic planet, in the direction the tradition predicts, that stood
+out or led a coherent group. The one candidate was locked as test 11 and run once
+on 1970–2014, with 10,000 permutations and a one-sided p-value.
+
 ---
 
 ## 5. Results
@@ -311,9 +380,10 @@ Test 9 is the most direct test of how mundane astrologers actually forecast.
 | 8 | Enemy Ascendant in 7th/12th house | 166 hits | 168.5 | 0.99× | 0.77 |
 | 9 | Own-chart transits improve forecasts | D_own = −6.2×10⁻⁴ | −8.8×10⁻⁴ | worse than baseline | 0.20 |
 | 10 | No endings in Bonatti's ingress windows | 15 endings | 14.3 | 1.05× | 0.91 |
+| 11 | Pluto hard to leader's natal Sun → country targeted (1970–2014) | 84 target entries | 93.2 | 0.90× | 0.87 |
 
 TODO: Figure 1, a forest plot of observed/expected ratios with 95% intervals for all
-ten primaries.
+eleven primaries.
 
 ### 5.1 Planetary aspects and conflict onset (tests 1, 2, 6)
 
@@ -437,6 +507,49 @@ Test 5 was a replication of an exploratory lead, discussed in §6.
   the 10th, Saturn in the 5th and Pluto in the 9th. The tradition's war houses (4th,
   7th, 12th) were not among them.
 
+### 5.6 Leaders' charts (exploration and test 11)
+
+**The exploration, 1875–1969.** The sample was 886 initiator entries across 323
+leader spells, and 1,963 entries of all kinds across 529 spells.
+
+- **Overall:** the scan looks like noise. The number of cells with p < 0.05 was 17,
+  29, 28 and 19 for the four outcomes, against 21 expected by chance. Hard aspects of
+  Mars, Saturn, Uranus and Pluto were above 1.0× in exactly half their cells.
+- **Mars square the natal Sun**, the transit people most often expect: leaders did
+  not start disputes under it. Initiators gave 22 against 29.2 expected (0.75×,
+  p = 0.19), slightly the wrong way.
+- **"Warlike" birth charts:** leaders born with Sun–Mars, Mars–Saturn or Mars–Pluto
+  in hard aspect started or joined no more disputes per year than other leaders of
+  the same country. Rate ratios were 0.74–1.18, every p > 0.22.
+- **The most extreme cell was an era effect.** Neptune trine the natal Pluto, for
+  targets, gave 78 against 54.0 (1.44×, p = 0.0005, family-wise p = 0.0005). Natal
+  Pluto is nearly the same for everyone born in one decade, and Neptune moves about
+  2° a year, so this cell simply marks leaders born around 1880–1890 who held office
+  during the Second World War: Hitler, Mussolini, Stalin and the leaders of states
+  overrun in 1939–1940. With WWII dates removed it falls to 1.19× (p = 0.23).
+- **The one candidate** was Pluto in hard aspect to the natal Sun, for targets:
+  74 against 56.1 (1.32×, p = 0.017), and 1.38× (p = 0.004) without WWII in a
+  post-hoc check. It is a classic transit for a ruler challenged by force. The
+  excess was spread over 38 leaders, and it led a coherent group: Saturn and Pluto
+  hard to the natal Sun and Mars were all 1.11–1.35× for targets. But its
+  family-wise p was 0.99.
+
+**Test 11, 1970–2014.**
+
+- **Result:** 84 target entries fell on days with Pluto in hard aspect to the
+  leader's natal Sun, against 93.2 expected (0.90×, p = 0.87). The sample was 1,159
+  events across 432 leader spells.
+- **Secondary:** all entries gave 1.03× (p = 0.35).
+- **Robustness:** a 2° orb gave 0.92×, and using only unflagged Wikidata birth
+  dates gave 0.88×.
+- **The supporting group vanished:** Saturn hard to the natal Sun and Mars gave
+  0.99× and 1.03×.
+- **What is ruled out:** a rough one-sided upper 95% bound on the ratio is 1.05×,
+  which excludes the 1.3× the exploration suggested.
+- **One nominal hit:** entries reaching use of force gave 1.25× (p = 0.020). It was
+  one of seven exploratory comparisons, on a different outcome from the one locked,
+  and it was not significant in the exploration (p = 0.11).
+
 ---
 
 ## 6. Apparent discoveries and what happened to them
@@ -455,9 +568,11 @@ or with a larger or differently defined sample.
 | COW war endings in the 30 days after Mars stations direct: 9 vs 3.6 (14 vs 5.4 at 45 days) | 0.010 (0.0009) | Locked replication on UCDP termination | 6 vs 8.2, the wrong way. Partly driven by short wars starting and ending near the same station |
 | Saturn–Pluto and COW war starts: 28 vs 21.0 | 0.04 | Brecke 1400–1899 (locked); MID | r = −0.02; 0.98×. The COW list includes WWI and WWII, the wars the claim was built on |
 | Mars in an enemy's 7th or 12th house | 0.048 | — | The opposite direction to the claim |
+| Neptune trine leaders' natal Pluto, targets, 1875–1969: 78 vs 54.0 | 0.0005 (family-wise 0.0005) | WWII dates removed | 1.19×, p = 0.23. An era marker: a generational natal point and a slow planet pick out leaders in office in WWII |
+| Pluto hard to leaders' natal Sun, targets, 1875–1969: 74 vs 56.1 | 0.017 | Locked test on held-back 1970–2014 (test 11) | 84 vs 93.2 (0.90×), p = 0.87 |
 | Mars–Pluto conjunction (±5°) and GED event-count explosions: 33 vs 17.0 | 0.006 | **Not yet replicated** | Event counts only (not deaths); one of about 50 comparisons; same direction in both halves of 1989–2025 |
 
-Three regularities stand out:
+Four regularities stand out:
 
 1. **Small, famous samples.** Apparent effects concentrated in small lists of
    famous events, such as the 95 COW wars and the two World Wars. They vanished in
@@ -469,6 +584,10 @@ Three regularities stand out:
    been chosen differently: the window length (the after-direct effect fails at 15
    days), the dating convention (COW start date versus first militarized incident)
    or the outcome measure (event counts but not deaths).
+4. **Many looks.** An open scan of 422 cells for each of four outcomes produced the
+   project's smallest p-value. The best-looking cells were either eras in disguise
+   or failed on held-back years. About 5% of cells clear p < 0.05 by chance, and a
+   scan this size always offers some cells an astrologer could read meaning into.
 
 These are the conditions under which astrological case evidence is normally
 produced. The results suggest that case evidence for these claims is what one would
@@ -480,31 +599,37 @@ expect from coincidence plus selection.
 
 ### 7.1 What the results do and do not show
 
-Across ten pre-registered hypotheses, the operationalisations tested here show no
+Across eleven pre-registered hypotheses, the operationalisations tested here show no
 association with the starting, intensity, location, ending or pairing of wars:
 outer-planet aspects, a composite cycle index, retrograde rules, ingress-chart
-angularity, national synastry and national transits. The finding is narrower
+angularity, national synastry, national transits and transits to leaders' birth
+charts. The finding is narrower
 than "astrology does not work":
 
 - **The tests are proxies.** Every test is a computational version of a
   traditional claim. The daily retrograde rule simplifies Bonatti, and test 10
   restores his ingress condition. The astrocartography test uses one global ingress
   chart rather than charts cast for each capital. The national-chart tests depend
-  on one defensible but contestable choice of chart for each nation. A negative
+  on one defensible but contestable choice of chart for each nation. The leader
+  tests have no birth times, so no houses, angles or Ascendant transits, and use one
+  leader per country even where astrologers might read another. A negative
   result for a proxy does not refute every reading of a tradition. Still, the
   proxies were chosen to be the most direct and most favourable versions we could
   specify in advance. Test 9 in particular gave transits every chance: 51 features
   and every house.
 - **Power differs between tests.** Some tests have high power against modest
   effects: test 2, with 2,073 disputes, and test 9, with 97,096 country-months.
-  Others have low power: test 7 has 36 effective years, and test 10 about 14
-  expected endings. TODO: report for each primary the largest effect the data
+  Others have low power: test 7 has 36 effective years, test 10 about 14 expected
+  endings, and test 11 about 93 expected entries (though its upper bound, 1.05×,
+  still excludes the effect the exploration suggested). TODO: report for each primary the largest effect the data
   exclude (equivalence bounds, or 95% intervals on the ratio). That would state
   what is ruled out, not only what is not detected.
 - **The tests are not independent.** Several reuse the same conflict histories
-  (MID appears in tests 2, 8, 9 and 10), and some planetary configurations are
-  correlated. Ten null results are therefore less than ten independent pieces of
-  evidence.
+  (MID appears in tests 2, 8, 9, 10 and 11), and some planetary configurations are
+  correlated. Eleven null results are therefore less than eleven independent pieces
+  of evidence. MID dispute starts had also been used before the leader exploration;
+  what was held back for test 11 was any comparison of leaders' charts with
+  post-1969 conflict.
 
 ### 7.2 Mechanism
 
@@ -531,13 +656,20 @@ question of mechanism does not arise.
   conflicting sources or approximate times are flagged and dropped in robustness
   checks. Neither the explicit-time-only nor the unflagged versions changed any
   result.
+- **Leaders' birth dates** in Archigos contain errors as well as gaps. Examples are a
+  month's error for Hitler, day and month swapped (Lloyd George, Habyarimana),
+  unconverted lunar-calendar dates for Japanese prime ministers, and wrong years
+  (King Salman). Wikidata was preferred where it gives a day-precision date for the
+  matched person, and every disagreement is flagged. Restricting test 11 to
+  unflagged Wikidata dates did not change the result.
 
 ### 7.4 AI-assisted research
 
 This project was carried out with an AI coding assistant. It located and downloaded
 the datasets, wrote the analysis code, ran research agents to compile the
-national-chart database, and drafted the observation reports. That made it possible
-to run ten tests, with replications, in days rather than months.
+national-chart database, matched leaders to Wikidata, and drafted the observation
+reports. That made it possible to run eleven tests, an open exploration and several
+replications in days rather than months.
 
 That speed is a hazard as well as an advantage. The faster tests can be run, the
 more of them get run, and the more likely a nominal hit becomes. Locking each
@@ -547,7 +679,8 @@ as a general template for exploratory empirical work.
 
 A human should still check the AI's work. The national-chart times were compiled
 from web sources by automated research agents, and a manual audit of a sample of
-rows is warranted before the database is reused (TODO).
+rows is warranted before the database is reused (TODO). The same holds for the
+leader birth-date matches made by name.
 
 ### 7.5 Remaining questions
 
@@ -556,6 +689,9 @@ rows is warranted before the database is reused (TODO).
   tested on ACLED, which codes events independently of UCDP.
 - **Untested traditional signatures.** These include Mars–Saturn conjunctions,
   eclipse visibility zones and Ptolemaic chorography.
+- **Leaders' charts with birth times.** For the minority of leaders with a documented
+  birth time, transits to the angles and houses could be tested. That sample would
+  be small and skewed toward recent leaders of large states.
 - **Conditional effects.** A fuller test would ask whether astrological variables
   add predictive information to a serious social-science conflict-forecasting model
   (for example, one including regime type, economic shocks and drought), judged on
@@ -565,18 +701,21 @@ rows is warranted before the database is reused (TODO).
 
 ## 8. Conclusion
 
-We tested ten mundane-astrology claims about war from three traditions. We used six
-conflict datasets spanning eleven centuries, each hypothesis was locked before
-analysis, and every null preserved the structure of the data. None was supported.
+We tested eleven mundane-astrology claims about war from three traditions, including
+the charts of nations and of their leaders. We used six conflict datasets spanning
+eleven centuries, each hypothesis was locked before analysis, and every null
+preserved the structure of the data. None was supported.
 The apparent successes that motivate such claims arose in small, famous or
 in-sample sets of wars. They disappeared in larger, independent or out-of-sample
-data.
+data. When we let the data choose the signature, with an open scan of leaders'
+charts, the one candidate it chose failed on the years we had held back.
 
 ---
 
 ## Data and code availability
 
-All code, hypothesis files, outputs and the national-chart database are at
+All code, hypothesis files, outputs, the national-chart database and the leader
+birth-date table are at
 github.com/weizlini/barbault-war-test (TODO: archive a tagged release on Zenodo
 with a DOI). The conflict datasets are public and are cited below.
 
@@ -596,6 +735,7 @@ TODO: verify every reference against the original before submission.
 - Campion, N. (2004). *The Book of World Horoscopes* (rev. ed.). Bristol: Cinnabar Books.
 - Baigent, M., Campion, N., & Harvey, C. (1984). *Mundane Astrology*. Wellingborough: Aquarian Press.
 - Carlson, S. (1985). A double-blind test of astrology. *Nature*, 318, 419–425.
+- Goemans, H. E., Gleditsch, K. S., & Chiozza, G. (2009). Introducing Archigos: A dataset of political leaders. *Journal of Peace Research*, 46(2), 269–283.
 - Dean, G., & Kelly, I. W. (2003). Is astrology relevant to consciousness and psi? *Journal of Consciousness Studies*, 10(6–7), 175–198.
 - Kreutz, J. (2010). How and when armed conflicts end: Introducing the UCDP Conflict Termination dataset. *Journal of Peace Research*, 47(2), 243–250.
 - Lewis, J. (1978). *Astro\*Carto\*Graphy*. (TODO: full citation.)
@@ -606,6 +746,7 @@ TODO: verify every reference against the original before submission.
 - Stinnett, D. M., Tir, J., Schafer, P., Diehl, P. F., & Gochman, C. (2002). The Correlates of War Project direct contiguity data, version 3. *Conflict Management and Peace Science*, 19(2), 58–66.
 - Sundberg, R., & Melander, E. (2013). Introducing the UCDP Georeferenced Event Dataset. *Journal of Peace Research*, 50(4), 523–532.
 - Tarnas, R. (2006). *Cosmos and Psyche: Intimations of a New World View*. New York: Viking.
+- Vrandečić, D., & Krötzsch, M. (2014). Wikidata: A free collaborative knowledgebase. *Communications of the ACM*, 57(10), 78–85.
 - Astrodienst. *Swiss Ephemeris* (pyswisseph binding). https://www.astro.com/swisseph/
 
 ---
@@ -632,3 +773,24 @@ TODO: verify every reference against the original before submission.
 
 TODO: Appendix B, the exploratory comparisons for each test, from each
 `results_summary.csv`.
+
+## Appendix C. Leader birth dates
+
+- **Coverage:** day-level birth dates for 2,380 of 2,802 Archigos leaders: 2,040 from
+  Wikidata, and 340 from Archigos where Wikidata had no exact date. That is 86% of
+  leader spells, 78–88% in every period since 1840.
+- **How leaders were matched:**
+  - 1,031 through Archigos's Wikipedia links
+  - 1,141 against Wikidata head-of-state and head-of-government office holders
+  - 2 by hand: Haile Selassie, first matched to his cousin, and Stalin, whose
+    church-record birth year (1878) differs from the official 1879
+  - 628 unmatched
+- **Checks:**
+  - Where both sources give a date, they agree exactly for 93% of link matches and
+    87% of office-holder matches.
+  - A random sample of 25 office-holder matches with no Archigos date to compare
+    against all looked correct.
+  - Atatürk has no date, because his exact birthday is unknown.
+- **Flags:** 134 Archigos/Wikidata disagreements, 96 leaders with several Wikidata
+  dates, and 79 office-holder matches made without a country check.
+- **Files:** `leader-charts/`, with the build script, overrides and final table.
