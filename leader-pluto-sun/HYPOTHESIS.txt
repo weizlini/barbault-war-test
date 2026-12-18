@@ -1,0 +1,72 @@
+LOCKED HYPOTHESIS: PLUTO HARD TO THE LEADER'S NATAL SUN -> COUNTRY TARGETED
+==========================================================================
+Written and committed on its own, before any script for this test exists and before
+any leader chart is compared with conflict data after 1969.
+
+Origin of the hypothesis
+------------------------
+Found in the leader-chart exploration (leader-chart-transits/, 1875-1969 only,
+plan locked in 377630a). It was the one candidate that exploration named:
+  targets      74 vs 56.1 expected (1.32x, p = 0.017); 1.38x (p = 0.004) without
+               WWII dates (post-hoc check)
+  all entries  171 vs 135.0 (1.27x, p = 0.023)
+It was one of 422 cells x 4 outcomes (family-wise p = 0.99), so it is a weak lead.
+Traditional reading: a hard transit of Pluto to the ruler's Sun marks a crisis of
+power, the ruler challenged by force.
+
+Disclosure: MID 1816-2014 dispute STARTS were used in earlier tests of this
+repository (tests 2, 8, 9, 10), so the holdout's conflict data are not unseen in
+general. What has never been done is to compare any leader's chart with conflict after
+1969. The exploration did not count or summarise anything after 1969.
+
+
+DEFINITIONS
+-----------
+Period:    1970-01-01 to 2014-12-31 (end of MID 5.0). Nothing before 1970 is used.
+Leaders:   Archigos 4.1 spells, birth dates = final_borndate in
+           leader-charts/leader_birthdates.csv (commit b38ec9a). Spells clipped to the
+           period; spells without a birth date or with < 60 days in the period are
+           left out.
+Natal Sun: Sun longitude at 12:00 UT on the birth date (tropical, Swiss Ephemeris,
+           Moshier). The Sun moves about 1 degree a day, so the missing birth time
+           costs at most about 0.5 degrees.
+Transit:   transiting Pluto at 12:00 UT each day.
+Active:    Pluto within 3 degrees of conjunction, square (90) or opposition (180) to
+           the natal Sun.
+Base rate (from tenures and ephemeris only, computed before locking):
+           1,274 spells, 2,473,748 leader-days; active on 6.94% of them (orb 2: 4.72%);
+           295 spells have at least one active day.
+Events:    MID 5.0 participant entries (MIDB), start day known, one per country-day.
+           The leader is the spell in office in that country on that day (on handover
+           days, the later-starting spell).
+
+
+PRIMARY TEST
+------------
+Outcome:   TARGET entries: originators on side B (orig = 1, sidea = 0).
+Statistic: number of target events falling on active days, summed over leaders.
+Null:      within-leader circular shift. Each leader's event days are shifted together
+           by a random offset (30 to T-30 days, T = days in office in the period) and
+           wrapped within that leader's own tenure. 10,000 permutations, seed 20261218.
+           Expected = mean of the permutation distribution.
+p-value:   one-sided, (number of permutations with count >= observed + 1) / 10,001.
+PASS rule: observed/expected > 1 AND p < 0.05/11 = 0.0045 (Bonferroni over the 11
+           locked primaries of this repository). Otherwise NOT SUPPORTED.
+
+SECONDARY
+---------
+All participant entries (any side, originator or joiner), same null and threshold.
+
+ROBUSTNESS (reported, not used for the verdict)
+-----------------------------------------------
+R1. Orb 2 degrees.
+R2. Drop leaders whose birth date is flagged in leader_birthdates.csv (any flag) or
+    comes from Archigos rather than Wikidata.
+
+EXPLORATORY (no conclusions from these alone; 7 comparisons)
+------------------------------------------------------------
+E1. Initiators (side A originators).
+E2. Entries reaching use of force (hostlev >= 4).
+E3-E5. Conjunction, square and opposition separately (targets).
+E6. Saturn hard to natal Sun (targets).
+E7. Saturn hard to natal Mars (targets).
