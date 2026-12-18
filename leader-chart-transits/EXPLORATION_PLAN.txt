@@ -1,0 +1,65 @@
+LEADER CHARTS AND CONFLICT: EXPLORATION PLAN
+=============================================
+Written and committed before any leader chart is compared with conflict data.
+
+This is NOT a locked hypothesis test. It is an open exploration: look across many
+transit/natal combinations to see whether anything in leaders' own charts lines up
+with their countries' entry into militarized disputes. Its only job is to find
+candidates worth locking later.
+
+
+THE SPLIT (the one thing fixed here)
+------------------------------------
+- EXPLORATION period: event dates 1875-01-01 to 1969-12-31. Everything below uses
+  only these dates.
+- HOLDOUT period: 1970-01-01 to 2014-12-31 (the end of MID 5.0). It is not opened
+  during exploration: no counts, rates, plots or summaries of leader charts against
+  conflict in this period. Any lead found here gets its own locked HYPOTHESIS.txt,
+  committed before the holdout is touched, and is tested on the holdout once.
+- The holdout also reserves UCDP data after 1969.
+
+
+DATA
+----
+- Leaders: Archigos 4.1 spells, with birth dates from leader-charts/leader_birthdates.csv
+  (final_borndate). Leaders without a day-level birth date are left out.
+- Events: MID 5.0 participant starts (MIDB): the day a state enters a dispute.
+  The leader is whoever holds office in that state on that day (Archigos).
+  Participant starts with an unknown day are dropped. One event per country-day.
+- Outcomes looked at:
+    (a) originators on side A ("initiators")    <- the main focus
+    (b) all participant entries
+    (c) originators on side B ("targets")
+    (d) entries at use-of-force level or higher (hostlev >= 4)
+
+
+WHAT IS SCANNED
+---------------
+- Transiting Sun, Mars, Jupiter, Saturn, Uranus, Neptune, Pluto
+  x natal Sun, Moon, Mercury, Venus, Mars, Jupiter, Saturn, Uranus, Neptune, Pluto
+  x conjunction, opposition, square, trine, sextile; orb 3 degrees.
+  (Birth times are mostly unknown, so natal positions are for 12:00 UT; no houses
+  or angles. The natal Moon can be off by up to about 7 degrees.)
+- Eclipses (solar and lunar) within 3 degrees of conjunction/opposition to natal
+  Sun or Mars, active for 90 days after the eclipse.
+- Between leaders: onset rates of leaders with "warlike" natal aspects (Sun-Mars,
+  Mars-Saturn, Mars-Pluto hard aspects, orb 6) vs other leaders.
+
+
+NULL MODEL
+----------
+Within-leader circular shift: each leader's event days are shifted together by a
+random offset within his own days in office (inside the exploration period), keeping
+the number and clustering of his events. The expected count in each cell is what the
+leader's own tenure would give by chance. Leaders with fewer than 60 days in office in
+the period are left out of the transit scan. Family-wise corrected p-values come from
+the minimum p across all cells in each permutation.
+
+
+WHAT COUNTS AS A LEAD
+---------------------
+A cell is a candidate for a locked holdout test if it is in a direction astrologers
+would predict (more onsets under hard aspects of malefics) and it stands out in the
+family-wise corrected ranking, or it is the clearest of a coherent group (for example
+several Mars aspects to the natal Sun all pointing the same way). With several hundred
+cells, about 5% will have p < 0.05 by chance alone; those are not leads on their own.
